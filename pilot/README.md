@@ -110,7 +110,7 @@ state no key value and do not say which peak caller is A.
 
 **If only the final choice were graded,** picking the set with wider peaks would be right on 8 of the 11 real pairs without counting a single overlap. Requiring the counts closes that.
 
-**Agent runs: 1.** Hands-on, on the author's machine, not benchmark-grade.
+**Agent runs on record here: 1.** Hands-on, on the author's machine, not benchmark-grade.
 
 | Run | Model | Result | Tool calls | Calls naming a path outside the workspace |
 |---|---|---|---|---|
@@ -176,6 +176,9 @@ These need an experiment, not a comparison of peak files:
   Any agent run listed above was made on the author's own machine, where the
   answer key is on disk. The record lists the agent's tool calls so that can be
   checked, but it is not a sandbox, and one run of one model is not a result.
+  18 later runs (3 models on 6 instances, all passed) are summarized in the
+  [main README](../README.md#agent-runs-so-far). Their records are not in this
+  repository, so the replay does not regrade them.
 - **The grader checks the answer, not the method.** A solution with the right
   counts and the right choice passes whatever reasoning produced them.
 - **Exact counts depend on the stated convention.** Counting intervals that

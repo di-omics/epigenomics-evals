@@ -153,12 +153,12 @@ def readme_block(s: dict) -> str:
             f"{best[1]} of the {rp['n']} real pairs without counting a single overlap. Requiring the counts closes that.", ""]
     runs = s["agent_runs"]
     if runs:
-        out += [f"**Agent runs: {len(runs)}.** Hands-on, on the author's machine, not benchmark-grade.", "",
+        out += [f"**Agent runs on record here: {len(runs)}.** Hands-on, on the author's machine, not benchmark-grade.", "",
                 "| Run | Model | Result | Tool calls | Calls naming a path outside the workspace |", "|---|---|---|---|---|"]
         out += [f"| `{a['run_id']}` | {a['model']} | {'PASS' if a['passed'] else 'fail'} | {a['tool_calls']} | "
                 f"{a['calls_naming_a_path_outside_the_workspace']} |" for a in runs]
     else:
-        out += ["**Agent runs: 0.**"]
+        out += ["**Agent runs on record here: 0.**"]
     out += ["", "Full output without answers: [results/REPLAY.md](results/REPLAY.md). Input checks: "
             "[VERIFICATION.md](VERIFICATION.md)."]
     return "\n".join(out)

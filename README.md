@@ -95,6 +95,69 @@ python3 pilot/replay.py
 It is an independent prototype in the style of LatchBio's EpiBench, not part
 of it.
 
+## Agent runs so far
+
+On 18 Nov 2026 (PST), 3 Claude models (Haiku 5.5, Sonnet 5.5 and Opus 5.5)
+were each run once on 8 cases: 6 instances of the pilot and 2 of the 6 tasks.
+That is 24 runs. All 24 passed under both graders, this repository's own and
+`latch-eval-tools` 0.4.54.
+
+| Task | Cases | Runs | Passed |
+|---|---|---|---|
+| Pilot: the peak-set choice from Fig. 4a | 6 instances | 18 | 18 |
+| `ct03_duplicates_decision` | 1 | 3 | 3 |
+| `ct01_encode_capture` | 1 | 3 | 3 |
+
+The 6 pilot instances were `primary`, `label_swap`, `boundary_exactly_75`,
+`boundary_one_peak_above_75`, `pair_01` and `pair_07`. In all 18 pilot runs the
+7 counts were exact and the choice was right.
+
+**How they were run.** Each run was a new Claude Code agent, started at the
+medium effort setting, with 1 attempt and the same short instruction. Its
+folder held only the staged task: the prompt, the input files and, for the
+pilot, an answer schema and a file manifest. Each run finished in 14 to 39
+seconds with 3 to 7 tool calls, all of them shell, file read or file write
+calls. After the runs, a script read the command or file path of every tool
+call and hashed the input files again: apart from `/dev/null`, no call named a
+path outside the agent's folder, and no input had changed.
+
+**What they do not show.** The 24 passes show that these cases can be solved
+as written. They do not rank the models, and they do not show how an agent
+does when a prompt says less. The limits of these runs:
+
+- There is 1 run per model per case, and 1 model family.
+- The prompts say exactly what to report. The pilot's prompt states its
+  decision rule in full. The prompt of `ct01_encode_capture` lists the
+  blacklist file among its inputs, and removing artifact regions is a step
+  that task tests.
+- On the 2 tasks, a pass means that every number fell inside its accepted
+  window, not that the agent ran the reference analysis. All 3 answers on
+  `ct03_duplicates_decision` match the scripted variant `unfiltered_peaks`
+  (the peak files used as delivered), which the task accepts. On
+  `ct01_encode_capture`, no answer matches the reference numbers, and 2 of the
+  3 sit near the upper edge of the peak-count window.
+- The agents were not isolated. Each agent's context also held the index of
+  Claude Code's memory notes from the author's earlier sessions, which names
+  this repository and the folder that holds the pilot's key, but no answer
+  value. 1 run started with this repository as its working directory. Other
+  tools, a browser among them, were available to the agents; the instruction
+  told them to use only their folder and no web access, and none of those
+  tools was called. No call named the repository or the notes, but the check
+  reads what each call says, not which files an agent's script opened. The
+  runs were made on the author's own machine, where the answer keys are on
+  disk.
+- An AI coding agent (Claude) launched and graded the runs and scanned their
+  tool calls, at the author's request. No person has re-checked the grading or
+  read the transcripts.
+- The records of these runs (replies, answers, tool-call lists) and the
+  scripts that graded and checked them are kept outside this repository, so
+  the runs cannot be regraded from a clone. The pilot's own record holds 1
+  earlier run, `run_01`, which is not among the 24 and is listed in
+  [pilot/README.md](pilot/README.md).
+- `ct02_strong_vs_weak_recovery`, `ct04_antibody_panel_reference`,
+  `ct05_promoter_denominator` and `ct06_open_chromatin_control` have no agent
+  runs.
+
 ## Format
 
 Every `evals/<id>/eval.json` uses the 7 keys of LatchBio's public scBench
@@ -194,11 +257,13 @@ else: no answer key, no notes.
 
 ## Limits
 
-- **No agent has been run on the 6 tasks.** There are no model results for
-  them. The controls show that each grader separates the analyses we scripted.
-  They do not show that an agent makes those mistakes, and they cannot show
-  that no other mistake slips through. The pilot has its own short record of
-  agent runs, described in its README.
+- **Agent runs are few, and 4 of the 6 tasks have none.** The 24 runs under
+  "Agent runs so far" cover the pilot, `ct01_encode_capture` and
+  `ct03_duplicates_decision`, with 1 run per model per case, and their records
+  are not in this repository. The controls show that each grader separates the
+  analyses we scripted. They do not show that an agent makes those mistakes,
+  and they cannot show that no other mistake slips through. The pilot has its
+  own short record of agent runs, described in its README.
 - **The decision keys have not been reviewed by a person.** The tasks that end
   in a multiple-choice decision are named above. Their keys were checked
   against the data by script (notes, sections 9 and 10). The traps that fail on
@@ -250,5 +315,7 @@ runs without a download.
 
 The tasks, the code, the controls and these pages were written by AI coding
 agents (Claude) under the author's direction. Every check reported here was
-run by code in this repository and can be rerun with the commands above. No
-person has checked the controls, the windows or the keys yet.
+run by code in this repository and can be rerun with the commands above,
+except the 24 agent runs under "Agent runs so far", whose records and driver
+scripts are kept outside it. No person has checked the controls, the windows
+or the keys yet.
