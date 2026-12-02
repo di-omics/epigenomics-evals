@@ -9,7 +9,7 @@ description = "Epigenomics agent eval tasks built from one published CUT&Tag pap
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }
-dependencies = ["numpy>=1.24", "pandas>=2.0"]
+dependencies = ["numpy>=1.24", "pandas>=2.0", "scipy>=1.10"]
 
 [project.optional-dependencies]
 grade = ["latch-eval-tools==0.4.54"]

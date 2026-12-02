@@ -34,5 +34,95 @@
   "where": "Results, Fig. 3c",
   "recomputed": "7.84% and 6.54% on the first-round H3K27me3 library in the code repository (the paper's figures are for 2 later libraries)",
   "value": 0.0784389033325455
+ },
+ {
+  "statement": "Almost all samples captured ENCODE peaks with high precision regardless of condition and analysis approach",
+  "where": "Results, Fig. 2e",
+  "recomputed": "near match on other files: 18 of the 20 depth-matched SEACR libraries have 87% or more of their peaks in the ENCODE set for their mark; the other 2 are Abcam-ab177178 at 11 cycles with column (69.9%) and Abcam-ab177178 at 11 cycles with SDS (72.0%). Fig. 2e shows the panel at original read depth and adds 15-cycle libraries that are not among these files",
+  "value": 18.0
+ },
+ {
+  "statement": "Using fewer PCR cycles during library preparation appears to modestly reduce duplication rates without significantly influencing ENCODE recall",
+  "where": "Discussion",
+  "recomputed": "recall only, as duplication is not in these files: on the depth-matched SEACR files the mean share of ENCODE peaks recovered is 14.9% for the 10 libraries made with 11 cycles and 14.7% for the 10 made with 13 cycles",
+  "value": -0.0018507881225897638
+ },
+ {
+  "statement": "SEACR defined fewer H3K27ac peaks than MACS2",
+  "where": "Results, peak calling",
+  "recomputed": "SEACR 10,533 to 15,004 peaks per library, MACS2 20,213 to 33,468, fewer in each of the 6 H3K27ac benchmarking libraries in GEO (blacklist and non-standard contigs removed)",
+  "value": 0.6822836788205611
+ },
+ {
+  "statement": "H3K27ac SEACR peaks were significantly wider than MACS2 peaks",
+  "where": "Results, peak calling",
+  "recomputed": "median width SEACR 2840 to 3968 bp, MACS2 665 to 993 bp, 3.6 to 5.0 times wider in the same 6 libraries",
+  "value": 3.606217616580311
+ },
+ {
+  "statement": "Several MACS2 peaks often overlap 1 SEACR peak: on average 1.35 to 1.68 MACS2 peaks overlap a SEACR peak per sample (sd 0.79 to 1.39)",
+  "where": "Results, peak calling",
+  "recomputed": "MACS2 peaks overlapping each SEACR peak of the same library, over the SEACR peaks with at least 1: mean 1.35 to 1.68 (sd 0.79 to 1.39) in the same 6 libraries, blacklist and non-standard contigs removed, equal to the paper's ranges to 2 decimals. The paper does not say which SEACR peaks it counted. The files as delivered give 1.36 to 1.69 (sd 0.81 to 1.39), and counting every SEACR peak gives a mean of 1.25 to 1.63: near matches only",
+  "value": 1.3519798868636077
+ },
+ {
+  "statement": "H3K27me3 CUT&Tag reached an ENCODE coverage ceiling of approximately 58%",
+  "where": "Results, Benchmarking of CUT&Tag against ENCODE ChIP-seq; Fig. 5b",
+  "recomputed": "the paper's recall, the share of ENCODE H3K27me3 peaks overlapped by a peak, is 50.4% to 55.0% for the 4 duplicates-removed sets used here (ab9733-1 MACS2, ab9733-1 SEACR, ab9733-2 MACS2, ab9733-2 SEACR), each within 1 point of its bar in Fig. 5b (read from the image). The figure of about 58% is the highest H3K27me3 recall bar in Fig. 5b, the ab9733-1 MACS2 set with duplicates kept, which is not among these files",
+  "value": 0.5498643109380145
+ },
+ {
+  "statement": "SEACR defined a higher number of H3K27me3 peaks compared to MACS2",
+  "where": "Results, peak calling",
+  "recomputed": "SEACR 82,763 and 81,241 peaks against MACS2 75,128 and 63,714 for ab9733-1 and ab9733-2, after the blacklist and chromosome filter",
+  "value": 81241.0
+ },
+ {
+  "statement": "H3K27me3 peaks were of comparable width between peak callers",
+  "where": "Results, peak calling",
+  "recomputed": "median width SEACR 1,285 and 1,447 bp, MACS2 1,127 and 1,207 bp for ab9733-1 and ab9733-2: SEACR medians are 1.14 and 1.20 times the MACS2 medians",
+  "value": 1.14019520851819
+ },
+ {
+  "statement": "With these parameters, SEACR peaks were called with slightly higher precision compared to MACS2",
+  "where": "Results, peak calling",
+  "recomputed": "for the 4 duplicates-removed H3K27me3 sets, the share of peaks overlapping an ENCODE peak is SEACR 87.0% and 86.2%, MACS2 83.7% and 86.2% for ab9733-1 and ab9733-2, after the blacklist and chromosome filter: higher with SEACR by 3.3 points for ab9733-1, and about equal for ab9733-2 (SEACR ahead by 0.01 points). In Fig. 5b, the duplicates-kept H3K27me3 sets, which are not among these files, show higher SEACR precision in both libraries (read from the image). The statement also covers H3K27ac, which is not recomputed here",
+  "value": 0.8702922803668306
+ },
+ {
+  "statement": "Shorter fragments (under 100 bp) were not more abundant in samples that contain duplicates",
+  "where": "Results, quality control of CUT&Tag data",
+  "recomputed": "18.4% of fragments are under 100 bp with duplicates kept and 24.9% with duplicates removed, in 1 first-round library (GEO GSM8728368). Same direction; the paper's statement is about its own sample set",
+  "value": 0.18414528205267655
+ },
+ {
+  "statement": "An abundance of fragments at around 180 bp, the length of DNA from a single nucleosome",
+  "where": "Results, Fig. 3a",
+  "recomputed": "the most common length is 176 bp with duplicates removed and 176 bp with duplicates kept, in the same library. Close, not identical: Fig. 3a shows other libraries, later in-house ones and published data",
+  "value": 176
+ },
+ {
+  "statement": "Specificity of reads in ENCODE peaks of the library's own mark, against reads in ENCODE peaks of the other mark: mean 0.99 for H3K27me3 and 0.65 for H3K27ac libraries made in-house, and 0.72 for the H3K27ac antibody that scored highest",
+  "where": "Results, page 4, with the in-peak fractions in Fig. 3b",
+  "recomputed": "as own / (own + other), 0.9814 for the H3K27me3 library and 0.5918 for the H3K27ac library, each fragment counted once in the 2M-fragment files; 0.9823 and 0.5866 from the authors' own in-peak counts for the full libraries in the code repository. The H3K27me3 value is close to the paper's mean and the H3K27ac value is below its H3K27ac means. Both are first-round libraries (GEO GSM8728366 and GSM8728368), not the later libraries behind those means",
+  "value": 0.5917571168793372
+ },
+ {
+  "statement": "H3K27ac CUT&Tag produces more residual reads aligning to some ENCODE H3K27me3 locations",
+  "where": "Results, page 4",
+  "recomputed": "18.4% of H3K27ac-library fragments overlap an ENCODE H3K27me3 region, against 1.35% of H3K27me3-library fragments in ENCODE H3K27ac peaks, in the same 2 first-round libraries",
+  "value": 0.18394088393808108
+ },
+ {
+  "statement": "A significant portion of excess MACS2 peaks called upon inclusion of duplicates fall into heterochromatic regions, even among H3K27ac CUT&Tag samples",
+  "where": "Results, functional analysis of CUT&Tag peaks, the text on Supplementary Fig. 5a",
+  "recomputed": "32.5% of the duplicate-only MACS2 peaks that overlap the map overlap a 13_Heterochrom/lo segment (31.3% by midpoint), for the 1 H3K27ac library in the paper's code repository (GEO GSM8728368, 96% of read pairs marked as duplicates). The main text describes the samples behind Supplementary Fig. 5a only as high in duplicates, and does not say how peaks were counted in each state there",
+  "value": 0.32485688100203225
+ },
+ {
+  "statement": "A predominance of promoters and enhancers amongst the regions mapped by H3K27ac CUT&Tag",
+  "where": "Results, Fig. 6b",
+  "recomputed": "92.9% of the duplicates-removed MACS2 peaks of the same library that overlap the map overlap a segment in states 1 to 7 (91.9% by midpoint). This library is not 1 of those in Fig. 6b",
+  "value": 0.929267173236779
  }
 ]

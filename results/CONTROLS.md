@@ -91,4 +91,139 @@ Accessibility or the mark: using a second library as the control
 | called_atac_seq | trap | fail | fail | fail | interpretation = 2 |
 | background_overestimated | trap | fail | fail | fail | interpretation = 3 |
 
-Total: 43 of 43 controls behave as expected (25 expected to pass, 18 expected to fail).
+## ct08_prep_conditions
+
+13 PCR cycles: a gain for the panel or for 1 antibody
+
+| Control | Kind | Expected | Own grader | latch-eval-tools | Fields outside the window |
+|---|---|---|---|---|---|
+| reference | reference | pass | pass | pass | none |
+| blacklist_only | variant | pass | pass | pass | none |
+| unfiltered_peaks | variant | pass | pass | pass | none |
+| standard_chromosomes_only | variant | pass | pass | pass | none |
+| book_ended_counts | variant | pass | pass | pass | none |
+| encode_filtered_too | variant | pass | pass | pass | none |
+| no_conclusion_without_replicates | trap | fail | fail | fail | conclusion = 5 |
+| not_significant_read_as_no_effect | trap | fail | fail | fail | conclusion = 3 |
+| small_drops_read_as_harm | trap | fail | fail | fail | conclusion = 4 |
+| panel_mean_read_as_general | trap | fail | fail | fail | conclusion = 2 |
+| best_condition_adopted | trap | fail | fail | fail | conclusion = 6 |
+| share_of_encode_recovered | trap | fail | fail | fail | change_abcam_ab177178 = 0.0343; change_abcam_ab4729 = -0.0363; change_diagenode_c15410196 = -0.0000; mean_change = -0.0019; conclusion = 3 |
+| relative_change_in_place_of_difference | trap | fail | fail | fail | change_abcam_ab177178 = 0.3006; mean_change = 0.0534 |
+
+## ct09_replicate_agreement
+
+Whether the wider-peak caller has the more reproducible replicates
+
+| Control | Kind | Expected | Own grader | latch-eval-tools | Fields outside the window |
+|---|---|---|---|---|---|
+| reference | reference | pass | pass | pass | none |
+| unfiltered_peaks | variant | pass | pass | pass | none |
+| blacklist_only | variant | pass | pass | pass | none |
+| blacklisted_bases_cut | variant | pass | pass | pass | none |
+| standard_chromosomes_only | variant | pass | pass | pass | none |
+| autosomes_only | variant | pass | pass | pass | none |
+| chromosomes_in_both_replicates | variant | pass | pass | pass | none |
+| book_ended_counts | variant | pass | pass | pass | none |
+| replicate_1_moved | variant | pass | pass | pass | none |
+| directions_pooled | variant | pass | pass | pass | none |
+| first_replicate_only | trap | fail | fail | fail | share_macs2 = 0.8746; moved_share_macs2 = 0.5750 |
+| random_placement_null | trap | fail | fail | fail | moved_share_macs2 = 0.0255; moved_share_seacr = 0.0501; conclusion = 1 |
+| jaccard_counted_in_regions | trap | fail | fail | fail | jaccard_seacr_minus_macs2_ab177 = 0.1661; jaccard_seacr_minus_macs2_ab4729 = 0.1707; jaccard_seacr_minus_macs2_diag = 0.1235; conclusion = 1 |
+| dice_in_place_of_jaccard | trap | fail | fail | fail | jaccard_seacr_minus_macs2_ab4729 = 0.0642 |
+| share_read_as_reproducibility | trap | fail | fail | fail | conclusion = 1 |
+| move_read_as_precision | trap | fail | fail | fail | conclusion = 3 |
+| majority_of_antibodies | trap | fail | fail | fail | conclusion = 6 |
+| jaccard_averaged_over_antibodies | trap | fail | fail | fail | conclusion = 5 |
+| depth_blamed | trap | fail | fail | fail | conclusion = 4 |
+
+## ct10_broad_mark_recovery
+
+How much of a broad mark's territory the peaks map
+
+| Control | Kind | Expected | Own grader | latch-eval-tools | Fields outside the window |
+|---|---|---|---|---|---|
+| reference | reference | pass | pass | pass | none |
+| peaks_as_delivered | variant | pass | pass | pass | none |
+| blacklist_only | variant | pass | pass | pass | none |
+| book_ended_counts | variant | pass | pass | pass | none |
+| encode_filtered_too | variant | pass | pass | pass | none |
+| blocks_for_territory | variant | pass | pass | pass | none |
+| region_count_read_as_territory | trap | fail | fail | fail | answer_to_collaborator = 1 |
+| mean_of_region_fractions | trap | fail | fail | fail | territory_under_peaks_lowest = 0.4089; territory_under_peaks_highest = 0.4616; answer_to_collaborator = 1 |
+| peak_bases_in_encode_as_territory | trap | fail | fail | fail | territory_under_peaks_lowest = 0.8667; territory_under_peaks_highest = 0.8845; answer_to_collaborator = 4 |
+| peak_total_over_territory | trap | fail | fail | fail | territory_under_peaks_lowest = 0.2926; territory_under_peaks_highest = 0.3474 |
+| territory_counted_in_5kb_bins | trap | fail | fail | fail | territory_under_peaks_lowest = 0.5035; territory_under_peaks_highest = 0.5573; answer_to_collaborator = 1 |
+| encode_lines_merged_before_counting | trap | fail | fail | fail | regions_overlapped_lowest = 0.3990; regions_overlapped_highest = 0.4421 |
+| overlapped_regions_read_as_mapped | trap | fail | fail | fail | answer_to_collaborator = 3 |
+| whole_domains_assumed_missed | trap | fail | fail | fail | answer_to_collaborator = 2 |
+| nested_lines_read_as_undefined | trap | fail | fail | fail | answer_to_collaborator = 6 |
+
+## ct12_short_fragments
+
+Whether PCR duplication produced the short fragments
+
+| Control | Kind | Expected | Own grader | latch-eval-tools | Fields outside the window |
+|---|---|---|---|---|---|
+| reference | reference | pass | pass | pass | none |
+| inner_join_on_length | variant | pass | pass | pass | none |
+| length_100_counted_as_short | variant | pass | pass | pass | none |
+| top_bin_from_well_counted_bins | variant | pass | pass | pass | none |
+| tables_joined_by_row | trap | fail | fail | fail | frac_under_100_dups_kept = 0.1692; copies_under_100 = 18.62; most_copies_bin_start = 780 |
+| shares_divided_not_counts | trap | fail | fail | fail | copies_under_100 = 0.7404; copies_150_to_250 = 1.2253 |
+| judged_by_counts | trap | fail | fail | fail | most_copies_bin_start = 170; answer_to_reviewer = 4 |
+| long_fragment_trend_extended | trap | fail | fail | fail | answer_to_reviewer = 1 |
+| smooth_bins_read_as_pcr | trap | fail | fail | fail | answer_to_reviewer = 3 |
+| origin_read_from_copy_number | trap | fail | fail | fail | answer_to_reviewer = 5 |
+| rates_called_equal | trap | fail | fail | fail | answer_to_reviewer = 2 |
+| removal_blamed_on_long_fragments | trap | fail | fail | fail | answer_to_reviewer = 6 |
+| positions_said_to_be_needed | trap | fail | fail | fail | answer_to_reviewer = 8 |
+
+## ct14_other_mark_signal
+
+Whether fragments in the other mark's regions show binding to that mark
+
+| Control | Kind | Expected | Own grader | latch-eval-tools | Fields outside the window |
+|---|---|---|---|---|---|
+| reference | reference | pass | pass | pass | none |
+| chry_left_out | variant | pass | pass | pass | none |
+| any_overlap_in_quiet_sequence | variant | pass | pass | pass | none |
+| book_ended_counts | variant | pass | pass | pass | none |
+| blacklisted_peaks_dropped | variant | pass | pass | pass | none |
+| shares_compared_across_marks | trap | fail | fail | fail | answer_to_reviewer = 1 |
+| below_even_coverage_read_as_proof | trap | fail | fail | fail | answer_to_reviewer = 2 |
+| control_library_ignored | trap | fail | fail | fail | answer_to_reviewer = 3 |
+| igg_control_taken_as_required | trap | fail | fail | fail | answer_to_reviewer = 4 |
+| small_excess_read_as_binding | trap | fail | fail | fail | answer_to_reviewer = 6 |
+| active_sites_taken_to_explain_the_share | trap | fail | fail | fail | answer_to_reviewer = 7 |
+| genome_average_as_baseline | trap | fail | fail | fail | quiet_ratio_h3k27ac_lib = 0.8880; quiet_ratio_h3k27me3_lib = 3.4520; answer_to_reviewer = 2 |
+| blacklist_left_in_quiet_sequence | trap | fail | fail | fail | quiet_ratio_h3k27ac_lib = 1.4110; answer_to_reviewer = 6 |
+| composition_over_whole_library | trap | fail | fail | fail | of_those_at_h3k27ac_or_atac = 0.0501 |
+| fragment_region_pairs_counted | trap | fail | fail | fail | h3k27ac_lib_in_h3k27me3 = 0.1950 |
+
+## ct15_chromatin_states
+
+Where the peaks found only with duplicates fall on the chromatin-state map
+
+| Control | Kind | Expected | Own grader | latch-eval-tools | Fields outside the window |
+|---|---|---|---|---|---|
+| reference | reference | pass | pass | pass | none |
+| lower_middle_base | variant | pass | pass | pass | none |
+| majority_of_bases | variant | pass | pass | pass | none |
+| summit_in_place_of_midpoint | variant | pass | pass | pass | none |
+| files_as_delivered | variant | pass | pass | pass | none |
+| blacklist_only | variant | pass | pass | pass | none |
+| book_ended_counts | variant | pass | pass | pass | none |
+| map_outside_blacklist | variant | pass | pass | pass | none |
+| stacked_choices | variant | pass | pass | pass | none |
+| segments_as_chance_level | trap | fail | fail | fail | reading = 3 |
+| removed_peaks_as_baseline | trap | fail | fail | fail | reading = 1 |
+| map_over_whole_genome | trap | fail | fail | fail | map_bases_state13 = 0.6121; map_bases_states1to7 = 0.0565 |
+| map_mean_of_chromosomes | trap | fail | fail | fail | map_bases_state13 = 0.6484; map_bases_states1to7 = 0.0654 |
+| all_duplicates_kept_peaks | trap | fail | fail | fail | dup_only_state13 = 0.2843; dup_only_states1to7 = 0.3450 |
+| subtracted_pieces | trap | fail | fail | fail | dup_only_state13 = 0.2644; dup_only_states1to7 = 0.3879 |
+| states_sorted_as_text | trap | fail | fail | fail | dup_only_states1to7 = 0.6793; dups_removed_states1to7 = 0.4888; map_segments_states1to7 = 0.4400; map_bases_states1to7 = 0.9252 |
+| read_as_random_scatter | trap | fail | fail | fail | reading = 4 |
+| read_as_real_signal | trap | fail | fail | fail | reading = 5 |
+
+Total: 136 of 136 controls behave as expected (65 expected to pass, 71 expected to fail).

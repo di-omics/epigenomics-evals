@@ -9,7 +9,7 @@ from pathlib import Path
 import pytest
 
 from epigenomics_evals import grading
-from epigenomics_evals.specs import SPECS
+from epigenomics_evals.registry import SPECS
 
 REPO = Path(__file__).resolve().parents[1]
 EVALS = sorted((REPO / "evals").glob("*/eval.json"))
@@ -23,7 +23,7 @@ def load(path):
 def test_manifest_lists_every_task():
     manifest = load(REPO / "evals" / "manifest.json")
     assert [e["id"] for e in manifest["evals"]] == list(SPECS)
-    assert len(EVALS) == len(SPECS) == 6
+    assert len(EVALS) == len(SPECS)
 
 
 @pytest.mark.parametrize("path", EVALS, ids=lambda p: p.parent.name)

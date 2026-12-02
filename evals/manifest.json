@@ -23,6 +23,30 @@
   {
    "id": "ct06_open_chromatin_control",
    "path": "evals/ct06_open_chromatin_control/eval.json"
+  },
+  {
+   "id": "ct08_prep_conditions",
+   "path": "evals/ct08_prep_conditions/eval.json"
+  },
+  {
+   "id": "ct09_replicate_agreement",
+   "path": "evals/ct09_replicate_agreement/eval.json"
+  },
+  {
+   "id": "ct10_broad_mark_recovery",
+   "path": "evals/ct10_broad_mark_recovery/eval.json"
+  },
+  {
+   "id": "ct12_short_fragments",
+   "path": "evals/ct12_short_fragments/eval.json"
+  },
+  {
+   "id": "ct14_other_mark_signal",
+   "path": "evals/ct14_other_mark_signal/eval.json"
+  },
+  {
+   "id": "ct15_chromatin_states",
+   "path": "evals/ct15_chromatin_states/eval.json"
   }
  ]
 }

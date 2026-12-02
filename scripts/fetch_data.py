@@ -1,11 +1,16 @@
 #!/usr/bin/env python3
 """Fetch the public input data for epigenomics-evals.
 
-Two sources, both from the paper's own data availability statement:
+2 sources the paper names, 1 annotation file, and 2 small files used only to
+verify the pilot's inputs:
 
-1. The paper's code repository (MIT), pinned to one commit:
+1. The paper's code repository (MIT), named in its Code availability
+   statement and pinned to 1 commit:
    https://github.com/Marzi-lab/CUTnTag-benchmarking-analysis
 2. The paper's GEO deposit: GSE286492 (peak files for all 38 libraries).
+3. The K562 chromatin-state map (Broad ChromHMM, hg19) from UCSC.
+4. The Boyle Lab hg19 blacklist v2 (GitHub) and the hg38 chromosome sizes
+   (UCSC).
 
 Nothing is executed from the downloaded files. Every file is verified against
 the SHA-256 recorded in scripts/data.sha256.
@@ -36,6 +41,14 @@ VERIFICATION = {
         "https://raw.githubusercontent.com/Boyle-Lab/Blacklist/master/lists/hg19-blacklist.v2.bed.gz",
     "verification/ucsc/hg38.chrom.sizes":
         "https://hgdownload.soe.ucsc.edu/goldenPath/hg38/bigZips/hg38.chrom.sizes",
+}
+
+
+# Annotation that is in neither of the paper's 2 deposits.
+ANNOTATION = {
+    "ucsc/wgEncodeBroadHmmK562HMM.bed.gz":
+        "https://hgdownload.soe.ucsc.edu/goldenPath/hg19/encodeDCC/wgEncodeBroadHmm/"
+        "wgEncodeBroadHmmK562HMM.bed.gz",
 }
 
 
@@ -81,7 +94,7 @@ def fetch_all() -> None:
     geo = DATA / "geo" / "GSE286492_RAW.tar"
     if not geo.exists():
         jobs.append((GEO_TAR, geo))
-    for rel, url in VERIFICATION.items():
+    for rel, url in {**VERIFICATION, **ANNOTATION}.items():
         if not (DATA / rel).exists():
             jobs.append((url, DATA / rel))
     if jobs:

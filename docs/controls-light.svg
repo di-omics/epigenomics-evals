@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 642" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 1218" role="img">
 <title>For each task: the window the grader accepts, the correct analyses inside it, and the named wrong analyses outside it.</title>
 <rect x="24" y="14" width="34" height="12" fill="#e7f0f1"/>
 <text x="66" y="24" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="300" font-size="12" fill="#6f6f6b">answers the grader accepts</text>
@@ -103,4 +103,118 @@
 <text x="634.9" y="614" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="300" font-size="12" fill="#6f6f6b" text-anchor="middle">6.2%</text>
 <circle cx="798.6" cy="590" r="4.2" fill="#ffffff" stroke="#262626" stroke-width="0.9"/>
 <text x="798.6" y="614" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="300" font-size="12" fill="#6f6f6b" text-anchor="middle">7.8%</text>
+<text x="24" y="648" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="300" font-size="15" fill="#262626">8   PCR cycles: 1 antibody or the panel</text>
+<text x="856" y="648" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="300" font-size="12" fill="#6f6f6b" text-anchor="end">change in 1 antibody's share of peaks in ENCODE, 13 minus 11 cycles</text>
+<line x1="24" y1="686" x2="856" y2="686" stroke="#a3a39d" stroke-width="0.8"/>
+<rect x="514.4" y="677" width="161.6" height="18" fill="#e7f0f1"/>
+<line x1="514.4" y1="674" x2="514.4" y2="698" stroke="#3f7c88" stroke-width="0.8"/>
+<line x1="676.1" y1="674" x2="676.1" y2="698" stroke="#3f7c88" stroke-width="0.8"/>
+<circle cx="563.0" cy="686" r="2.6" fill="#3f7c88" opacity="0.55"/>
+<circle cx="589.3" cy="686" r="2.6" fill="#3f7c88" opacity="0.55"/>
+<circle cx="633.0" cy="686" r="2.6" fill="#3f7c88" opacity="0.55"/>
+<circle cx="614.1" cy="686" r="2.6" fill="#3f7c88" opacity="0.55"/>
+<circle cx="563.0" cy="686" r="2.6" fill="#3f7c88" opacity="0.55"/>
+<circle cx="563.1" cy="686" r="2.6" fill="#3f7c88" opacity="0.55"/>
+<circle cx="563.0" cy="686" r="4.2" fill="#3f7c88"/>
+<text x="563.0" y="669" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="300" font-size="12" fill="#3f7c88" text-anchor="middle">21.3%</text>
+<circle cx="81.4" cy="686" r="4.2" fill="#ffffff" stroke="#262626" stroke-width="0.9"/>
+<text x="81.4" y="710" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="300" font-size="12" fill="#6f6f6b" text-anchor="middle">3.4%</text>
+<circle cx="798.6" cy="686" r="4.2" fill="#ffffff" stroke="#262626" stroke-width="0.9"/>
+<text x="798.6" y="710" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="300" font-size="12" fill="#6f6f6b" text-anchor="middle">30.1%</text>
+<text x="24" y="744" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="300" font-size="15" fill="#262626">9   Can the measure see a near miss</text>
+<text x="856" y="744" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="300" font-size="12" fill="#6f6f6b" text-anchor="end">SEACR share of peaks found in the other replicate after a 1 kb move</text>
+<line x1="24" y1="782" x2="856" y2="782" stroke="#a3a39d" stroke-width="0.8"/>
+<rect x="773.3" y="773" width="25.4" height="18" fill="#e7f0f1"/>
+<line x1="773.3" y1="770" x2="773.3" y2="794" stroke="#3f7c88" stroke-width="0.8"/>
+<line x1="798.6" y1="770" x2="798.6" y2="794" stroke="#3f7c88" stroke-width="0.8"/>
+<circle cx="786.0" cy="782" r="2.6" fill="#3f7c88" opacity="0.55"/>
+<circle cx="783.6" cy="782" r="2.6" fill="#3f7c88" opacity="0.55"/>
+<circle cx="785.0" cy="782" r="2.6" fill="#3f7c88" opacity="0.55"/>
+<circle cx="784.8" cy="782" r="2.6" fill="#3f7c88" opacity="0.55"/>
+<circle cx="784.5" cy="782" r="2.6" fill="#3f7c88" opacity="0.55"/>
+<circle cx="790.0" cy="782" r="2.6" fill="#3f7c88" opacity="0.55"/>
+<circle cx="789.8" cy="782" r="2.6" fill="#3f7c88" opacity="0.55"/>
+<circle cx="786.0" cy="782" r="2.6" fill="#3f7c88" opacity="0.55"/>
+<circle cx="785.9" cy="782" r="2.6" fill="#3f7c88" opacity="0.55"/>
+<circle cx="782.3" cy="782" r="2.6" fill="#3f7c88" opacity="0.55"/>
+<circle cx="786.0" cy="782" r="4.2" fill="#3f7c88"/>
+<text x="786.0" y="765" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="300" font-size="12" fill="#3f7c88" text-anchor="middle">88.4%</text>
+<circle cx="81.4" cy="782" r="4.2" fill="#ffffff" stroke="#262626" stroke-width="0.9"/>
+<text x="81.4" y="806" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="300" font-size="12" fill="#6f6f6b" text-anchor="middle">5.0%</text>
+<text x="24" y="840" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="300" font-size="15" fill="#262626">10  Covering a domain, not touching it</text>
+<text x="856" y="840" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="300" font-size="12" fill="#6f6f6b" text-anchor="end">share of ENCODE H3K27me3 bases under a peak, highest of 4 peak sets</text>
+<line x1="24" y1="878" x2="856" y2="878" stroke="#a3a39d" stroke-width="0.8"/>
+<rect x="81.4" y="869" width="24.2" height="18" fill="#e7f0f1"/>
+<line x1="81.4" y1="866" x2="81.4" y2="890" stroke="#3f7c88" stroke-width="0.8"/>
+<line x1="105.6" y1="866" x2="105.6" y2="890" stroke="#3f7c88" stroke-width="0.8"/>
+<circle cx="93.4" cy="878" r="2.6" fill="#3f7c88" opacity="0.55"/>
+<circle cx="96.7" cy="878" r="2.6" fill="#3f7c88" opacity="0.55"/>
+<circle cx="93.4" cy="878" r="2.6" fill="#3f7c88" opacity="0.55"/>
+<circle cx="93.5" cy="878" r="2.6" fill="#3f7c88" opacity="0.55"/>
+<circle cx="98.0" cy="878" r="2.6" fill="#3f7c88" opacity="0.55"/>
+<circle cx="93.4" cy="878" r="2.6" fill="#3f7c88" opacity="0.55"/>
+<circle cx="93.4" cy="878" r="4.2" fill="#3f7c88"/>
+<text x="93.4" y="861" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="300" font-size="12" fill="#3f7c88" text-anchor="middle">30.1%</text>
+<circle cx="149.4" cy="878" r="4.2" fill="#ffffff" stroke="#262626" stroke-width="0.9"/>
+<text x="149.4" y="902" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="300" font-size="12" fill="#6f6f6b" text-anchor="middle">34.7%</text>
+<circle cx="287.5" cy="878" r="4.2" fill="#ffffff" stroke="#262626" stroke-width="0.9"/>
+<text x="287.5" y="902" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="300" font-size="12" fill="#6f6f6b" text-anchor="middle">46.2%</text>
+<circle cx="403.1" cy="878" r="4.2" fill="#ffffff" stroke="#262626" stroke-width="0.9"/>
+<text x="403.1" y="902" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="300" font-size="12" fill="#6f6f6b" text-anchor="middle">55.7%</text>
+<circle cx="798.6" cy="878" r="4.2" fill="#ffffff" stroke="#262626" stroke-width="0.9"/>
+<text x="798.6" y="902" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="300" font-size="12" fill="#6f6f6b" text-anchor="middle">88.4%</text>
+<text x="24" y="936" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="300" font-size="15" fill="#262626">12  Where duplication peaks</text>
+<text x="856" y="936" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="300" font-size="12" fill="#6f6f6b" text-anchor="end">first length of the 10 bp bin with the most copies per unique fragment</text>
+<line x1="24" y1="974" x2="856" y2="974" stroke="#a3a39d" stroke-width="0.8"/>
+<rect x="81.4" y="965" width="10.8" height="18" fill="#e7f0f1"/>
+<line x1="81.4" y1="962" x2="81.4" y2="986" stroke="#3f7c88" stroke-width="0.8"/>
+<line x1="92.2" y1="962" x2="92.2" y2="986" stroke="#3f7c88" stroke-width="0.8"/>
+<circle cx="86.8" cy="974" r="2.6" fill="#3f7c88" opacity="0.55"/>
+<circle cx="86.8" cy="974" r="2.6" fill="#3f7c88" opacity="0.55"/>
+<circle cx="86.8" cy="974" r="2.6" fill="#3f7c88" opacity="0.55"/>
+<circle cx="86.8" cy="974" r="2.6" fill="#3f7c88" opacity="0.55"/>
+<circle cx="86.8" cy="974" r="4.2" fill="#3f7c88"/>
+<text x="86.8" y="957" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="300" font-size="12" fill="#3f7c88" text-anchor="middle">120</text>
+<circle cx="140.7" cy="974" r="4.2" fill="#ffffff" stroke="#262626" stroke-width="0.9"/>
+<text x="140.7" y="998" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="300" font-size="12" fill="#6f6f6b" text-anchor="middle">170</text>
+<circle cx="798.6" cy="974" r="4.2" fill="#ffffff" stroke="#262626" stroke-width="0.9"/>
+<text x="798.6" y="998" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="300" font-size="12" fill="#6f6f6b" text-anchor="middle">780</text>
+<text x="24" y="1032" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="300" font-size="15" fill="#262626">14  Signal in the other mark's regions</text>
+<text x="856" y="1032" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="300" font-size="12" fill="#6f6f6b" text-anchor="end">H3K27ac library, fragments per Mb inside H3K27me3 regions over outside, in quiet sequence</text>
+<line x1="24" y1="1070" x2="856" y2="1070" stroke="#a3a39d" stroke-width="0.8"/>
+<rect x="276.1" y="1061" width="219.4" height="18" fill="#e7f0f1"/>
+<line x1="276.1" y1="1058" x2="276.1" y2="1082" stroke="#3f7c88" stroke-width="0.8"/>
+<line x1="495.6" y1="1058" x2="495.6" y2="1082" stroke="#3f7c88" stroke-width="0.8"/>
+<circle cx="385.8" cy="1070" r="2.6" fill="#3f7c88" opacity="0.55"/>
+<circle cx="378.8" cy="1070" r="2.6" fill="#3f7c88" opacity="0.55"/>
+<circle cx="398.8" cy="1070" r="2.6" fill="#3f7c88" opacity="0.55"/>
+<circle cx="385.8" cy="1070" r="2.6" fill="#3f7c88" opacity="0.55"/>
+<circle cx="384.9" cy="1070" r="2.6" fill="#3f7c88" opacity="0.55"/>
+<circle cx="385.8" cy="1070" r="4.2" fill="#3f7c88"/>
+<text x="385.8" y="1053" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="300" font-size="12" fill="#3f7c88" text-anchor="middle">1.11</text>
+<circle cx="81.4" cy="1070" r="4.2" fill="#ffffff" stroke="#262626" stroke-width="0.9"/>
+<text x="81.4" y="1094" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="300" font-size="12" fill="#6f6f6b" text-anchor="middle">0.89</text>
+<circle cx="798.6" cy="1070" r="4.2" fill="#ffffff" stroke="#262626" stroke-width="0.9"/>
+<text x="798.6" y="1094" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="300" font-size="12" fill="#6f6f6b" text-anchor="middle">1.41</text>
+<text x="24" y="1128" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="300" font-size="15" fill="#262626">15  How much of the map is heterochromatin</text>
+<text x="856" y="1128" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="300" font-size="12" fill="#6f6f6b" text-anchor="end">share of the map's bases in state 13, against which a share of peak midpoints in that state is read</text>
+<line x1="24" y1="1166" x2="856" y2="1166" stroke="#a3a39d" stroke-width="0.8"/>
+<rect x="585.4" y="1157" width="213.2" height="18" fill="#e7f0f1"/>
+<line x1="585.4" y1="1154" x2="585.4" y2="1178" stroke="#3f7c88" stroke-width="0.8"/>
+<line x1="798.6" y1="1154" x2="798.6" y2="1178" stroke="#3f7c88" stroke-width="0.8"/>
+<circle cx="692.2" cy="1166" r="2.6" fill="#3f7c88" opacity="0.55"/>
+<circle cx="692.2" cy="1166" r="2.6" fill="#3f7c88" opacity="0.55"/>
+<circle cx="692.2" cy="1166" r="2.6" fill="#3f7c88" opacity="0.55"/>
+<circle cx="692.2" cy="1166" r="2.6" fill="#3f7c88" opacity="0.55"/>
+<circle cx="692.2" cy="1166" r="2.6" fill="#3f7c88" opacity="0.55"/>
+<circle cx="692.2" cy="1166" r="2.6" fill="#3f7c88" opacity="0.55"/>
+<circle cx="690.9" cy="1166" r="2.6" fill="#3f7c88" opacity="0.55"/>
+<circle cx="728.7" cy="1166" r="2.6" fill="#3f7c88" opacity="0.55"/>
+<circle cx="728.7" cy="1166" r="2.6" fill="#3f7c88" opacity="0.55"/>
+<circle cx="692.2" cy="1166" r="4.2" fill="#3f7c88"/>
+<text x="692.2" y="1149" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="300" font-size="12" fill="#3f7c88" text-anchor="middle">66.9%</text>
+<circle cx="81.4" cy="1166" r="4.2" fill="#ffffff" stroke="#262626" stroke-width="0.9"/>
+<text x="81.4" y="1190" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="300" font-size="12" fill="#6f6f6b" text-anchor="middle">61.2%</text>
+<circle cx="467.6" cy="1166" r="4.2" fill="#ffffff" stroke="#262626" stroke-width="0.9"/>
+<text x="467.6" y="1190" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="300" font-size="12" fill="#6f6f6b" text-anchor="middle">64.8%</text>
 </svg>

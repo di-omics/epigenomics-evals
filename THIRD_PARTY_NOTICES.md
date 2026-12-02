@@ -92,6 +92,13 @@ Chromosome sizes for hg19 and hg38, and the hg19 NCBI RefSeq annotation
 lengths of chr1-22, X and Y for both assemblies, taken from the 2 chromosome
 size files. The annotation is not redistributed.
 
+Also fetched, not redistributed: the ENCODE Broad ChromHMM chromatin-state
+map of K562 for hg19 (`wgEncodeBroadHmmK562HMM.bed.gz`, 15 states), the map
+the paper's code reads. Cite:
+
+Ernst J, Kheradpour P, Mikkelsen TS, et al. Mapping and analysis of chromatin
+state dynamics in nine human cell types. Nature 473, 43-49 (2011).
+
 ## latch-eval-tools (LatchBio)
 
 Installed from PyPI as an optional dependency and called to cross-check the

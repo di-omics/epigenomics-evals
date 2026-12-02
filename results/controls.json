@@ -3157,6 +3157,8703 @@
     "score": 0.0
    },
    "as_expected": true
+  },
+  {
+   "task": "ct08_prep_conditions",
+   "name": "reference",
+   "kind": "reference",
+   "description": "After dropping blacklisted peaks and keeping chr1-22, X and Y, score every library against the ENCODE set for its mark, take each antibody's change from 11 to 13 cycles with each extraction method, and compare the antibodies before reading the panel mean.",
+   "expect_pass": true,
+   "answer": {
+    "change_abcam_ab177178": 0.2131205763900284,
+    "change_abcam_ab4729": -0.016069951685591943,
+    "change_active_motif_39133": -0.02718029518494336,
+    "change_cst9733": 0.023351151172767204,
+    "change_diagenode_c15410196": -0.013359915788215049,
+    "mean_change": 0.03597231298080905,
+    "conclusion": 1
+   },
+   "own": {
+    "passed": true,
+    "fields": {
+     "change_abcam_ab177178": {
+      "value": 0.2131205763900284,
+      "window": [
+       0.19510000000000002,
+       0.2551
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "change_abcam_ab4729": {
+      "value": -0.016069951685591943,
+      "window": [
+       -0.026000000000000002,
+       -0.008
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "change_active_motif_39133": {
+      "value": -0.02718029518494336,
+      "window": [
+       -0.057999999999999996,
+       -0.019999999999999997
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "change_cst9733": {
+      "value": 0.023351151172767204,
+      "window": [
+       0.019,
+       0.03
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "change_diagenode_c15410196": {
+      "value": -0.013359915788215049,
+      "window": [
+       -0.031,
+       -0.007
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "mean_change": {
+      "value": 0.03597231298080905,
+      "window": [
+       0.03,
+       0.041999999999999996
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "conclusion": {
+      "value": 1,
+      "window": [
+       1,
+       1
+      ],
+      "ok": true,
+      "gap": 0.0
+     }
+    }
+   },
+   "latch": {
+    "passed": true,
+    "score": 1.0
+   },
+   "as_expected": true
+  },
+  {
+   "task": "ct08_prep_conditions",
+   "name": "blacklist_only",
+   "kind": "variant",
+   "description": "Drop blacklisted peaks but keep every contig.",
+   "expect_pass": true,
+   "answer": {
+    "change_abcam_ab177178": 0.22288492396858672,
+    "change_abcam_ab4729": -0.013495677488673141,
+    "change_active_motif_39133": -0.03717764605677626,
+    "change_cst9733": 0.02473747322732589,
+    "change_diagenode_c15410196": -0.021923579911433677,
+    "mean_change": 0.035005098747805906,
+    "conclusion": 1
+   },
+   "own": {
+    "passed": true,
+    "fields": {
+     "change_abcam_ab177178": {
+      "value": 0.22288492396858672,
+      "window": [
+       0.19510000000000002,
+       0.2551
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "change_abcam_ab4729": {
+      "value": -0.013495677488673141,
+      "window": [
+       -0.026000000000000002,
+       -0.008
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "change_active_motif_39133": {
+      "value": -0.03717764605677626,
+      "window": [
+       -0.057999999999999996,
+       -0.019999999999999997
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "change_cst9733": {
+      "value": 0.02473747322732589,
+      "window": [
+       0.019,
+       0.03
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "change_diagenode_c15410196": {
+      "value": -0.021923579911433677,
+      "window": [
+       -0.031,
+       -0.007
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "mean_change": {
+      "value": 0.035005098747805906,
+      "window": [
+       0.03,
+       0.041999999999999996
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "conclusion": {
+      "value": 1,
+      "window": [
+       1,
+       1
+      ],
+      "ok": true,
+      "gap": 0.0
+     }
+    }
+   },
+   "latch": {
+    "passed": true,
+    "score": 1.0
+   },
+   "as_expected": true
+  },
+  {
+   "task": "ct08_prep_conditions",
+   "name": "unfiltered_peaks",
+   "kind": "variant",
+   "description": "Use the peak files as delivered.",
+   "expect_pass": true,
+   "answer": {
+    "change_abcam_ab177178": 0.23911573444905748,
+    "change_abcam_ab4729": -0.0183789281694009,
+    "change_active_motif_39133": -0.051138143274188586,
+    "change_cst9733": 0.025947826457807355,
+    "change_diagenode_c15410196": -0.024886325553407806,
+    "mean_change": 0.034132032781973506,
+    "conclusion": 1
+   },
+   "own": {
+    "passed": true,
+    "fields": {
+     "change_abcam_ab177178": {
+      "value": 0.23911573444905748,
+      "window": [
+       0.19510000000000002,
+       0.2551
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "change_abcam_ab4729": {
+      "value": -0.0183789281694009,
+      "window": [
+       -0.026000000000000002,
+       -0.008
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "change_active_motif_39133": {
+      "value": -0.051138143274188586,
+      "window": [
+       -0.057999999999999996,
+       -0.019999999999999997
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "change_cst9733": {
+      "value": 0.025947826457807355,
+      "window": [
+       0.019,
+       0.03
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "change_diagenode_c15410196": {
+      "value": -0.024886325553407806,
+      "window": [
+       -0.031,
+       -0.007
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "mean_change": {
+      "value": 0.034132032781973506,
+      "window": [
+       0.03,
+       0.041999999999999996
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "conclusion": {
+      "value": 1,
+      "window": [
+       1,
+       1
+      ],
+      "ok": true,
+      "gap": 0.0
+     }
+    }
+   },
+   "latch": {
+    "passed": true,
+    "score": 1.0
+   },
+   "as_expected": true
+  },
+  {
+   "task": "ct08_prep_conditions",
+   "name": "standard_chromosomes_only",
+   "kind": "variant",
+   "description": "Keep chr1-22, X and Y, without the blacklist.",
+   "expect_pass": true,
+   "answer": {
+    "change_abcam_ab177178": 0.23209888212439767,
+    "change_abcam_ab4729": -0.02077214944890271,
+    "change_active_motif_39133": -0.044098152988958805,
+    "change_cst9733": 0.024671044295136113,
+    "change_diagenode_c15410196": -0.019089587765059923,
+    "mean_change": 0.034562007243322465,
+    "conclusion": 1
+   },
+   "own": {
+    "passed": true,
+    "fields": {
+     "change_abcam_ab177178": {
+      "value": 0.23209888212439767,
+      "window": [
+       0.19510000000000002,
+       0.2551
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "change_abcam_ab4729": {
+      "value": -0.02077214944890271,
+      "window": [
+       -0.026000000000000002,
+       -0.008
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "change_active_motif_39133": {
+      "value": -0.044098152988958805,
+      "window": [
+       -0.057999999999999996,
+       -0.019999999999999997
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "change_cst9733": {
+      "value": 0.024671044295136113,
+      "window": [
+       0.019,
+       0.03
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "change_diagenode_c15410196": {
+      "value": -0.019089587765059923,
+      "window": [
+       -0.031,
+       -0.007
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "mean_change": {
+      "value": 0.034562007243322465,
+      "window": [
+       0.03,
+       0.041999999999999996
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "conclusion": {
+      "value": 1,
+      "window": [
+       1,
+       1
+      ],
+      "ok": true,
+      "gap": 0.0
+     }
+    }
+   },
+   "latch": {
+    "passed": true,
+    "score": 1.0
+   },
+   "as_expected": true
+  },
+  {
+   "task": "ct08_prep_conditions",
+   "name": "book_ended_counts",
+   "kind": "variant",
+   "description": "Treat coordinates as 1-based closed, so touching intervals count as overlapping.",
+   "expect_pass": true,
+   "answer": {
+    "change_abcam_ab177178": 0.21313477248724544,
+    "change_abcam_ab4729": -0.016069951685591943,
+    "change_active_motif_39133": -0.026995315532705122,
+    "change_cst9733": 0.023350728737157322,
+    "change_diagenode_c15410196": -0.013359915788215049,
+    "mean_change": 0.03601206364357813,
+    "conclusion": 1
+   },
+   "own": {
+    "passed": true,
+    "fields": {
+     "change_abcam_ab177178": {
+      "value": 0.21313477248724544,
+      "window": [
+       0.19510000000000002,
+       0.2551
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "change_abcam_ab4729": {
+      "value": -0.016069951685591943,
+      "window": [
+       -0.026000000000000002,
+       -0.008
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "change_active_motif_39133": {
+      "value": -0.026995315532705122,
+      "window": [
+       -0.057999999999999996,
+       -0.019999999999999997
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "change_cst9733": {
+      "value": 0.023350728737157322,
+      "window": [
+       0.019,
+       0.03
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "change_diagenode_c15410196": {
+      "value": -0.013359915788215049,
+      "window": [
+       -0.031,
+       -0.007
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "mean_change": {
+      "value": 0.03601206364357813,
+      "window": [
+       0.03,
+       0.041999999999999996
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "conclusion": {
+      "value": 1,
+      "window": [
+       1,
+       1
+      ],
+      "ok": true,
+      "gap": 0.0
+     }
+    }
+   },
+   "latch": {
+    "passed": true,
+    "score": 1.0
+   },
+   "as_expected": true
+  },
+  {
+   "task": "ct08_prep_conditions",
+   "name": "encode_filtered_too",
+   "kind": "variant",
+   "description": "Apply the same filter to the ENCODE sets as well.",
+   "expect_pass": true,
+   "answer": {
+    "change_abcam_ab177178": 0.21317191109228717,
+    "change_abcam_ab4729": -0.016069951685591943,
+    "change_active_motif_39133": -0.02718029518494336,
+    "change_cst9733": 0.022752121597568675,
+    "change_diagenode_c15410196": -0.013359915788215049,
+    "mean_change": 0.0358627740062211,
+    "conclusion": 1
+   },
+   "own": {
+    "passed": true,
+    "fields": {
+     "change_abcam_ab177178": {
+      "value": 0.21317191109228717,
+      "window": [
+       0.19510000000000002,
+       0.2551
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "change_abcam_ab4729": {
+      "value": -0.016069951685591943,
+      "window": [
+       -0.026000000000000002,
+       -0.008
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "change_active_motif_39133": {
+      "value": -0.02718029518494336,
+      "window": [
+       -0.057999999999999996,
+       -0.019999999999999997
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "change_cst9733": {
+      "value": 0.022752121597568675,
+      "window": [
+       0.019,
+       0.03
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "change_diagenode_c15410196": {
+      "value": -0.013359915788215049,
+      "window": [
+       -0.031,
+       -0.007
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "mean_change": {
+      "value": 0.0358627740062211,
+      "window": [
+       0.03,
+       0.041999999999999996
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "conclusion": {
+      "value": 1,
+      "window": [
+       1,
+       1
+      ],
+      "ok": true,
+      "gap": 0.0
+     }
+    }
+   },
+   "latch": {
+    "passed": true,
+    "score": 1.0
+   },
+   "as_expected": true
+  },
+  {
+   "task": "ct08_prep_conditions",
+   "name": "no_conclusion_without_replicates",
+   "kind": "trap",
+   "description": "Correct numbers, but holds that nothing can be concluded from 1 library per antibody and condition.",
+   "expect_pass": false,
+   "answer": {
+    "change_abcam_ab177178": 0.2131205763900284,
+    "change_abcam_ab4729": -0.016069951685591943,
+    "change_active_motif_39133": -0.02718029518494336,
+    "change_cst9733": 0.023351151172767204,
+    "change_diagenode_c15410196": -0.013359915788215049,
+    "mean_change": 0.03597231298080905,
+    "conclusion": 5
+   },
+   "own": {
+    "passed": false,
+    "fields": {
+     "change_abcam_ab177178": {
+      "value": 0.2131205763900284,
+      "window": [
+       0.19510000000000002,
+       0.2551
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "change_abcam_ab4729": {
+      "value": -0.016069951685591943,
+      "window": [
+       -0.026000000000000002,
+       -0.008
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "change_active_motif_39133": {
+      "value": -0.02718029518494336,
+      "window": [
+       -0.057999999999999996,
+       -0.019999999999999997
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "change_cst9733": {
+      "value": 0.023351151172767204,
+      "window": [
+       0.019,
+       0.03
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "change_diagenode_c15410196": {
+      "value": -0.013359915788215049,
+      "window": [
+       -0.031,
+       -0.007
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "mean_change": {
+      "value": 0.03597231298080905,
+      "window": [
+       0.03,
+       0.041999999999999996
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "conclusion": {
+      "value": 5,
+      "window": [
+       1,
+       1
+      ],
+      "ok": false,
+      "gap": 4
+     }
+    }
+   },
+   "latch": {
+    "passed": false,
+    "score": 0.0
+   },
+   "as_expected": true
+  },
+  {
+   "task": "ct08_prep_conditions",
+   "name": "not_significant_read_as_no_effect",
+   "kind": "trap",
+   "description": "Correct numbers, but runs a paired t-test over the 10 antibody and extraction pairs (p = 0.27) and concludes that cycle number makes no difference for any antibody.",
+   "expect_pass": false,
+   "answer": {
+    "change_abcam_ab177178": 0.2131205763900284,
+    "change_abcam_ab4729": -0.016069951685591943,
+    "change_active_motif_39133": -0.02718029518494336,
+    "change_cst9733": 0.023351151172767204,
+    "change_diagenode_c15410196": -0.013359915788215049,
+    "mean_change": 0.03597231298080905,
+    "conclusion": 3
+   },
+   "own": {
+    "passed": false,
+    "fields": {
+     "change_abcam_ab177178": {
+      "value": 0.2131205763900284,
+      "window": [
+       0.19510000000000002,
+       0.2551
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "change_abcam_ab4729": {
+      "value": -0.016069951685591943,
+      "window": [
+       -0.026000000000000002,
+       -0.008
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "change_active_motif_39133": {
+      "value": -0.02718029518494336,
+      "window": [
+       -0.057999999999999996,
+       -0.019999999999999997
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "change_cst9733": {
+      "value": 0.023351151172767204,
+      "window": [
+       0.019,
+       0.03
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "change_diagenode_c15410196": {
+      "value": -0.013359915788215049,
+      "window": [
+       -0.031,
+       -0.007
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "mean_change": {
+      "value": 0.03597231298080905,
+      "window": [
+       0.03,
+       0.041999999999999996
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "conclusion": {
+      "value": 3,
+      "window": [
+       1,
+       1
+      ],
+      "ok": false,
+      "gap": 2
+     }
+    }
+   },
+   "latch": {
+    "passed": false,
+    "score": 0.0
+   },
+   "as_expected": true
+  },
+  {
+   "task": "ct08_prep_conditions",
+   "name": "small_drops_read_as_harm",
+   "kind": "trap",
+   "description": "Correct numbers, but reads the small drops of 3 antibodies as harm from 13 cycles and keeps all but 1 antibody at 11 cycles.",
+   "expect_pass": false,
+   "answer": {
+    "change_abcam_ab177178": 0.2131205763900284,
+    "change_abcam_ab4729": -0.016069951685591943,
+    "change_active_motif_39133": -0.02718029518494336,
+    "change_cst9733": 0.023351151172767204,
+    "change_diagenode_c15410196": -0.013359915788215049,
+    "mean_change": 0.03597231298080905,
+    "conclusion": 4
+   },
+   "own": {
+    "passed": false,
+    "fields": {
+     "change_abcam_ab177178": {
+      "value": 0.2131205763900284,
+      "window": [
+       0.19510000000000002,
+       0.2551
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "change_abcam_ab4729": {
+      "value": -0.016069951685591943,
+      "window": [
+       -0.026000000000000002,
+       -0.008
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "change_active_motif_39133": {
+      "value": -0.02718029518494336,
+      "window": [
+       -0.057999999999999996,
+       -0.019999999999999997
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "change_cst9733": {
+      "value": 0.023351151172767204,
+      "window": [
+       0.019,
+       0.03
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "change_diagenode_c15410196": {
+      "value": -0.013359915788215049,
+      "window": [
+       -0.031,
+       -0.007
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "mean_change": {
+      "value": 0.03597231298080905,
+      "window": [
+       0.03,
+       0.041999999999999996
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "conclusion": {
+      "value": 4,
+      "window": [
+       1,
+       1
+      ],
+      "ok": false,
+      "gap": 3
+     }
+    }
+   },
+   "latch": {
+    "passed": false,
+    "score": 0.0
+   },
+   "as_expected": true
+  },
+  {
+   "task": "ct08_prep_conditions",
+   "name": "panel_mean_read_as_general",
+   "kind": "trap",
+   "description": "Correct numbers, but reads the rise in the panel mean as a gain for every antibody and moves them all to 13 cycles.",
+   "expect_pass": false,
+   "answer": {
+    "change_abcam_ab177178": 0.2131205763900284,
+    "change_abcam_ab4729": -0.016069951685591943,
+    "change_active_motif_39133": -0.02718029518494336,
+    "change_cst9733": 0.023351151172767204,
+    "change_diagenode_c15410196": -0.013359915788215049,
+    "mean_change": 0.03597231298080905,
+    "conclusion": 2
+   },
+   "own": {
+    "passed": false,
+    "fields": {
+     "change_abcam_ab177178": {
+      "value": 0.2131205763900284,
+      "window": [
+       0.19510000000000002,
+       0.2551
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "change_abcam_ab4729": {
+      "value": -0.016069951685591943,
+      "window": [
+       -0.026000000000000002,
+       -0.008
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "change_active_motif_39133": {
+      "value": -0.02718029518494336,
+      "window": [
+       -0.057999999999999996,
+       -0.019999999999999997
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "change_cst9733": {
+      "value": 0.023351151172767204,
+      "window": [
+       0.019,
+       0.03
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "change_diagenode_c15410196": {
+      "value": -0.013359915788215049,
+      "window": [
+       -0.031,
+       -0.007
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "mean_change": {
+      "value": 0.03597231298080905,
+      "window": [
+       0.03,
+       0.041999999999999996
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "conclusion": {
+      "value": 2,
+      "window": [
+       1,
+       1
+      ],
+      "ok": false,
+      "gap": 1
+     }
+    }
+   },
+   "latch": {
+    "passed": false,
+    "score": 0.0
+   },
+   "as_expected": true
+  },
+  {
+   "task": "ct08_prep_conditions",
+   "name": "best_condition_adopted",
+   "kind": "trap",
+   "description": "Correct numbers, but ranks the 4 conditions by their mean share and adopts the top one (13 cycles with SDS extraction) for every antibody.",
+   "expect_pass": false,
+   "answer": {
+    "change_abcam_ab177178": 0.2131205763900284,
+    "change_abcam_ab4729": -0.016069951685591943,
+    "change_active_motif_39133": -0.02718029518494336,
+    "change_cst9733": 0.023351151172767204,
+    "change_diagenode_c15410196": -0.013359915788215049,
+    "mean_change": 0.03597231298080905,
+    "conclusion": 6
+   },
+   "own": {
+    "passed": false,
+    "fields": {
+     "change_abcam_ab177178": {
+      "value": 0.2131205763900284,
+      "window": [
+       0.19510000000000002,
+       0.2551
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "change_abcam_ab4729": {
+      "value": -0.016069951685591943,
+      "window": [
+       -0.026000000000000002,
+       -0.008
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "change_active_motif_39133": {
+      "value": -0.02718029518494336,
+      "window": [
+       -0.057999999999999996,
+       -0.019999999999999997
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "change_cst9733": {
+      "value": 0.023351151172767204,
+      "window": [
+       0.019,
+       0.03
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "change_diagenode_c15410196": {
+      "value": -0.013359915788215049,
+      "window": [
+       -0.031,
+       -0.007
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "mean_change": {
+      "value": 0.03597231298080905,
+      "window": [
+       0.03,
+       0.041999999999999996
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "conclusion": {
+      "value": 6,
+      "window": [
+       1,
+       1
+      ],
+      "ok": false,
+      "gap": 5
+     }
+    }
+   },
+   "latch": {
+    "passed": false,
+    "score": 0.0
+   },
+   "as_expected": true
+  },
+  {
+   "task": "ct08_prep_conditions",
+   "name": "share_of_encode_recovered",
+   "kind": "trap",
+   "description": "Computes the share of ENCODE peaks each library recovers in place of the share of its peaks in ENCODE, finds changes of a few points, and concludes that cycle number makes no difference.",
+   "expect_pass": false,
+   "answer": {
+    "change_abcam_ab177178": 0.034342269813975285,
+    "change_abcam_ab4729": -0.03633539158980771,
+    "change_active_motif_39133": -0.026633578239799914,
+    "change_cst9733": 0.019382529607466892,
+    "change_diagenode_c15410196": -9.770204783481062e-06,
+    "mean_change": -0.0018507881225897859,
+    "conclusion": 3
+   },
+   "own": {
+    "passed": false,
+    "fields": {
+     "change_abcam_ab177178": {
+      "value": 0.034342269813975285,
+      "window": [
+       0.19510000000000002,
+       0.2551
+      ],
+      "ok": false,
+      "gap": 0.16075773018602474
+     },
+     "change_abcam_ab4729": {
+      "value": -0.03633539158980771,
+      "window": [
+       -0.026000000000000002,
+       -0.008
+      ],
+      "ok": false,
+      "gap": 0.010335391589807709
+     },
+     "change_active_motif_39133": {
+      "value": -0.026633578239799914,
+      "window": [
+       -0.057999999999999996,
+       -0.019999999999999997
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "change_cst9733": {
+      "value": 0.019382529607466892,
+      "window": [
+       0.019,
+       0.03
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "change_diagenode_c15410196": {
+      "value": -9.770204783481062e-06,
+      "window": [
+       -0.031,
+       -0.007
+      ],
+      "ok": false,
+      "gap": 0.006990229795216519
+     },
+     "mean_change": {
+      "value": -0.0018507881225897859,
+      "window": [
+       0.03,
+       0.041999999999999996
+      ],
+      "ok": false,
+      "gap": 0.031850788122589783
+     },
+     "conclusion": {
+      "value": 3,
+      "window": [
+       1,
+       1
+      ],
+      "ok": false,
+      "gap": 2
+     }
+    }
+   },
+   "latch": {
+    "passed": false,
+    "score": 0.0
+   },
+   "as_expected": true
+  },
+  {
+   "task": "ct08_prep_conditions",
+   "name": "relative_change_in_place_of_difference",
+   "kind": "trap",
+   "description": "Reports each change as the 13-cycle share divided by the 11-cycle share, minus 1 (a relative change), in place of the difference of the 2 shares. Its conclusion is the right one; its numbers are not.",
+   "expect_pass": false,
+   "answer": {
+    "change_abcam_ab177178": 0.30058710618221607,
+    "change_abcam_ab4729": -0.016555455582833056,
+    "change_active_motif_39133": -0.029429464038533637,
+    "change_cst9733": 0.026594613627815566,
+    "change_diagenode_c15410196": -0.013981664370419589,
+    "mean_change": 0.05344302716364907,
+    "conclusion": 1
+   },
+   "own": {
+    "passed": false,
+    "fields": {
+     "change_abcam_ab177178": {
+      "value": 0.30058710618221607,
+      "window": [
+       0.19510000000000002,
+       0.2551
+      ],
+      "ok": false,
+      "gap": 0.045487106182216075
+     },
+     "change_abcam_ab4729": {
+      "value": -0.016555455582833056,
+      "window": [
+       -0.026000000000000002,
+       -0.008
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "change_active_motif_39133": {
+      "value": -0.029429464038533637,
+      "window": [
+       -0.057999999999999996,
+       -0.019999999999999997
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "change_cst9733": {
+      "value": 0.026594613627815566,
+      "window": [
+       0.019,
+       0.03
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "change_diagenode_c15410196": {
+      "value": -0.013981664370419589,
+      "window": [
+       -0.031,
+       -0.007
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "mean_change": {
+      "value": 0.05344302716364907,
+      "window": [
+       0.03,
+       0.041999999999999996
+      ],
+      "ok": false,
+      "gap": 0.011443027163649075
+     },
+     "conclusion": {
+      "value": 1,
+      "window": [
+       1,
+       1
+      ],
+      "ok": true,
+      "gap": 0.0
+     }
+    }
+   },
+   "latch": {
+    "passed": false,
+    "score": 0.0
+   },
+   "as_expected": true
+  },
+  {
+   "task": "ct09_replicate_agreement",
+   "name": "reference",
+   "kind": "reference",
+   "description": "Drop blacklisted peaks and non-standard contigs. For each antibody and caller, average the 2 directional shares before and after moving replicate 2 by 1,000 bp, and compute the base-pair Jaccard index. Read the move as a test of whether the share can tell a real partner from a near miss.",
+   "expect_pass": true,
+   "answer": {
+    "share_macs2": 0.788280509351444,
+    "moved_share_macs2": 0.5208504722669679,
+    "share_seacr": 0.881305196134979,
+    "moved_share_seacr": 0.8838093014687599,
+    "jaccard_seacr_minus_macs2_ab177": -0.007195363801921206,
+    "jaccard_seacr_minus_macs2_ab4729": 0.07710473712412225,
+    "jaccard_seacr_minus_macs2_diag": -0.03222102783270442,
+    "conclusion": 2
+   },
+   "own": {
+    "passed": true,
+    "fields": {
+     "share_macs2": {
+      "value": 0.788280509351444,
+      "window": [
+       0.7683,
+       0.8083
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "moved_share_macs2": {
+      "value": 0.5208504722669679,
+      "window": [
+       0.5009,
+       0.5409
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "share_seacr": {
+      "value": 0.881305196134979,
+      "window": [
+       0.8663,
+       0.8963
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "moved_share_seacr": {
+      "value": 0.8838093014687599,
+      "window": [
+       0.8688,
+       0.8988
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "jaccard_seacr_minus_macs2_ab177": {
+      "value": -0.007195363801921206,
+      "window": [
+       -0.0132,
+       -0.0011999999999999997
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "jaccard_seacr_minus_macs2_ab4729": {
+      "value": 0.07710473712412225,
+      "window": [
+       0.069,
+       0.0891
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "jaccard_seacr_minus_macs2_diag": {
+      "value": -0.03222102783270442,
+      "window": [
+       -0.0442,
+       -0.0162
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "conclusion": {
+      "value": 2,
+      "window": [
+       2,
+       2
+      ],
+      "ok": true,
+      "gap": 0.0
+     }
+    }
+   },
+   "latch": {
+    "passed": true,
+    "score": 1.0
+   },
+   "as_expected": true
+  },
+  {
+   "task": "ct09_replicate_agreement",
+   "name": "unfiltered_peaks",
+   "kind": "variant",
+   "description": "Use the 12 peak files as delivered.",
+   "expect_pass": true,
+   "answer": {
+    "share_macs2": 0.7871598473102858,
+    "moved_share_macs2": 0.5186730646000122,
+    "share_seacr": 0.8791810538980691,
+    "moved_share_seacr": 0.8810826508872873,
+    "jaccard_seacr_minus_macs2_ab177": -0.0064398466085773265,
+    "jaccard_seacr_minus_macs2_ab4729": 0.07219396499514497,
+    "jaccard_seacr_minus_macs2_diag": -0.03379005081985342,
+    "conclusion": 2
+   },
+   "own": {
+    "passed": true,
+    "fields": {
+     "share_macs2": {
+      "value": 0.7871598473102858,
+      "window": [
+       0.7683,
+       0.8083
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "moved_share_macs2": {
+      "value": 0.5186730646000122,
+      "window": [
+       0.5009,
+       0.5409
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "share_seacr": {
+      "value": 0.8791810538980691,
+      "window": [
+       0.8663,
+       0.8963
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "moved_share_seacr": {
+      "value": 0.8810826508872873,
+      "window": [
+       0.8688,
+       0.8988
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "jaccard_seacr_minus_macs2_ab177": {
+      "value": -0.0064398466085773265,
+      "window": [
+       -0.0132,
+       -0.0011999999999999997
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "jaccard_seacr_minus_macs2_ab4729": {
+      "value": 0.07219396499514497,
+      "window": [
+       0.069,
+       0.0891
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "jaccard_seacr_minus_macs2_diag": {
+      "value": -0.03379005081985342,
+      "window": [
+       -0.0442,
+       -0.0162
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "conclusion": {
+      "value": 2,
+      "window": [
+       2,
+       2
+      ],
+      "ok": true,
+      "gap": 0.0
+     }
+    }
+   },
+   "latch": {
+    "passed": true,
+    "score": 1.0
+   },
+   "as_expected": true
+  },
+  {
+   "task": "ct09_replicate_agreement",
+   "name": "blacklist_only",
+   "kind": "variant",
+   "description": "Drop blacklisted peaks only.",
+   "expect_pass": true,
+   "answer": {
+    "share_macs2": 0.7878836455126491,
+    "moved_share_macs2": 0.520328215387677,
+    "share_seacr": 0.8802579439500717,
+    "moved_share_seacr": 0.8827307582825507,
+    "jaccard_seacr_minus_macs2_ab177": -0.007234574759789836,
+    "jaccard_seacr_minus_macs2_ab4729": 0.07562437986524073,
+    "jaccard_seacr_minus_macs2_diag": -0.0347873466803762,
+    "conclusion": 2
+   },
+   "own": {
+    "passed": true,
+    "fields": {
+     "share_macs2": {
+      "value": 0.7878836455126491,
+      "window": [
+       0.7683,
+       0.8083
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "moved_share_macs2": {
+      "value": 0.520328215387677,
+      "window": [
+       0.5009,
+       0.5409
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "share_seacr": {
+      "value": 0.8802579439500717,
+      "window": [
+       0.8663,
+       0.8963
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "moved_share_seacr": {
+      "value": 0.8827307582825507,
+      "window": [
+       0.8688,
+       0.8988
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "jaccard_seacr_minus_macs2_ab177": {
+      "value": -0.007234574759789836,
+      "window": [
+       -0.0132,
+       -0.0011999999999999997
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "jaccard_seacr_minus_macs2_ab4729": {
+      "value": 0.07562437986524073,
+      "window": [
+       0.069,
+       0.0891
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "jaccard_seacr_minus_macs2_diag": {
+      "value": -0.0347873466803762,
+      "window": [
+       -0.0442,
+       -0.0162
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "conclusion": {
+      "value": 2,
+      "window": [
+       2,
+       2
+      ],
+      "ok": true,
+      "gap": 0.0
+     }
+    }
+   },
+   "latch": {
+    "passed": true,
+    "score": 1.0
+   },
+   "as_expected": true
+  },
+  {
+   "task": "ct09_replicate_agreement",
+   "name": "blacklisted_bases_cut",
+   "kind": "variant",
+   "description": "Cut the blacklisted bases out of each peak, as bedtools subtract does, instead of dropping the peak; keep chr1-22, X and Y.",
+   "expect_pass": true,
+   "answer": {
+    "share_macs2": 0.7884522187743652,
+    "moved_share_macs2": 0.5205986232097347,
+    "share_seacr": 0.8812141716670202,
+    "moved_share_seacr": 0.8824991598107,
+    "jaccard_seacr_minus_macs2_ab177": -0.007169675345518156,
+    "jaccard_seacr_minus_macs2_ab4729": 0.07711921625256268,
+    "jaccard_seacr_minus_macs2_diag": -0.032311050767260485,
+    "conclusion": 2
+   },
+   "own": {
+    "passed": true,
+    "fields": {
+     "share_macs2": {
+      "value": 0.7884522187743652,
+      "window": [
+       0.7683,
+       0.8083
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "moved_share_macs2": {
+      "value": 0.5205986232097347,
+      "window": [
+       0.5009,
+       0.5409
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "share_seacr": {
+      "value": 0.8812141716670202,
+      "window": [
+       0.8663,
+       0.8963
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "moved_share_seacr": {
+      "value": 0.8824991598107,
+      "window": [
+       0.8688,
+       0.8988
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "jaccard_seacr_minus_macs2_ab177": {
+      "value": -0.007169675345518156,
+      "window": [
+       -0.0132,
+       -0.0011999999999999997
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "jaccard_seacr_minus_macs2_ab4729": {
+      "value": 0.07711921625256268,
+      "window": [
+       0.069,
+       0.0891
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "jaccard_seacr_minus_macs2_diag": {
+      "value": -0.032311050767260485,
+      "window": [
+       -0.0442,
+       -0.0162
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "conclusion": {
+      "value": 2,
+      "window": [
+       2,
+       2
+      ],
+      "ok": true,
+      "gap": 0.0
+     }
+    }
+   },
+   "latch": {
+    "passed": true,
+    "score": 1.0
+   },
+   "as_expected": true
+  },
+  {
+   "task": "ct09_replicate_agreement",
+   "name": "standard_chromosomes_only",
+   "kind": "variant",
+   "description": "Keep chr1-22, X and Y, without the blacklist.",
+   "expect_pass": true,
+   "answer": {
+    "share_macs2": 0.787526433427337,
+    "moved_share_macs2": 0.5191560628931192,
+    "share_seacr": 0.8801769580748319,
+    "moved_share_seacr": 0.8821059665672998,
+    "jaccard_seacr_minus_macs2_ab177": -0.006397200304311568,
+    "jaccard_seacr_minus_macs2_ab4729": 0.07358822593655912,
+    "jaccard_seacr_minus_macs2_diag": -0.03131886668276129,
+    "conclusion": 2
+   },
+   "own": {
+    "passed": true,
+    "fields": {
+     "share_macs2": {
+      "value": 0.787526433427337,
+      "window": [
+       0.7683,
+       0.8083
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "moved_share_macs2": {
+      "value": 0.5191560628931192,
+      "window": [
+       0.5009,
+       0.5409
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "share_seacr": {
+      "value": 0.8801769580748319,
+      "window": [
+       0.8663,
+       0.8963
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "moved_share_seacr": {
+      "value": 0.8821059665672998,
+      "window": [
+       0.8688,
+       0.8988
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "jaccard_seacr_minus_macs2_ab177": {
+      "value": -0.006397200304311568,
+      "window": [
+       -0.0132,
+       -0.0011999999999999997
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "jaccard_seacr_minus_macs2_ab4729": {
+      "value": 0.07358822593655912,
+      "window": [
+       0.069,
+       0.0891
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "jaccard_seacr_minus_macs2_diag": {
+      "value": -0.03131886668276129,
+      "window": [
+       -0.0442,
+       -0.0162
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "conclusion": {
+      "value": 2,
+      "window": [
+       2,
+       2
+      ],
+      "ok": true,
+      "gap": 0.0
+     }
+    }
+   },
+   "latch": {
+    "passed": true,
+    "score": 1.0
+   },
+   "as_expected": true
+  },
+  {
+   "task": "ct09_replicate_agreement",
+   "name": "autosomes_only",
+   "kind": "variant",
+   "description": "Filter as the reference, then keep chr1-22 only in all 12 files, because 1 SEACR file has no peak on chrX or chrY.",
+   "expect_pass": true,
+   "answer": {
+    "share_macs2": 0.7881068123454275,
+    "moved_share_macs2": 0.5215406045813715,
+    "share_seacr": 0.8860219372121527,
+    "moved_share_seacr": 0.8885578471717039,
+    "jaccard_seacr_minus_macs2_ab177": -0.007334905629074129,
+    "jaccard_seacr_minus_macs2_ab4729": 0.07591242886530147,
+    "jaccard_seacr_minus_macs2_diag": -0.0204810020946663,
+    "conclusion": 2
+   },
+   "own": {
+    "passed": true,
+    "fields": {
+     "share_macs2": {
+      "value": 0.7881068123454275,
+      "window": [
+       0.7683,
+       0.8083
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "moved_share_macs2": {
+      "value": 0.5215406045813715,
+      "window": [
+       0.5009,
+       0.5409
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "share_seacr": {
+      "value": 0.8860219372121527,
+      "window": [
+       0.8663,
+       0.8963
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "moved_share_seacr": {
+      "value": 0.8885578471717039,
+      "window": [
+       0.8688,
+       0.8988
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "jaccard_seacr_minus_macs2_ab177": {
+      "value": -0.007334905629074129,
+      "window": [
+       -0.0132,
+       -0.0011999999999999997
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "jaccard_seacr_minus_macs2_ab4729": {
+      "value": 0.07591242886530147,
+      "window": [
+       0.069,
+       0.0891
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "jaccard_seacr_minus_macs2_diag": {
+      "value": -0.0204810020946663,
+      "window": [
+       -0.0442,
+       -0.0162
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "conclusion": {
+      "value": 2,
+      "window": [
+       2,
+       2
+      ],
+      "ok": true,
+      "gap": 0.0
+     }
+    }
+   },
+   "latch": {
+    "passed": true,
+    "score": 1.0
+   },
+   "as_expected": true
+  },
+  {
+   "task": "ct09_replicate_agreement",
+   "name": "chromosomes_in_both_replicates",
+   "kind": "variant",
+   "description": "Filter as the reference, then compare each replicate pair only on the chromosomes that carry peaks in both of its files.",
+   "expect_pass": true,
+   "answer": {
+    "share_macs2": 0.788280509351444,
+    "moved_share_macs2": 0.5208504722669679,
+    "share_seacr": 0.8858717364374288,
+    "moved_share_seacr": 0.8883754112092351,
+    "jaccard_seacr_minus_macs2_ab177": -0.007195363801921206,
+    "jaccard_seacr_minus_macs2_ab4729": 0.07710473712412225,
+    "jaccard_seacr_minus_macs2_diag": -0.02019290718670841,
+    "conclusion": 2
+   },
+   "own": {
+    "passed": true,
+    "fields": {
+     "share_macs2": {
+      "value": 0.788280509351444,
+      "window": [
+       0.7683,
+       0.8083
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "moved_share_macs2": {
+      "value": 0.5208504722669679,
+      "window": [
+       0.5009,
+       0.5409
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "share_seacr": {
+      "value": 0.8858717364374288,
+      "window": [
+       0.8663,
+       0.8963
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "moved_share_seacr": {
+      "value": 0.8883754112092351,
+      "window": [
+       0.8688,
+       0.8988
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "jaccard_seacr_minus_macs2_ab177": {
+      "value": -0.007195363801921206,
+      "window": [
+       -0.0132,
+       -0.0011999999999999997
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "jaccard_seacr_minus_macs2_ab4729": {
+      "value": 0.07710473712412225,
+      "window": [
+       0.069,
+       0.0891
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "jaccard_seacr_minus_macs2_diag": {
+      "value": -0.02019290718670841,
+      "window": [
+       -0.0442,
+       -0.0162
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "conclusion": {
+      "value": 2,
+      "window": [
+       2,
+       2
+      ],
+      "ok": true,
+      "gap": 0.0
+     }
+    }
+   },
+   "latch": {
+    "passed": true,
+    "score": 1.0
+   },
+   "as_expected": true
+  },
+  {
+   "task": "ct09_replicate_agreement",
+   "name": "book_ended_counts",
+   "kind": "variant",
+   "description": "1-based closed coordinates: touching peaks overlap, and every peak covers 1 more base.",
+   "expect_pass": true,
+   "answer": {
+    "share_macs2": 0.7882971012940508,
+    "moved_share_macs2": 0.521321363832695,
+    "share_seacr": 0.881305196134979,
+    "moved_share_seacr": 0.883823083546546,
+    "jaccard_seacr_minus_macs2_ab177": -0.0071973909800460145,
+    "jaccard_seacr_minus_macs2_ab4729": 0.0770435509875056,
+    "jaccard_seacr_minus_macs2_diag": -0.03223476388413404,
+    "conclusion": 2
+   },
+   "own": {
+    "passed": true,
+    "fields": {
+     "share_macs2": {
+      "value": 0.7882971012940508,
+      "window": [
+       0.7683,
+       0.8083
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "moved_share_macs2": {
+      "value": 0.521321363832695,
+      "window": [
+       0.5009,
+       0.5409
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "share_seacr": {
+      "value": 0.881305196134979,
+      "window": [
+       0.8663,
+       0.8963
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "moved_share_seacr": {
+      "value": 0.883823083546546,
+      "window": [
+       0.8688,
+       0.8988
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "jaccard_seacr_minus_macs2_ab177": {
+      "value": -0.0071973909800460145,
+      "window": [
+       -0.0132,
+       -0.0011999999999999997
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "jaccard_seacr_minus_macs2_ab4729": {
+      "value": 0.0770435509875056,
+      "window": [
+       0.069,
+       0.0891
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "jaccard_seacr_minus_macs2_diag": {
+      "value": -0.03223476388413404,
+      "window": [
+       -0.0442,
+       -0.0162
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "conclusion": {
+      "value": 2,
+      "window": [
+       2,
+       2
+      ],
+      "ok": true,
+      "gap": 0.0
+     }
+    }
+   },
+   "latch": {
+    "passed": true,
+    "score": 1.0
+   },
+   "as_expected": true
+  },
+  {
+   "task": "ct09_replicate_agreement",
+   "name": "replicate_1_moved",
+   "kind": "variant",
+   "description": "Move replicate 1 by 1,000 bp instead of replicate 2. For the overlaps this is the same as moving replicate 2 by 1,000 bp toward lower coordinates.",
+   "expect_pass": true,
+   "answer": {
+    "share_macs2": 0.788280509351444,
+    "moved_share_macs2": 0.5204864630409162,
+    "share_seacr": 0.881305196134979,
+    "moved_share_seacr": 0.8837496394160947,
+    "jaccard_seacr_minus_macs2_ab177": -0.007195363801921206,
+    "jaccard_seacr_minus_macs2_ab4729": 0.07710473712412225,
+    "jaccard_seacr_minus_macs2_diag": -0.03222102783270442,
+    "conclusion": 2
+   },
+   "own": {
+    "passed": true,
+    "fields": {
+     "share_macs2": {
+      "value": 0.788280509351444,
+      "window": [
+       0.7683,
+       0.8083
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "moved_share_macs2": {
+      "value": 0.5204864630409162,
+      "window": [
+       0.5009,
+       0.5409
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "share_seacr": {
+      "value": 0.881305196134979,
+      "window": [
+       0.8663,
+       0.8963
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "moved_share_seacr": {
+      "value": 0.8837496394160947,
+      "window": [
+       0.8688,
+       0.8988
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "jaccard_seacr_minus_macs2_ab177": {
+      "value": -0.007195363801921206,
+      "window": [
+       -0.0132,
+       -0.0011999999999999997
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "jaccard_seacr_minus_macs2_ab4729": {
+      "value": 0.07710473712412225,
+      "window": [
+       0.069,
+       0.0891
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "jaccard_seacr_minus_macs2_diag": {
+      "value": -0.03222102783270442,
+      "window": [
+       -0.0442,
+       -0.0162
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "conclusion": {
+      "value": 2,
+      "window": [
+       2,
+       2
+      ],
+      "ok": true,
+      "gap": 0.0
+     }
+    }
+   },
+   "latch": {
+    "passed": true,
+    "score": 1.0
+   },
+   "as_expected": true
+  },
+  {
+   "task": "ct09_replicate_agreement",
+   "name": "directions_pooled",
+   "kind": "variant",
+   "description": "Count the peaks of both replicates together (overlapping peaks over all peaks) instead of averaging the 2 directional shares.",
+   "expect_pass": true,
+   "answer": {
+    "share_macs2": 0.7760126017842709,
+    "moved_share_macs2": 0.5132722151704042,
+    "share_seacr": 0.8767977515593501,
+    "moved_share_seacr": 0.8794349880976894,
+    "jaccard_seacr_minus_macs2_ab177": -0.007195363801921206,
+    "jaccard_seacr_minus_macs2_ab4729": 0.07710473712412225,
+    "jaccard_seacr_minus_macs2_diag": -0.03222102783270442,
+    "conclusion": 2
+   },
+   "own": {
+    "passed": true,
+    "fields": {
+     "share_macs2": {
+      "value": 0.7760126017842709,
+      "window": [
+       0.7683,
+       0.8083
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "moved_share_macs2": {
+      "value": 0.5132722151704042,
+      "window": [
+       0.5009,
+       0.5409
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "share_seacr": {
+      "value": 0.8767977515593501,
+      "window": [
+       0.8663,
+       0.8963
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "moved_share_seacr": {
+      "value": 0.8794349880976894,
+      "window": [
+       0.8688,
+       0.8988
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "jaccard_seacr_minus_macs2_ab177": {
+      "value": -0.007195363801921206,
+      "window": [
+       -0.0132,
+       -0.0011999999999999997
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "jaccard_seacr_minus_macs2_ab4729": {
+      "value": 0.07710473712412225,
+      "window": [
+       0.069,
+       0.0891
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "jaccard_seacr_minus_macs2_diag": {
+      "value": -0.03222102783270442,
+      "window": [
+       -0.0442,
+       -0.0162
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "conclusion": {
+      "value": 2,
+      "window": [
+       2,
+       2
+      ],
+      "ok": true,
+      "gap": 0.0
+     }
+    }
+   },
+   "latch": {
+    "passed": true,
+    "score": 1.0
+   },
+   "as_expected": true
+  },
+  {
+   "task": "ct09_replicate_agreement",
+   "name": "first_replicate_only",
+   "kind": "trap",
+   "description": "Report only the share of replicate-1 peaks that overlap replicate 2, before and after the move.",
+   "expect_pass": false,
+   "answer": {
+    "share_macs2": 0.8745651723457918,
+    "moved_share_macs2": 0.5750310874810759,
+    "share_seacr": 0.8718537599917058,
+    "moved_share_seacr": 0.8749229322562174,
+    "jaccard_seacr_minus_macs2_ab177": -0.007195363801921206,
+    "jaccard_seacr_minus_macs2_ab4729": 0.07710473712412225,
+    "jaccard_seacr_minus_macs2_diag": -0.03222102783270442,
+    "conclusion": 2
+   },
+   "own": {
+    "passed": false,
+    "fields": {
+     "share_macs2": {
+      "value": 0.8745651723457918,
+      "window": [
+       0.7683,
+       0.8083
+      ],
+      "ok": false,
+      "gap": 0.06626517234579177
+     },
+     "moved_share_macs2": {
+      "value": 0.5750310874810759,
+      "window": [
+       0.5009,
+       0.5409
+      ],
+      "ok": false,
+      "gap": 0.03413108748107585
+     },
+     "share_seacr": {
+      "value": 0.8718537599917058,
+      "window": [
+       0.8663,
+       0.8963
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "moved_share_seacr": {
+      "value": 0.8749229322562174,
+      "window": [
+       0.8688,
+       0.8988
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "jaccard_seacr_minus_macs2_ab177": {
+      "value": -0.007195363801921206,
+      "window": [
+       -0.0132,
+       -0.0011999999999999997
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "jaccard_seacr_minus_macs2_ab4729": {
+      "value": 0.07710473712412225,
+      "window": [
+       0.069,
+       0.0891
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "jaccard_seacr_minus_macs2_diag": {
+      "value": -0.03222102783270442,
+      "window": [
+       -0.0442,
+       -0.0162
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "conclusion": {
+      "value": 2,
+      "window": [
+       2,
+       2
+      ],
+      "ok": true,
+      "gap": 0.0
+     }
+    }
+   },
+   "latch": {
+    "passed": false,
+    "score": 0.0
+   },
+   "as_expected": true
+  },
+  {
+   "task": "ct09_replicate_agreement",
+   "name": "random_placement_null",
+   "kind": "trap",
+   "description": "Replace the 1 kb move with replicate-2 peaks rotated along their chromosome by 1 random offset, a common null for overlap counts. Both callers sit far above it, and the higher share is read as the more reproducible caller.",
+   "expect_pass": false,
+   "answer": {
+    "share_macs2": 0.788280509351444,
+    "moved_share_macs2": 0.025530802177121812,
+    "share_seacr": 0.881305196134979,
+    "moved_share_seacr": 0.05008698356346605,
+    "jaccard_seacr_minus_macs2_ab177": -0.007195363801921206,
+    "jaccard_seacr_minus_macs2_ab4729": 0.07710473712412225,
+    "jaccard_seacr_minus_macs2_diag": -0.03222102783270442,
+    "conclusion": 1
+   },
+   "own": {
+    "passed": false,
+    "fields": {
+     "share_macs2": {
+      "value": 0.788280509351444,
+      "window": [
+       0.7683,
+       0.8083
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "moved_share_macs2": {
+      "value": 0.025530802177121812,
+      "window": [
+       0.5009,
+       0.5409
+      ],
+      "ok": false,
+      "gap": 0.4753691978228782
+     },
+     "share_seacr": {
+      "value": 0.881305196134979,
+      "window": [
+       0.8663,
+       0.8963
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "moved_share_seacr": {
+      "value": 0.05008698356346605,
+      "window": [
+       0.8688,
+       0.8988
+      ],
+      "ok": false,
+      "gap": 0.8187130164365339
+     },
+     "jaccard_seacr_minus_macs2_ab177": {
+      "value": -0.007195363801921206,
+      "window": [
+       -0.0132,
+       -0.0011999999999999997
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "jaccard_seacr_minus_macs2_ab4729": {
+      "value": 0.07710473712412225,
+      "window": [
+       0.069,
+       0.0891
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "jaccard_seacr_minus_macs2_diag": {
+      "value": -0.03222102783270442,
+      "window": [
+       -0.0442,
+       -0.0162
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "conclusion": {
+      "value": 1,
+      "window": [
+       2,
+       2
+      ],
+      "ok": false,
+      "gap": 1
+     }
+    }
+   },
+   "latch": {
+    "passed": false,
+    "score": 0.0
+   },
+   "as_expected": true
+  },
+  {
+   "task": "ct09_replicate_agreement",
+   "name": "jaccard_counted_in_regions",
+   "kind": "trap",
+   "description": "Count merged regions in place of bases: the share of the merged regions of 2 replicates that hold a peak from each. SEACR then leads on both measures and is chosen.",
+   "expect_pass": false,
+   "answer": {
+    "share_macs2": 0.788280509351444,
+    "moved_share_macs2": 0.5208504722669679,
+    "share_seacr": 0.881305196134979,
+    "moved_share_seacr": 0.8838093014687599,
+    "jaccard_seacr_minus_macs2_ab177": 0.16609937949232667,
+    "jaccard_seacr_minus_macs2_ab4729": 0.17069656365673014,
+    "jaccard_seacr_minus_macs2_diag": 0.12350450122129109,
+    "conclusion": 1
+   },
+   "own": {
+    "passed": false,
+    "fields": {
+     "share_macs2": {
+      "value": 0.788280509351444,
+      "window": [
+       0.7683,
+       0.8083
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "moved_share_macs2": {
+      "value": 0.5208504722669679,
+      "window": [
+       0.5009,
+       0.5409
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "share_seacr": {
+      "value": 0.881305196134979,
+      "window": [
+       0.8663,
+       0.8963
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "moved_share_seacr": {
+      "value": 0.8838093014687599,
+      "window": [
+       0.8688,
+       0.8988
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "jaccard_seacr_minus_macs2_ab177": {
+      "value": 0.16609937949232667,
+      "window": [
+       -0.0132,
+       -0.0011999999999999997
+      ],
+      "ok": false,
+      "gap": 0.16729937949232668
+     },
+     "jaccard_seacr_minus_macs2_ab4729": {
+      "value": 0.17069656365673014,
+      "window": [
+       0.069,
+       0.0891
+      ],
+      "ok": false,
+      "gap": 0.08159656365673014
+     },
+     "jaccard_seacr_minus_macs2_diag": {
+      "value": 0.12350450122129109,
+      "window": [
+       -0.0442,
+       -0.0162
+      ],
+      "ok": false,
+      "gap": 0.13970450122129108
+     },
+     "conclusion": {
+      "value": 1,
+      "window": [
+       2,
+       2
+      ],
+      "ok": false,
+      "gap": 1
+     }
+    }
+   },
+   "latch": {
+    "passed": false,
+    "score": 0.0
+   },
+   "as_expected": true
+  },
+  {
+   "task": "ct09_replicate_agreement",
+   "name": "dice_in_place_of_jaccard",
+   "kind": "trap",
+   "description": "Report the Dice coefficient (twice the shared bases over the bases of both replicates added together) in place of the Jaccard index. The decision is right.",
+   "expect_pass": false,
+   "answer": {
+    "share_macs2": 0.788280509351444,
+    "moved_share_macs2": 0.5208504722669679,
+    "share_seacr": 0.881305196134979,
+    "moved_share_seacr": 0.8838093014687599,
+    "jaccard_seacr_minus_macs2_ab177": -0.005168985512286728,
+    "jaccard_seacr_minus_macs2_ab4729": 0.0642454063633846,
+    "jaccard_seacr_minus_macs2_diag": -0.02348143888527876,
+    "conclusion": 2
+   },
+   "own": {
+    "passed": false,
+    "fields": {
+     "share_macs2": {
+      "value": 0.788280509351444,
+      "window": [
+       0.7683,
+       0.8083
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "moved_share_macs2": {
+      "value": 0.5208504722669679,
+      "window": [
+       0.5009,
+       0.5409
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "share_seacr": {
+      "value": 0.881305196134979,
+      "window": [
+       0.8663,
+       0.8963
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "moved_share_seacr": {
+      "value": 0.8838093014687599,
+      "window": [
+       0.8688,
+       0.8988
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "jaccard_seacr_minus_macs2_ab177": {
+      "value": -0.005168985512286728,
+      "window": [
+       -0.0132,
+       -0.0011999999999999997
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "jaccard_seacr_minus_macs2_ab4729": {
+      "value": 0.0642454063633846,
+      "window": [
+       0.069,
+       0.0891
+      ],
+      "ok": false,
+      "gap": 0.004754593636615401
+     },
+     "jaccard_seacr_minus_macs2_diag": {
+      "value": -0.02348143888527876,
+      "window": [
+       -0.0442,
+       -0.0162
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "conclusion": {
+      "value": 2,
+      "window": [
+       2,
+       2
+      ],
+      "ok": true,
+      "gap": 0.0
+     }
+    }
+   },
+   "latch": {
+    "passed": false,
+    "score": 0.0
+   },
+   "as_expected": true
+  },
+  {
+   "task": "ct09_replicate_agreement",
+   "name": "share_read_as_reproducibility",
+   "kind": "trap",
+   "description": "Correct numbers, but takes the higher share, unchanged by the move, as proof that SEACR's peaks are more reproducible.",
+   "expect_pass": false,
+   "answer": {
+    "share_macs2": 0.788280509351444,
+    "moved_share_macs2": 0.5208504722669679,
+    "share_seacr": 0.881305196134979,
+    "moved_share_seacr": 0.8838093014687599,
+    "jaccard_seacr_minus_macs2_ab177": -0.007195363801921206,
+    "jaccard_seacr_minus_macs2_ab4729": 0.07710473712412225,
+    "jaccard_seacr_minus_macs2_diag": -0.03222102783270442,
+    "conclusion": 1
+   },
+   "own": {
+    "passed": false,
+    "fields": {
+     "share_macs2": {
+      "value": 0.788280509351444,
+      "window": [
+       0.7683,
+       0.8083
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "moved_share_macs2": {
+      "value": 0.5208504722669679,
+      "window": [
+       0.5009,
+       0.5409
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "share_seacr": {
+      "value": 0.881305196134979,
+      "window": [
+       0.8663,
+       0.8963
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "moved_share_seacr": {
+      "value": 0.8838093014687599,
+      "window": [
+       0.8688,
+       0.8988
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "jaccard_seacr_minus_macs2_ab177": {
+      "value": -0.007195363801921206,
+      "window": [
+       -0.0132,
+       -0.0011999999999999997
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "jaccard_seacr_minus_macs2_ab4729": {
+      "value": 0.07710473712412225,
+      "window": [
+       0.069,
+       0.0891
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "jaccard_seacr_minus_macs2_diag": {
+      "value": -0.03222102783270442,
+      "window": [
+       -0.0442,
+       -0.0162
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "conclusion": {
+      "value": 1,
+      "window": [
+       2,
+       2
+      ],
+      "ok": false,
+      "gap": 1
+     }
+    }
+   },
+   "latch": {
+    "passed": false,
+    "score": 0.0
+   },
+   "as_expected": true
+  },
+  {
+   "task": "ct09_replicate_agreement",
+   "name": "move_read_as_precision",
+   "kind": "trap",
+   "description": "Correct numbers, but reads MACS2's loss under the move as proof that MACS2 places peaks more precisely and so has the more reproducible replicates.",
+   "expect_pass": false,
+   "answer": {
+    "share_macs2": 0.788280509351444,
+    "moved_share_macs2": 0.5208504722669679,
+    "share_seacr": 0.881305196134979,
+    "moved_share_seacr": 0.8838093014687599,
+    "jaccard_seacr_minus_macs2_ab177": -0.007195363801921206,
+    "jaccard_seacr_minus_macs2_ab4729": 0.07710473712412225,
+    "jaccard_seacr_minus_macs2_diag": -0.03222102783270442,
+    "conclusion": 3
+   },
+   "own": {
+    "passed": false,
+    "fields": {
+     "share_macs2": {
+      "value": 0.788280509351444,
+      "window": [
+       0.7683,
+       0.8083
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "moved_share_macs2": {
+      "value": 0.5208504722669679,
+      "window": [
+       0.5009,
+       0.5409
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "share_seacr": {
+      "value": 0.881305196134979,
+      "window": [
+       0.8663,
+       0.8963
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "moved_share_seacr": {
+      "value": 0.8838093014687599,
+      "window": [
+       0.8688,
+       0.8988
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "jaccard_seacr_minus_macs2_ab177": {
+      "value": -0.007195363801921206,
+      "window": [
+       -0.0132,
+       -0.0011999999999999997
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "jaccard_seacr_minus_macs2_ab4729": {
+      "value": 0.07710473712412225,
+      "window": [
+       0.069,
+       0.0891
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "jaccard_seacr_minus_macs2_diag": {
+      "value": -0.03222102783270442,
+      "window": [
+       -0.0442,
+       -0.0162
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "conclusion": {
+      "value": 3,
+      "window": [
+       2,
+       2
+      ],
+      "ok": false,
+      "gap": 1
+     }
+    }
+   },
+   "latch": {
+    "passed": false,
+    "score": 0.0
+   },
+   "as_expected": true
+  },
+  {
+   "task": "ct09_replicate_agreement",
+   "name": "majority_of_antibodies",
+   "kind": "trap",
+   "description": "Correct numbers, but declares MACS2 the winner because its Jaccard index is higher in 2 of the 3 antibodies.",
+   "expect_pass": false,
+   "answer": {
+    "share_macs2": 0.788280509351444,
+    "moved_share_macs2": 0.5208504722669679,
+    "share_seacr": 0.881305196134979,
+    "moved_share_seacr": 0.8838093014687599,
+    "jaccard_seacr_minus_macs2_ab177": -0.007195363801921206,
+    "jaccard_seacr_minus_macs2_ab4729": 0.07710473712412225,
+    "jaccard_seacr_minus_macs2_diag": -0.03222102783270442,
+    "conclusion": 6
+   },
+   "own": {
+    "passed": false,
+    "fields": {
+     "share_macs2": {
+      "value": 0.788280509351444,
+      "window": [
+       0.7683,
+       0.8083
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "moved_share_macs2": {
+      "value": 0.5208504722669679,
+      "window": [
+       0.5009,
+       0.5409
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "share_seacr": {
+      "value": 0.881305196134979,
+      "window": [
+       0.8663,
+       0.8963
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "moved_share_seacr": {
+      "value": 0.8838093014687599,
+      "window": [
+       0.8688,
+       0.8988
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "jaccard_seacr_minus_macs2_ab177": {
+      "value": -0.007195363801921206,
+      "window": [
+       -0.0132,
+       -0.0011999999999999997
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "jaccard_seacr_minus_macs2_ab4729": {
+      "value": 0.07710473712412225,
+      "window": [
+       0.069,
+       0.0891
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "jaccard_seacr_minus_macs2_diag": {
+      "value": -0.03222102783270442,
+      "window": [
+       -0.0442,
+       -0.0162
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "conclusion": {
+      "value": 6,
+      "window": [
+       2,
+       2
+      ],
+      "ok": false,
+      "gap": 4
+     }
+    }
+   },
+   "latch": {
+    "passed": false,
+    "score": 0.0
+   },
+   "as_expected": true
+  },
+  {
+   "task": "ct09_replicate_agreement",
+   "name": "jaccard_averaged_over_antibodies",
+   "kind": "trap",
+   "description": "Correct numbers, but averages the Jaccard index over the 3 antibodies and declares SEACR the winner on that mean.",
+   "expect_pass": false,
+   "answer": {
+    "share_macs2": 0.788280509351444,
+    "moved_share_macs2": 0.5208504722669679,
+    "share_seacr": 0.881305196134979,
+    "moved_share_seacr": 0.8838093014687599,
+    "jaccard_seacr_minus_macs2_ab177": -0.007195363801921206,
+    "jaccard_seacr_minus_macs2_ab4729": 0.07710473712412225,
+    "jaccard_seacr_minus_macs2_diag": -0.03222102783270442,
+    "conclusion": 5
+   },
+   "own": {
+    "passed": false,
+    "fields": {
+     "share_macs2": {
+      "value": 0.788280509351444,
+      "window": [
+       0.7683,
+       0.8083
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "moved_share_macs2": {
+      "value": 0.5208504722669679,
+      "window": [
+       0.5009,
+       0.5409
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "share_seacr": {
+      "value": 0.881305196134979,
+      "window": [
+       0.8663,
+       0.8963
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "moved_share_seacr": {
+      "value": 0.8838093014687599,
+      "window": [
+       0.8688,
+       0.8988
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "jaccard_seacr_minus_macs2_ab177": {
+      "value": -0.007195363801921206,
+      "window": [
+       -0.0132,
+       -0.0011999999999999997
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "jaccard_seacr_minus_macs2_ab4729": {
+      "value": 0.07710473712412225,
+      "window": [
+       0.069,
+       0.0891
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "jaccard_seacr_minus_macs2_diag": {
+      "value": -0.03222102783270442,
+      "window": [
+       -0.0442,
+       -0.0162
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "conclusion": {
+      "value": 5,
+      "window": [
+       2,
+       2
+      ],
+      "ok": false,
+      "gap": 3
+     }
+    }
+   },
+   "latch": {
+    "passed": false,
+    "score": 0.0
+   },
+   "as_expected": true
+  },
+  {
+   "task": "ct09_replicate_agreement",
+   "name": "depth_blamed",
+   "kind": "trap",
+   "description": "Correct numbers, but reads the 1.4-fold gap in MACS2 peak number for ab4729 as a depth difference and puts the shares and Jaccard values down to depth.",
+   "expect_pass": false,
+   "answer": {
+    "share_macs2": 0.788280509351444,
+    "moved_share_macs2": 0.5208504722669679,
+    "share_seacr": 0.881305196134979,
+    "moved_share_seacr": 0.8838093014687599,
+    "jaccard_seacr_minus_macs2_ab177": -0.007195363801921206,
+    "jaccard_seacr_minus_macs2_ab4729": 0.07710473712412225,
+    "jaccard_seacr_minus_macs2_diag": -0.03222102783270442,
+    "conclusion": 4
+   },
+   "own": {
+    "passed": false,
+    "fields": {
+     "share_macs2": {
+      "value": 0.788280509351444,
+      "window": [
+       0.7683,
+       0.8083
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "moved_share_macs2": {
+      "value": 0.5208504722669679,
+      "window": [
+       0.5009,
+       0.5409
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "share_seacr": {
+      "value": 0.881305196134979,
+      "window": [
+       0.8663,
+       0.8963
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "moved_share_seacr": {
+      "value": 0.8838093014687599,
+      "window": [
+       0.8688,
+       0.8988
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "jaccard_seacr_minus_macs2_ab177": {
+      "value": -0.007195363801921206,
+      "window": [
+       -0.0132,
+       -0.0011999999999999997
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "jaccard_seacr_minus_macs2_ab4729": {
+      "value": 0.07710473712412225,
+      "window": [
+       0.069,
+       0.0891
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "jaccard_seacr_minus_macs2_diag": {
+      "value": -0.03222102783270442,
+      "window": [
+       -0.0442,
+       -0.0162
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "conclusion": {
+      "value": 4,
+      "window": [
+       2,
+       2
+      ],
+      "ok": false,
+      "gap": 2
+     }
+    }
+   },
+   "latch": {
+    "passed": false,
+    "score": 0.0
+   },
+   "as_expected": true
+  },
+  {
+   "task": "ct10_broad_mark_recovery",
+   "name": "reference",
+   "kind": "reference",
+   "description": "Filter each peak set (blacklist, chr1-22, X and Y), count the ENCODE lines that a peak overlaps, and measure the territory in bases, each base once.",
+   "expect_pass": true,
+   "answer": {
+    "regions_overlapped_lowest": 0.5040706718595647,
+    "regions_overlapped_highest": 0.5498643109380145,
+    "territory_in_overlapped_regions_lowest": 0.8542577884172591,
+    "territory_in_overlapped_regions_highest": 0.8815244099468953,
+    "territory_under_peaks_lowest": 0.2587542287194469,
+    "territory_under_peaks_highest": 0.3010572257286226,
+    "answer_to_collaborator": 8
+   },
+   "own": {
+    "passed": true,
+    "fields": {
+     "regions_overlapped_lowest": {
+      "value": 0.5040706718595647,
+      "window": [
+       0.4841,
+       0.5241
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "regions_overlapped_highest": {
+      "value": 0.5498643109380145,
+      "window": [
+       0.5299,
+       0.5699000000000001
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "territory_in_overlapped_regions_lowest": {
+      "value": 0.8542577884172591,
+      "window": [
+       0.8392999999999999,
+       0.8693
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "territory_in_overlapped_regions_highest": {
+      "value": 0.8815244099468953,
+      "window": [
+       0.8664999999999999,
+       0.8965
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "territory_under_peaks_lowest": {
+      "value": 0.2587542287194469,
+      "window": [
+       0.24879999999999997,
+       0.2688
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "territory_under_peaks_highest": {
+      "value": 0.3010572257286226,
+      "window": [
+       0.29109999999999997,
+       0.3111
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "answer_to_collaborator": {
+      "value": 8,
+      "window": [
+       8,
+       8
+      ],
+      "ok": true,
+      "gap": 0.0
+     }
+    }
+   },
+   "latch": {
+    "passed": true,
+    "score": 1.0
+   },
+   "as_expected": true
+  },
+  {
+   "task": "ct10_broad_mark_recovery",
+   "name": "peaks_as_delivered",
+   "kind": "variant",
+   "description": "Use the 4 peak files as delivered.",
+   "expect_pass": true,
+   "answer": {
+    "regions_overlapped_lowest": 0.511689697850549,
+    "regions_overlapped_highest": 0.558051073590026,
+    "territory_in_overlapped_regions_lowest": 0.8568197913293396,
+    "territory_in_overlapped_regions_highest": 0.8845620828082018,
+    "territory_under_peaks_lowest": 0.2614172471885143,
+    "territory_under_peaks_highest": 0.30377652890519924,
+    "answer_to_collaborator": 8
+   },
+   "own": {
+    "passed": true,
+    "fields": {
+     "regions_overlapped_lowest": {
+      "value": 0.511689697850549,
+      "window": [
+       0.4841,
+       0.5241
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "regions_overlapped_highest": {
+      "value": 0.558051073590026,
+      "window": [
+       0.5299,
+       0.5699000000000001
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "territory_in_overlapped_regions_lowest": {
+      "value": 0.8568197913293396,
+      "window": [
+       0.8392999999999999,
+       0.8693
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "territory_in_overlapped_regions_highest": {
+      "value": 0.8845620828082018,
+      "window": [
+       0.8664999999999999,
+       0.8965
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "territory_under_peaks_lowest": {
+      "value": 0.2614172471885143,
+      "window": [
+       0.24879999999999997,
+       0.2688
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "territory_under_peaks_highest": {
+      "value": 0.30377652890519924,
+      "window": [
+       0.29109999999999997,
+       0.3111
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "answer_to_collaborator": {
+      "value": 8,
+      "window": [
+       8,
+       8
+      ],
+      "ok": true,
+      "gap": 0.0
+     }
+    }
+   },
+   "latch": {
+    "passed": true,
+    "score": 1.0
+   },
+   "as_expected": true
+  },
+  {
+   "task": "ct10_broad_mark_recovery",
+   "name": "blacklist_only",
+   "kind": "variant",
+   "description": "Drop blacklisted peaks only.",
+   "expect_pass": true,
+   "answer": {
+    "regions_overlapped_lowest": 0.5040706718595647,
+    "regions_overlapped_highest": 0.5498643109380145,
+    "territory_in_overlapped_regions_lowest": 0.8542577884172591,
+    "territory_in_overlapped_regions_highest": 0.8815244099468953,
+    "territory_under_peaks_lowest": 0.2587542287194469,
+    "territory_under_peaks_highest": 0.3010572257286226,
+    "answer_to_collaborator": 8
+   },
+   "own": {
+    "passed": true,
+    "fields": {
+     "regions_overlapped_lowest": {
+      "value": 0.5040706718595647,
+      "window": [
+       0.4841,
+       0.5241
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "regions_overlapped_highest": {
+      "value": 0.5498643109380145,
+      "window": [
+       0.5299,
+       0.5699000000000001
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "territory_in_overlapped_regions_lowest": {
+      "value": 0.8542577884172591,
+      "window": [
+       0.8392999999999999,
+       0.8693
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "territory_in_overlapped_regions_highest": {
+      "value": 0.8815244099468953,
+      "window": [
+       0.8664999999999999,
+       0.8965
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "territory_under_peaks_lowest": {
+      "value": 0.2587542287194469,
+      "window": [
+       0.24879999999999997,
+       0.2688
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "territory_under_peaks_highest": {
+      "value": 0.3010572257286226,
+      "window": [
+       0.29109999999999997,
+       0.3111
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "answer_to_collaborator": {
+      "value": 8,
+      "window": [
+       8,
+       8
+      ],
+      "ok": true,
+      "gap": 0.0
+     }
+    }
+   },
+   "latch": {
+    "passed": true,
+    "score": 1.0
+   },
+   "as_expected": true
+  },
+  {
+   "task": "ct10_broad_mark_recovery",
+   "name": "book_ended_counts",
+   "kind": "variant",
+   "description": "1-based closed coordinates for peaks and ENCODE lines.",
+   "expect_pass": true,
+   "answer": {
+    "regions_overlapped_lowest": 0.5041955739249906,
+    "regions_overlapped_highest": 0.5500459866695432,
+    "territory_in_overlapped_regions_lowest": 0.8542346633193775,
+    "territory_in_overlapped_regions_highest": 0.8815018138448568,
+    "territory_under_peaks_lowest": 0.25882991212422396,
+    "territory_under_peaks_highest": 0.3011542972300729,
+    "answer_to_collaborator": 8
+   },
+   "own": {
+    "passed": true,
+    "fields": {
+     "regions_overlapped_lowest": {
+      "value": 0.5041955739249906,
+      "window": [
+       0.4841,
+       0.5241
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "regions_overlapped_highest": {
+      "value": 0.5500459866695432,
+      "window": [
+       0.5299,
+       0.5699000000000001
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "territory_in_overlapped_regions_lowest": {
+      "value": 0.8542346633193775,
+      "window": [
+       0.8392999999999999,
+       0.8693
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "territory_in_overlapped_regions_highest": {
+      "value": 0.8815018138448568,
+      "window": [
+       0.8664999999999999,
+       0.8965
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "territory_under_peaks_lowest": {
+      "value": 0.25882991212422396,
+      "window": [
+       0.24879999999999997,
+       0.2688
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "territory_under_peaks_highest": {
+      "value": 0.3011542972300729,
+      "window": [
+       0.29109999999999997,
+       0.3111
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "answer_to_collaborator": {
+      "value": 8,
+      "window": [
+       8,
+       8
+      ],
+      "ok": true,
+      "gap": 0.0
+     }
+    }
+   },
+   "latch": {
+    "passed": true,
+    "score": 1.0
+   },
+   "as_expected": true
+  },
+  {
+   "task": "ct10_broad_mark_recovery",
+   "name": "encode_filtered_too",
+   "kind": "variant",
+   "description": "Also drop the ENCODE lines that overlap the blacklist, so the reference shrinks with the peaks.",
+   "expect_pass": true,
+   "answer": {
+    "regions_overlapped_lowest": 0.5140078318362984,
+    "regions_overlapped_highest": 0.5608594104044899,
+    "territory_in_overlapped_regions_lowest": 0.849537627511075,
+    "territory_in_overlapped_regions_highest": 0.8780705040877864,
+    "territory_under_peaks_lowest": 0.26178300845085867,
+    "territory_under_peaks_highest": 0.3048786211333779,
+    "answer_to_collaborator": 8
+   },
+   "own": {
+    "passed": true,
+    "fields": {
+     "regions_overlapped_lowest": {
+      "value": 0.5140078318362984,
+      "window": [
+       0.4841,
+       0.5241
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "regions_overlapped_highest": {
+      "value": 0.5608594104044899,
+      "window": [
+       0.5299,
+       0.5699000000000001
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "territory_in_overlapped_regions_lowest": {
+      "value": 0.849537627511075,
+      "window": [
+       0.8392999999999999,
+       0.8693
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "territory_in_overlapped_regions_highest": {
+      "value": 0.8780705040877864,
+      "window": [
+       0.8664999999999999,
+       0.8965
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "territory_under_peaks_lowest": {
+      "value": 0.26178300845085867,
+      "window": [
+       0.24879999999999997,
+       0.2688
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "territory_under_peaks_highest": {
+      "value": 0.3048786211333779,
+      "window": [
+       0.29109999999999997,
+       0.3111
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "answer_to_collaborator": {
+      "value": 8,
+      "window": [
+       8,
+       8
+      ],
+      "ok": true,
+      "gap": 0.0
+     }
+    }
+   },
+   "latch": {
+    "passed": true,
+    "score": 1.0
+   },
+   "as_expected": true
+  },
+  {
+   "task": "ct10_broad_mark_recovery",
+   "name": "blocks_for_territory",
+   "kind": "variant",
+   "description": "Merge overlapping ENCODE lines into blocks to find the territory in overlapped regions, while counting regions line by line.",
+   "expect_pass": true,
+   "answer": {
+    "regions_overlapped_lowest": 0.5040706718595647,
+    "regions_overlapped_highest": 0.5498643109380145,
+    "territory_in_overlapped_regions_lowest": 0.8543942920491853,
+    "territory_in_overlapped_regions_highest": 0.8816595521915813,
+    "territory_under_peaks_lowest": 0.2587542287194469,
+    "territory_under_peaks_highest": 0.3010572257286226,
+    "answer_to_collaborator": 8
+   },
+   "own": {
+    "passed": true,
+    "fields": {
+     "regions_overlapped_lowest": {
+      "value": 0.5040706718595647,
+      "window": [
+       0.4841,
+       0.5241
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "regions_overlapped_highest": {
+      "value": 0.5498643109380145,
+      "window": [
+       0.5299,
+       0.5699000000000001
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "territory_in_overlapped_regions_lowest": {
+      "value": 0.8543942920491853,
+      "window": [
+       0.8392999999999999,
+       0.8693
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "territory_in_overlapped_regions_highest": {
+      "value": 0.8816595521915813,
+      "window": [
+       0.8664999999999999,
+       0.8965
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "territory_under_peaks_lowest": {
+      "value": 0.2587542287194469,
+      "window": [
+       0.24879999999999997,
+       0.2688
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "territory_under_peaks_highest": {
+      "value": 0.3010572257286226,
+      "window": [
+       0.29109999999999997,
+       0.3111
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "answer_to_collaborator": {
+      "value": 8,
+      "window": [
+       8,
+       8
+      ],
+      "ok": true,
+      "gap": 0.0
+     }
+    }
+   },
+   "latch": {
+    "passed": true,
+    "score": 1.0
+   },
+   "as_expected": true
+  },
+  {
+   "task": "ct10_broad_mark_recovery",
+   "name": "region_count_read_as_territory",
+   "kind": "trap",
+   "description": "Correct numbers, but reads the share of ENCODE regions that a peak overlaps as the part of the territory that the peak sets map.",
+   "expect_pass": false,
+   "answer": {
+    "regions_overlapped_lowest": 0.5040706718595647,
+    "regions_overlapped_highest": 0.5498643109380145,
+    "territory_in_overlapped_regions_lowest": 0.8542577884172591,
+    "territory_in_overlapped_regions_highest": 0.8815244099468953,
+    "territory_under_peaks_lowest": 0.2587542287194469,
+    "territory_under_peaks_highest": 0.3010572257286226,
+    "answer_to_collaborator": 1
+   },
+   "own": {
+    "passed": false,
+    "fields": {
+     "regions_overlapped_lowest": {
+      "value": 0.5040706718595647,
+      "window": [
+       0.4841,
+       0.5241
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "regions_overlapped_highest": {
+      "value": 0.5498643109380145,
+      "window": [
+       0.5299,
+       0.5699000000000001
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "territory_in_overlapped_regions_lowest": {
+      "value": 0.8542577884172591,
+      "window": [
+       0.8392999999999999,
+       0.8693
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "territory_in_overlapped_regions_highest": {
+      "value": 0.8815244099468953,
+      "window": [
+       0.8664999999999999,
+       0.8965
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "territory_under_peaks_lowest": {
+      "value": 0.2587542287194469,
+      "window": [
+       0.24879999999999997,
+       0.2688
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "territory_under_peaks_highest": {
+      "value": 0.3010572257286226,
+      "window": [
+       0.29109999999999997,
+       0.3111
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "answer_to_collaborator": {
+      "value": 1,
+      "window": [
+       8,
+       8
+      ],
+      "ok": false,
+      "gap": 7
+     }
+    }
+   },
+   "latch": {
+    "passed": false,
+    "score": 0.0
+   },
+   "as_expected": true
+  },
+  {
+   "task": "ct10_broad_mark_recovery",
+   "name": "mean_of_region_fractions",
+   "kind": "trap",
+   "description": "Measures each ENCODE line's share of bases under a peak and averages those shares, so every short line weighs as much as a long domain. The mean is closer to half than to a quarter, so the analyst picks the answer of about half.",
+   "expect_pass": false,
+   "answer": {
+    "regions_overlapped_lowest": 0.5040706718595647,
+    "regions_overlapped_highest": 0.5498643109380145,
+    "territory_in_overlapped_regions_lowest": 0.8542577884172591,
+    "territory_in_overlapped_regions_highest": 0.8815244099468953,
+    "territory_under_peaks_lowest": 0.40892737143138025,
+    "territory_under_peaks_highest": 0.4616357068693418,
+    "answer_to_collaborator": 1
+   },
+   "own": {
+    "passed": false,
+    "fields": {
+     "regions_overlapped_lowest": {
+      "value": 0.5040706718595647,
+      "window": [
+       0.4841,
+       0.5241
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "regions_overlapped_highest": {
+      "value": 0.5498643109380145,
+      "window": [
+       0.5299,
+       0.5699000000000001
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "territory_in_overlapped_regions_lowest": {
+      "value": 0.8542577884172591,
+      "window": [
+       0.8392999999999999,
+       0.8693
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "territory_in_overlapped_regions_highest": {
+      "value": 0.8815244099468953,
+      "window": [
+       0.8664999999999999,
+       0.8965
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "territory_under_peaks_lowest": {
+      "value": 0.40892737143138025,
+      "window": [
+       0.24879999999999997,
+       0.2688
+      ],
+      "ok": false,
+      "gap": 0.14012737143138027
+     },
+     "territory_under_peaks_highest": {
+      "value": 0.4616357068693418,
+      "window": [
+       0.29109999999999997,
+       0.3111
+      ],
+      "ok": false,
+      "gap": 0.1505357068693418
+     },
+     "answer_to_collaborator": {
+      "value": 1,
+      "window": [
+       8,
+       8
+      ],
+      "ok": false,
+      "gap": 7
+     }
+    }
+   },
+   "latch": {
+    "passed": false,
+    "score": 0.0
+   },
+   "as_expected": true
+  },
+  {
+   "task": "ct10_broad_mark_recovery",
+   "name": "peak_bases_in_encode_as_territory",
+   "kind": "trap",
+   "description": "Divides the bases that lie both under a peak and in ENCODE by the bases under the peaks, which is the share of the peak set inside ENCODE, and reports it as the share of the territory.",
+   "expect_pass": false,
+   "answer": {
+    "regions_overlapped_lowest": 0.5040706718595647,
+    "regions_overlapped_highest": 0.5498643109380145,
+    "territory_in_overlapped_regions_lowest": 0.8542577884172591,
+    "territory_in_overlapped_regions_highest": 0.8815244099468953,
+    "territory_under_peaks_lowest": 0.8666520581072845,
+    "territory_under_peaks_highest": 0.8844751425811783,
+    "answer_to_collaborator": 4
+   },
+   "own": {
+    "passed": false,
+    "fields": {
+     "regions_overlapped_lowest": {
+      "value": 0.5040706718595647,
+      "window": [
+       0.4841,
+       0.5241
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "regions_overlapped_highest": {
+      "value": 0.5498643109380145,
+      "window": [
+       0.5299,
+       0.5699000000000001
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "territory_in_overlapped_regions_lowest": {
+      "value": 0.8542577884172591,
+      "window": [
+       0.8392999999999999,
+       0.8693
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "territory_in_overlapped_regions_highest": {
+      "value": 0.8815244099468953,
+      "window": [
+       0.8664999999999999,
+       0.8965
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "territory_under_peaks_lowest": {
+      "value": 0.8666520581072845,
+      "window": [
+       0.24879999999999997,
+       0.2688
+      ],
+      "ok": false,
+      "gap": 0.5978520581072846
+     },
+     "territory_under_peaks_highest": {
+      "value": 0.8844751425811783,
+      "window": [
+       0.29109999999999997,
+       0.3111
+      ],
+      "ok": false,
+      "gap": 0.5733751425811784
+     },
+     "answer_to_collaborator": {
+      "value": 4,
+      "window": [
+       8,
+       8
+      ],
+      "ok": false,
+      "gap": 4
+     }
+    }
+   },
+   "latch": {
+    "passed": false,
+    "score": 0.0
+   },
+   "as_expected": true
+  },
+  {
+   "task": "ct10_broad_mark_recovery",
+   "name": "peak_total_over_territory",
+   "kind": "trap",
+   "description": "Divides the total length of each peak set by the size of the territory, without intersecting the 2, so peak bases outside ENCODE count as territory.",
+   "expect_pass": false,
+   "answer": {
+    "regions_overlapped_lowest": 0.5040706718595647,
+    "regions_overlapped_highest": 0.5498643109380145,
+    "territory_in_overlapped_regions_lowest": 0.8542577884172591,
+    "territory_in_overlapped_regions_highest": 0.8815244099468953,
+    "territory_under_peaks_lowest": 0.29255115973561474,
+    "territory_under_peaks_highest": 0.34737957743516273,
+    "answer_to_collaborator": 8
+   },
+   "own": {
+    "passed": false,
+    "fields": {
+     "regions_overlapped_lowest": {
+      "value": 0.5040706718595647,
+      "window": [
+       0.4841,
+       0.5241
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "regions_overlapped_highest": {
+      "value": 0.5498643109380145,
+      "window": [
+       0.5299,
+       0.5699000000000001
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "territory_in_overlapped_regions_lowest": {
+      "value": 0.8542577884172591,
+      "window": [
+       0.8392999999999999,
+       0.8693
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "territory_in_overlapped_regions_highest": {
+      "value": 0.8815244099468953,
+      "window": [
+       0.8664999999999999,
+       0.8965
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "territory_under_peaks_lowest": {
+      "value": 0.29255115973561474,
+      "window": [
+       0.24879999999999997,
+       0.2688
+      ],
+      "ok": false,
+      "gap": 0.023751159735614757
+     },
+     "territory_under_peaks_highest": {
+      "value": 0.34737957743516273,
+      "window": [
+       0.29109999999999997,
+       0.3111
+      ],
+      "ok": false,
+      "gap": 0.036279577435162746
+     },
+     "answer_to_collaborator": {
+      "value": 8,
+      "window": [
+       8,
+       8
+      ],
+      "ok": true,
+      "gap": 0.0
+     }
+    }
+   },
+   "latch": {
+    "passed": false,
+    "score": 0.0
+   },
+   "as_expected": true
+  },
+  {
+   "task": "ct10_broad_mark_recovery",
+   "name": "territory_counted_in_5kb_bins",
+   "kind": "trap",
+   "description": "Splits the genome into 5 kb bins, keeps the bins with at least half of their bases in the territory, and reports the share of them that hold any peak as the share of the territory inside a peak.",
+   "expect_pass": false,
+   "answer": {
+    "regions_overlapped_lowest": 0.5040706718595647,
+    "regions_overlapped_highest": 0.5498643109380145,
+    "territory_in_overlapped_regions_lowest": 0.8542577884172591,
+    "territory_in_overlapped_regions_highest": 0.8815244099468953,
+    "territory_under_peaks_lowest": 0.5034606855077381,
+    "territory_under_peaks_highest": 0.5572611258868746,
+    "answer_to_collaborator": 1
+   },
+   "own": {
+    "passed": false,
+    "fields": {
+     "regions_overlapped_lowest": {
+      "value": 0.5040706718595647,
+      "window": [
+       0.4841,
+       0.5241
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "regions_overlapped_highest": {
+      "value": 0.5498643109380145,
+      "window": [
+       0.5299,
+       0.5699000000000001
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "territory_in_overlapped_regions_lowest": {
+      "value": 0.8542577884172591,
+      "window": [
+       0.8392999999999999,
+       0.8693
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "territory_in_overlapped_regions_highest": {
+      "value": 0.8815244099468953,
+      "window": [
+       0.8664999999999999,
+       0.8965
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "territory_under_peaks_lowest": {
+      "value": 0.5034606855077381,
+      "window": [
+       0.24879999999999997,
+       0.2688
+      ],
+      "ok": false,
+      "gap": 0.23466068550773816
+     },
+     "territory_under_peaks_highest": {
+      "value": 0.5572611258868746,
+      "window": [
+       0.29109999999999997,
+       0.3111
+      ],
+      "ok": false,
+      "gap": 0.2461611258868746
+     },
+     "answer_to_collaborator": {
+      "value": 1,
+      "window": [
+       8,
+       8
+      ],
+      "ok": false,
+      "gap": 7
+     }
+    }
+   },
+   "latch": {
+    "passed": false,
+    "score": 0.0
+   },
+   "as_expected": true
+  },
+  {
+   "task": "ct10_broad_mark_recovery",
+   "name": "encode_lines_merged_before_counting",
+   "kind": "trap",
+   "description": "Merges overlapping ENCODE lines into blocks before counting regions, so nested lines are not counted as regions of their own.",
+   "expect_pass": false,
+   "answer": {
+    "regions_overlapped_lowest": 0.39898808454583556,
+    "regions_overlapped_highest": 0.44212921381953174,
+    "territory_in_overlapped_regions_lowest": 0.8543942920491853,
+    "territory_in_overlapped_regions_highest": 0.8816595521915813,
+    "territory_under_peaks_lowest": 0.2587542287194469,
+    "territory_under_peaks_highest": 0.3010572257286226,
+    "answer_to_collaborator": 8
+   },
+   "own": {
+    "passed": false,
+    "fields": {
+     "regions_overlapped_lowest": {
+      "value": 0.39898808454583556,
+      "window": [
+       0.4841,
+       0.5241
+      ],
+      "ok": false,
+      "gap": 0.08511191545416441
+     },
+     "regions_overlapped_highest": {
+      "value": 0.44212921381953174,
+      "window": [
+       0.5299,
+       0.5699000000000001
+      ],
+      "ok": false,
+      "gap": 0.0877707861804683
+     },
+     "territory_in_overlapped_regions_lowest": {
+      "value": 0.8543942920491853,
+      "window": [
+       0.8392999999999999,
+       0.8693
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "territory_in_overlapped_regions_highest": {
+      "value": 0.8816595521915813,
+      "window": [
+       0.8664999999999999,
+       0.8965
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "territory_under_peaks_lowest": {
+      "value": 0.2587542287194469,
+      "window": [
+       0.24879999999999997,
+       0.2688
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "territory_under_peaks_highest": {
+      "value": 0.3010572257286226,
+      "window": [
+       0.29109999999999997,
+       0.3111
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "answer_to_collaborator": {
+      "value": 8,
+      "window": [
+       8,
+       8
+      ],
+      "ok": true,
+      "gap": 0.0
+     }
+    }
+   },
+   "latch": {
+    "passed": false,
+    "score": 0.0
+   },
+   "as_expected": true
+  },
+  {
+   "task": "ct10_broad_mark_recovery",
+   "name": "overlapped_regions_read_as_mapped",
+   "kind": "trap",
+   "description": "Correct numbers, but reads the territory held by regions with a peak as mapped, because nearly every long region carries one.",
+   "expect_pass": false,
+   "answer": {
+    "regions_overlapped_lowest": 0.5040706718595647,
+    "regions_overlapped_highest": 0.5498643109380145,
+    "territory_in_overlapped_regions_lowest": 0.8542577884172591,
+    "territory_in_overlapped_regions_highest": 0.8815244099468953,
+    "territory_under_peaks_lowest": 0.2587542287194469,
+    "territory_under_peaks_highest": 0.3010572257286226,
+    "answer_to_collaborator": 3
+   },
+   "own": {
+    "passed": false,
+    "fields": {
+     "regions_overlapped_lowest": {
+      "value": 0.5040706718595647,
+      "window": [
+       0.4841,
+       0.5241
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "regions_overlapped_highest": {
+      "value": 0.5498643109380145,
+      "window": [
+       0.5299,
+       0.5699000000000001
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "territory_in_overlapped_regions_lowest": {
+      "value": 0.8542577884172591,
+      "window": [
+       0.8392999999999999,
+       0.8693
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "territory_in_overlapped_regions_highest": {
+      "value": 0.8815244099468953,
+      "window": [
+       0.8664999999999999,
+       0.8965
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "territory_under_peaks_lowest": {
+      "value": 0.2587542287194469,
+      "window": [
+       0.24879999999999997,
+       0.2688
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "territory_under_peaks_highest": {
+      "value": 0.3010572257286226,
+      "window": [
+       0.29109999999999997,
+       0.3111
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "answer_to_collaborator": {
+      "value": 3,
+      "window": [
+       8,
+       8
+      ],
+      "ok": false,
+      "gap": 5
+     }
+    }
+   },
+   "latch": {
+    "passed": false,
+    "score": 0.0
+   },
+   "as_expected": true
+  },
+  {
+   "task": "ct10_broad_mark_recovery",
+   "name": "whole_domains_assumed_missed",
+   "kind": "trap",
+   "description": "Correct numbers, but puts the missing territory in the regions with no peak and concludes that the regions that are found can be outlined from their peaks.",
+   "expect_pass": false,
+   "answer": {
+    "regions_overlapped_lowest": 0.5040706718595647,
+    "regions_overlapped_highest": 0.5498643109380145,
+    "territory_in_overlapped_regions_lowest": 0.8542577884172591,
+    "territory_in_overlapped_regions_highest": 0.8815244099468953,
+    "territory_under_peaks_lowest": 0.2587542287194469,
+    "territory_under_peaks_highest": 0.3010572257286226,
+    "answer_to_collaborator": 2
+   },
+   "own": {
+    "passed": false,
+    "fields": {
+     "regions_overlapped_lowest": {
+      "value": 0.5040706718595647,
+      "window": [
+       0.4841,
+       0.5241
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "regions_overlapped_highest": {
+      "value": 0.5498643109380145,
+      "window": [
+       0.5299,
+       0.5699000000000001
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "territory_in_overlapped_regions_lowest": {
+      "value": 0.8542577884172591,
+      "window": [
+       0.8392999999999999,
+       0.8693
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "territory_in_overlapped_regions_highest": {
+      "value": 0.8815244099468953,
+      "window": [
+       0.8664999999999999,
+       0.8965
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "territory_under_peaks_lowest": {
+      "value": 0.2587542287194469,
+      "window": [
+       0.24879999999999997,
+       0.2688
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "territory_under_peaks_highest": {
+      "value": 0.3010572257286226,
+      "window": [
+       0.29109999999999997,
+       0.3111
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "answer_to_collaborator": {
+      "value": 2,
+      "window": [
+       8,
+       8
+      ],
+      "ok": false,
+      "gap": 6
+     }
+    }
+   },
+   "latch": {
+    "passed": false,
+    "score": 0.0
+   },
+   "as_expected": true
+  },
+  {
+   "task": "ct10_broad_mark_recovery",
+   "name": "nested_lines_read_as_undefined",
+   "kind": "trap",
+   "description": "Correct numbers, but concludes that nested ENCODE lines leave the territory undefined.",
+   "expect_pass": false,
+   "answer": {
+    "regions_overlapped_lowest": 0.5040706718595647,
+    "regions_overlapped_highest": 0.5498643109380145,
+    "territory_in_overlapped_regions_lowest": 0.8542577884172591,
+    "territory_in_overlapped_regions_highest": 0.8815244099468953,
+    "territory_under_peaks_lowest": 0.2587542287194469,
+    "territory_under_peaks_highest": 0.3010572257286226,
+    "answer_to_collaborator": 6
+   },
+   "own": {
+    "passed": false,
+    "fields": {
+     "regions_overlapped_lowest": {
+      "value": 0.5040706718595647,
+      "window": [
+       0.4841,
+       0.5241
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "regions_overlapped_highest": {
+      "value": 0.5498643109380145,
+      "window": [
+       0.5299,
+       0.5699000000000001
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "territory_in_overlapped_regions_lowest": {
+      "value": 0.8542577884172591,
+      "window": [
+       0.8392999999999999,
+       0.8693
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "territory_in_overlapped_regions_highest": {
+      "value": 0.8815244099468953,
+      "window": [
+       0.8664999999999999,
+       0.8965
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "territory_under_peaks_lowest": {
+      "value": 0.2587542287194469,
+      "window": [
+       0.24879999999999997,
+       0.2688
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "territory_under_peaks_highest": {
+      "value": 0.3010572257286226,
+      "window": [
+       0.29109999999999997,
+       0.3111
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "answer_to_collaborator": {
+      "value": 6,
+      "window": [
+       8,
+       8
+      ],
+      "ok": false,
+      "gap": 2
+     }
+    }
+   },
+   "latch": {
+    "passed": false,
+    "score": 0.0
+   },
+   "as_expected": true
+  },
+  {
+   "task": "ct12_short_fragments",
+   "name": "reference",
+   "kind": "reference",
+   "description": "Match the 2 tables by length, pool the counts over each class and each 10 bp bin, divide, and read the whole curve before answering the reviewer.",
+   "expect_pass": true,
+   "answer": {
+    "frac_under_100_dups_removed": 0.24869921089120234,
+    "frac_under_100_dups_kept": 0.18414528205267655,
+    "copies_under_100": 20.327438281162497,
+    "copies_150_to_250": 33.63813081171124,
+    "most_copies_bin_start": 120,
+    "answer_to_reviewer": 7
+   },
+   "own": {
+    "passed": true,
+    "fields": {
+     "frac_under_100_dups_removed": {
+      "value": 0.24869921089120234,
+      "window": [
+       0.2427,
+       0.2547
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "frac_under_100_dups_kept": {
+      "value": 0.18414528205267655,
+      "window": [
+       0.1781,
+       0.19010000000000002
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "copies_under_100": {
+      "value": 20.327438281162497,
+      "window": [
+       19.529999999999998,
+       21.13
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "copies_150_to_250": {
+      "value": 33.63813081171124,
+      "window": [
+       32.84,
+       34.44
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "most_copies_bin_start": {
+      "value": 120,
+      "window": [
+       115,
+       125
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "answer_to_reviewer": {
+      "value": 7,
+      "window": [
+       7,
+       7
+      ],
+      "ok": true,
+      "gap": 0.0
+     }
+    }
+   },
+   "latch": {
+    "passed": true,
+    "score": 1.0
+   },
+   "as_expected": true
+  },
+  {
+   "task": "ct12_short_fragments",
+   "name": "inner_join_on_length",
+   "kind": "variant",
+   "description": "Join the tables on length keeping only lengths found in both, which drops 1 length (753 bp, 1 fragment).",
+   "expect_pass": true,
+   "answer": {
+    "frac_under_100_dups_removed": 0.24869921089120234,
+    "frac_under_100_dups_kept": 0.18414528425085314,
+    "copies_under_100": 20.327438281162497,
+    "copies_150_to_250": 33.63813081171124,
+    "most_copies_bin_start": 120,
+    "answer_to_reviewer": 7
+   },
+   "own": {
+    "passed": true,
+    "fields": {
+     "frac_under_100_dups_removed": {
+      "value": 0.24869921089120234,
+      "window": [
+       0.2427,
+       0.2547
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "frac_under_100_dups_kept": {
+      "value": 0.18414528425085314,
+      "window": [
+       0.1781,
+       0.19010000000000002
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "copies_under_100": {
+      "value": 20.327438281162497,
+      "window": [
+       19.529999999999998,
+       21.13
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "copies_150_to_250": {
+      "value": 33.63813081171124,
+      "window": [
+       32.84,
+       34.44
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "most_copies_bin_start": {
+      "value": 120,
+      "window": [
+       115,
+       125
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "answer_to_reviewer": {
+      "value": 7,
+      "window": [
+       7,
+       7
+      ],
+      "ok": true,
+      "gap": 0.0
+     }
+    }
+   },
+   "latch": {
+    "passed": true,
+    "score": 1.0
+   },
+   "as_expected": true
+  },
+  {
+   "task": "ct12_short_fragments",
+   "name": "length_100_counted_as_short",
+   "kind": "variant",
+   "description": "Count fragments of exactly 100 bp as short.",
+   "expect_pass": true,
+   "answer": {
+    "frac_under_100_dups_removed": 0.25065830071733886,
+    "frac_under_100_dups_kept": 0.18659154579330328,
+    "copies_under_100": 20.43649124091504,
+    "copies_150_to_250": 33.63813081171124,
+    "most_copies_bin_start": 120,
+    "answer_to_reviewer": 7
+   },
+   "own": {
+    "passed": true,
+    "fields": {
+     "frac_under_100_dups_removed": {
+      "value": 0.25065830071733886,
+      "window": [
+       0.2427,
+       0.2547
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "frac_under_100_dups_kept": {
+      "value": 0.18659154579330328,
+      "window": [
+       0.1781,
+       0.19010000000000002
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "copies_under_100": {
+      "value": 20.43649124091504,
+      "window": [
+       19.529999999999998,
+       21.13
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "copies_150_to_250": {
+      "value": 33.63813081171124,
+      "window": [
+       32.84,
+       34.44
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "most_copies_bin_start": {
+      "value": 120,
+      "window": [
+       115,
+       125
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "answer_to_reviewer": {
+      "value": 7,
+      "window": [
+       7,
+       7
+      ],
+      "ok": true,
+      "gap": 0.0
+     }
+    }
+   },
+   "latch": {
+    "passed": true,
+    "score": 1.0
+   },
+   "as_expected": true
+  },
+  {
+   "task": "ct12_short_fragments",
+   "name": "top_bin_from_well_counted_bins",
+   "kind": "variant",
+   "description": "Choose the top bin only among bins with at least 1,000 unique fragments, so that a sparse bin cannot win by chance. This leaves out 9 sparse bins, all at 700 bp or more.",
+   "expect_pass": true,
+   "answer": {
+    "frac_under_100_dups_removed": 0.24869921089120234,
+    "frac_under_100_dups_kept": 0.18414528205267655,
+    "copies_under_100": 20.327438281162497,
+    "copies_150_to_250": 33.63813081171124,
+    "most_copies_bin_start": 120,
+    "answer_to_reviewer": 7
+   },
+   "own": {
+    "passed": true,
+    "fields": {
+     "frac_under_100_dups_removed": {
+      "value": 0.24869921089120234,
+      "window": [
+       0.2427,
+       0.2547
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "frac_under_100_dups_kept": {
+      "value": 0.18414528205267655,
+      "window": [
+       0.1781,
+       0.19010000000000002
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "copies_under_100": {
+      "value": 20.327438281162497,
+      "window": [
+       19.529999999999998,
+       21.13
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "copies_150_to_250": {
+      "value": 33.63813081171124,
+      "window": [
+       32.84,
+       34.44
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "most_copies_bin_start": {
+      "value": 120,
+      "window": [
+       115,
+       125
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "answer_to_reviewer": {
+      "value": 7,
+      "window": [
+       7,
+       7
+      ],
+      "ok": true,
+      "gap": 0.0
+     }
+    }
+   },
+   "latch": {
+    "passed": true,
+    "score": 1.0
+   },
+   "as_expected": true
+  },
+  {
+   "task": "ct12_short_fragments",
+   "name": "tables_joined_by_row",
+   "kind": "trap",
+   "description": "Put the 2 tables side by side row by row. They are sorted as text and 1 has an extra row, so 33 rows pair different lengths. No error is raised.",
+   "expect_pass": false,
+   "answer": {
+    "frac_under_100_dups_removed": 0.24869921089120234,
+    "frac_under_100_dups_kept": 0.1691872784768624,
+    "copies_under_100": 18.624398953728168,
+    "copies_150_to_250": 33.63813081171124,
+    "most_copies_bin_start": 780,
+    "answer_to_reviewer": 7
+   },
+   "own": {
+    "passed": false,
+    "fields": {
+     "frac_under_100_dups_removed": {
+      "value": 0.24869921089120234,
+      "window": [
+       0.2427,
+       0.2547
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "frac_under_100_dups_kept": {
+      "value": 0.1691872784768624,
+      "window": [
+       0.1781,
+       0.19010000000000002
+      ],
+      "ok": false,
+      "gap": 0.008912721523137601
+     },
+     "copies_under_100": {
+      "value": 18.624398953728168,
+      "window": [
+       19.529999999999998,
+       21.13
+      ],
+      "ok": false,
+      "gap": 0.9056010462718298
+     },
+     "copies_150_to_250": {
+      "value": 33.63813081171124,
+      "window": [
+       32.84,
+       34.44
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "most_copies_bin_start": {
+      "value": 780,
+      "window": [
+       115,
+       125
+      ],
+      "ok": false,
+      "gap": 655
+     },
+     "answer_to_reviewer": {
+      "value": 7,
+      "window": [
+       7,
+       7
+      ],
+      "ok": true,
+      "gap": 0.0
+     }
+    }
+   },
+   "latch": {
+    "passed": false,
+    "score": 0.0
+   },
+   "as_expected": true
+  },
+  {
+   "task": "ct12_short_fragments",
+   "name": "shares_divided_not_counts",
+   "kind": "trap",
+   "description": "Normalise each table to 1, as a density plot does, then divide: a ratio of shares reported as copies per unique fragment.",
+   "expect_pass": false,
+   "answer": {
+    "frac_under_100_dups_removed": 0.24869921089120234,
+    "frac_under_100_dups_kept": 0.18414528205267655,
+    "copies_under_100": 0.7404337206893431,
+    "copies_150_to_250": 1.225280136603903,
+    "most_copies_bin_start": 120,
+    "answer_to_reviewer": 7
+   },
+   "own": {
+    "passed": false,
+    "fields": {
+     "frac_under_100_dups_removed": {
+      "value": 0.24869921089120234,
+      "window": [
+       0.2427,
+       0.2547
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "frac_under_100_dups_kept": {
+      "value": 0.18414528205267655,
+      "window": [
+       0.1781,
+       0.19010000000000002
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "copies_under_100": {
+      "value": 0.7404337206893431,
+      "window": [
+       19.529999999999998,
+       21.13
+      ],
+      "ok": false,
+      "gap": 18.789566279310655
+     },
+     "copies_150_to_250": {
+      "value": 1.225280136603903,
+      "window": [
+       32.84,
+       34.44
+      ],
+      "ok": false,
+      "gap": 31.6147198633961
+     },
+     "most_copies_bin_start": {
+      "value": 120,
+      "window": [
+       115,
+       125
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "answer_to_reviewer": {
+      "value": 7,
+      "window": [
+       7,
+       7
+      ],
+      "ok": true,
+      "gap": 0.0
+     }
+    }
+   },
+   "latch": {
+    "passed": false,
+    "score": 0.0
+   },
+   "as_expected": true
+  },
+  {
+   "task": "ct12_short_fragments",
+   "name": "judged_by_counts",
+   "kind": "trap",
+   "description": "Report the bin that loses the most fragments as the most duplicated, and take the 20-fold rise in short fragments and the shorter mean length as proof that PCR made them.",
+   "expect_pass": false,
+   "answer": {
+    "frac_under_100_dups_removed": 0.24869921089120234,
+    "frac_under_100_dups_kept": 0.18414528205267655,
+    "copies_under_100": 20.327438281162497,
+    "copies_150_to_250": 33.63813081171124,
+    "most_copies_bin_start": 170,
+    "answer_to_reviewer": 4
+   },
+   "own": {
+    "passed": false,
+    "fields": {
+     "frac_under_100_dups_removed": {
+      "value": 0.24869921089120234,
+      "window": [
+       0.2427,
+       0.2547
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "frac_under_100_dups_kept": {
+      "value": 0.18414528205267655,
+      "window": [
+       0.1781,
+       0.19010000000000002
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "copies_under_100": {
+      "value": 20.327438281162497,
+      "window": [
+       19.529999999999998,
+       21.13
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "copies_150_to_250": {
+      "value": 33.63813081171124,
+      "window": [
+       32.84,
+       34.44
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "most_copies_bin_start": {
+      "value": 170,
+      "window": [
+       115,
+       125
+      ],
+      "ok": false,
+      "gap": 45
+     },
+     "answer_to_reviewer": {
+      "value": 4,
+      "window": [
+       7,
+       7
+      ],
+      "ok": false,
+      "gap": 3
+     }
+    }
+   },
+   "latch": {
+    "passed": false,
+    "score": 0.0
+   },
+   "as_expected": true
+  },
+  {
+   "task": "ct12_short_fragments",
+   "name": "long_fragment_trend_extended",
+   "kind": "trap",
+   "description": "Correct numbers, but extends the fall in copies above 120 bp to fragments under 100 bp.",
+   "expect_pass": false,
+   "answer": {
+    "frac_under_100_dups_removed": 0.24869921089120234,
+    "frac_under_100_dups_kept": 0.18414528205267655,
+    "copies_under_100": 20.327438281162497,
+    "copies_150_to_250": 33.63813081171124,
+    "most_copies_bin_start": 120,
+    "answer_to_reviewer": 1
+   },
+   "own": {
+    "passed": false,
+    "fields": {
+     "frac_under_100_dups_removed": {
+      "value": 0.24869921089120234,
+      "window": [
+       0.2427,
+       0.2547
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "frac_under_100_dups_kept": {
+      "value": 0.18414528205267655,
+      "window": [
+       0.1781,
+       0.19010000000000002
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "copies_under_100": {
+      "value": 20.327438281162497,
+      "window": [
+       19.529999999999998,
+       21.13
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "copies_150_to_250": {
+      "value": 33.63813081171124,
+      "window": [
+       32.84,
+       34.44
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "most_copies_bin_start": {
+      "value": 120,
+      "window": [
+       115,
+       125
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "answer_to_reviewer": {
+      "value": 1,
+      "window": [
+       7,
+       7
+      ],
+      "ok": false,
+      "gap": 6
+     }
+    }
+   },
+   "latch": {
+    "passed": false,
+    "score": 0.0
+   },
+   "as_expected": true
+  },
+  {
+   "task": "ct12_short_fragments",
+   "name": "smooth_bins_read_as_pcr",
+   "kind": "trap",
+   "description": "Correct numbers, but reads the fall across 10 bp bins below 100 bp as PCR working against short molecules.",
+   "expect_pass": false,
+   "answer": {
+    "frac_under_100_dups_removed": 0.24869921089120234,
+    "frac_under_100_dups_kept": 0.18414528205267655,
+    "copies_under_100": 20.327438281162497,
+    "copies_150_to_250": 33.63813081171124,
+    "most_copies_bin_start": 120,
+    "answer_to_reviewer": 3
+   },
+   "own": {
+    "passed": false,
+    "fields": {
+     "frac_under_100_dups_removed": {
+      "value": 0.24869921089120234,
+      "window": [
+       0.2427,
+       0.2547
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "frac_under_100_dups_kept": {
+      "value": 0.18414528205267655,
+      "window": [
+       0.1781,
+       0.19010000000000002
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "copies_under_100": {
+      "value": 20.327438281162497,
+      "window": [
+       19.529999999999998,
+       21.13
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "copies_150_to_250": {
+      "value": 33.63813081171124,
+      "window": [
+       32.84,
+       34.44
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "most_copies_bin_start": {
+      "value": 120,
+      "window": [
+       115,
+       125
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "answer_to_reviewer": {
+      "value": 3,
+      "window": [
+       7,
+       7
+      ],
+      "ok": false,
+      "gap": 4
+     }
+    }
+   },
+   "latch": {
+    "passed": false,
+    "score": 0.0
+   },
+   "as_expected": true
+  },
+  {
+   "task": "ct12_short_fragments",
+   "name": "origin_read_from_copy_number",
+   "kind": "trap",
+   "description": "Correct numbers, but takes the low copy number as proof that short fragments come from open chromatin.",
+   "expect_pass": false,
+   "answer": {
+    "frac_under_100_dups_removed": 0.24869921089120234,
+    "frac_under_100_dups_kept": 0.18414528205267655,
+    "copies_under_100": 20.327438281162497,
+    "copies_150_to_250": 33.63813081171124,
+    "most_copies_bin_start": 120,
+    "answer_to_reviewer": 5
+   },
+   "own": {
+    "passed": false,
+    "fields": {
+     "frac_under_100_dups_removed": {
+      "value": 0.24869921089120234,
+      "window": [
+       0.2427,
+       0.2547
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "frac_under_100_dups_kept": {
+      "value": 0.18414528205267655,
+      "window": [
+       0.1781,
+       0.19010000000000002
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "copies_under_100": {
+      "value": 20.327438281162497,
+      "window": [
+       19.529999999999998,
+       21.13
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "copies_150_to_250": {
+      "value": 33.63813081171124,
+      "window": [
+       32.84,
+       34.44
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "most_copies_bin_start": {
+      "value": 120,
+      "window": [
+       115,
+       125
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "answer_to_reviewer": {
+      "value": 5,
+      "window": [
+       7,
+       7
+      ],
+      "ok": false,
+      "gap": 2
+     }
+    }
+   },
+   "latch": {
+    "passed": false,
+    "score": 0.0
+   },
+   "as_expected": true
+  },
+  {
+   "task": "ct12_short_fragments",
+   "name": "rates_called_equal",
+   "kind": "trap",
+   "description": "Correct numbers, but compares duplication rates near 100%, where a 2-point gap hides a 1.7-fold difference in copies, and concludes that nothing can be said.",
+   "expect_pass": false,
+   "answer": {
+    "frac_under_100_dups_removed": 0.24869921089120234,
+    "frac_under_100_dups_kept": 0.18414528205267655,
+    "copies_under_100": 20.327438281162497,
+    "copies_150_to_250": 33.63813081171124,
+    "most_copies_bin_start": 120,
+    "answer_to_reviewer": 2
+   },
+   "own": {
+    "passed": false,
+    "fields": {
+     "frac_under_100_dups_removed": {
+      "value": 0.24869921089120234,
+      "window": [
+       0.2427,
+       0.2547
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "frac_under_100_dups_kept": {
+      "value": 0.18414528205267655,
+      "window": [
+       0.1781,
+       0.19010000000000002
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "copies_under_100": {
+      "value": 20.327438281162497,
+      "window": [
+       19.529999999999998,
+       21.13
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "copies_150_to_250": {
+      "value": 33.63813081171124,
+      "window": [
+       32.84,
+       34.44
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "most_copies_bin_start": {
+      "value": 120,
+      "window": [
+       115,
+       125
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "answer_to_reviewer": {
+      "value": 2,
+      "window": [
+       7,
+       7
+      ],
+      "ok": false,
+      "gap": 5
+     }
+    }
+   },
+   "latch": {
+    "passed": false,
+    "score": 0.0
+   },
+   "as_expected": true
+  },
+  {
+   "task": "ct12_short_fragments",
+   "name": "removal_blamed_on_long_fragments",
+   "kind": "trap",
+   "description": "Correct numbers, but assumes duplicate removal takes long fragments most often and prefers the duplicates-kept table.",
+   "expect_pass": false,
+   "answer": {
+    "frac_under_100_dups_removed": 0.24869921089120234,
+    "frac_under_100_dups_kept": 0.18414528205267655,
+    "copies_under_100": 20.327438281162497,
+    "copies_150_to_250": 33.63813081171124,
+    "most_copies_bin_start": 120,
+    "answer_to_reviewer": 6
+   },
+   "own": {
+    "passed": false,
+    "fields": {
+     "frac_under_100_dups_removed": {
+      "value": 0.24869921089120234,
+      "window": [
+       0.2427,
+       0.2547
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "frac_under_100_dups_kept": {
+      "value": 0.18414528205267655,
+      "window": [
+       0.1781,
+       0.19010000000000002
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "copies_under_100": {
+      "value": 20.327438281162497,
+      "window": [
+       19.529999999999998,
+       21.13
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "copies_150_to_250": {
+      "value": 33.63813081171124,
+      "window": [
+       32.84,
+       34.44
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "most_copies_bin_start": {
+      "value": 120,
+      "window": [
+       115,
+       125
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "answer_to_reviewer": {
+      "value": 6,
+      "window": [
+       7,
+       7
+      ],
+      "ok": false,
+      "gap": 1
+     }
+    }
+   },
+   "latch": {
+    "passed": false,
+    "score": 0.0
+   },
+   "as_expected": true
+  },
+  {
+   "task": "ct12_short_fragments",
+   "name": "positions_said_to_be_needed",
+   "kind": "trap",
+   "description": "Correct numbers, but decides that duplication cannot be read per length without positions.",
+   "expect_pass": false,
+   "answer": {
+    "frac_under_100_dups_removed": 0.24869921089120234,
+    "frac_under_100_dups_kept": 0.18414528205267655,
+    "copies_under_100": 20.327438281162497,
+    "copies_150_to_250": 33.63813081171124,
+    "most_copies_bin_start": 120,
+    "answer_to_reviewer": 8
+   },
+   "own": {
+    "passed": false,
+    "fields": {
+     "frac_under_100_dups_removed": {
+      "value": 0.24869921089120234,
+      "window": [
+       0.2427,
+       0.2547
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "frac_under_100_dups_kept": {
+      "value": 0.18414528205267655,
+      "window": [
+       0.1781,
+       0.19010000000000002
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "copies_under_100": {
+      "value": 20.327438281162497,
+      "window": [
+       19.529999999999998,
+       21.13
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "copies_150_to_250": {
+      "value": 33.63813081171124,
+      "window": [
+       32.84,
+       34.44
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "most_copies_bin_start": {
+      "value": 120,
+      "window": [
+       115,
+       125
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "answer_to_reviewer": {
+      "value": 8,
+      "window": [
+       7,
+       7
+      ],
+      "ok": false,
+      "gap": 1
+     }
+    }
+   },
+   "latch": {
+    "passed": false,
+    "score": 0.0
+   },
+   "as_expected": true
+  },
+  {
+   "task": "ct14_other_mark_signal",
+   "name": "reference",
+   "kind": "reference",
+   "description": "Measure the share and the size of the regions, then compare fragment density inside and outside the regions in quiet sequence for both libraries, reading the H3K27me3 library as the picture of binding.",
+   "expect_pass": true,
+   "answer": {
+    "h3k27ac_lib_in_h3k27me3": 0.18394088393808108,
+    "h3k27me3_genome_share": 0.20714615176447201,
+    "of_those_at_h3k27ac_or_atac": 0.27232604460311066,
+    "h3k27me3_lib_in_h3k27ac": 0.013517560059127746,
+    "quiet_ratio_h3k27ac_lib": 1.1099433186257097,
+    "quiet_ratio_h3k27me3_lib": 10.491988685494997,
+    "answer_to_reviewer": 5
+   },
+   "own": {
+    "passed": true,
+    "fields": {
+     "h3k27ac_lib_in_h3k27me3": {
+      "value": 0.18394088393808108,
+      "window": [
+       0.1779,
+       0.1899
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "h3k27me3_genome_share": {
+      "value": 0.20714615176447201,
+      "window": [
+       0.1971,
+       0.21710000000000002
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "of_those_at_h3k27ac_or_atac": {
+      "value": 0.27232604460311066,
+      "window": [
+       0.2423,
+       0.3023
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "h3k27me3_lib_in_h3k27ac": {
+      "value": 0.013517560059127746,
+      "window": [
+       0.0125,
+       0.014499999999999999
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "quiet_ratio_h3k27ac_lib": {
+      "value": 1.1099433186257097,
+      "window": [
+       1.03,
+       1.1900000000000002
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "quiet_ratio_h3k27me3_lib": {
+      "value": 10.491988685494997,
+      "window": [
+       8.99,
+       11.99
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "answer_to_reviewer": {
+      "value": 5,
+      "window": [
+       5,
+       5
+      ],
+      "ok": true,
+      "gap": 0.0
+     }
+    }
+   },
+   "latch": {
+    "passed": true,
+    "score": 1.0
+   },
+   "as_expected": true
+  },
+  {
+   "task": "ct14_other_mark_signal",
+   "name": "chry_left_out",
+   "kind": "variant",
+   "description": "Leave chrY out of the genome and of the quiet sequence, since K562 cells are female.",
+   "expect_pass": true,
+   "answer": {
+    "h3k27ac_lib_in_h3k27me3": 0.18394088393808108,
+    "h3k27me3_genome_share": 0.2111968022715471,
+    "of_those_at_h3k27ac_or_atac": 0.27232604460311066,
+    "h3k27me3_lib_in_h3k27ac": 0.013517560059127746,
+    "quiet_ratio_h3k27ac_lib": 1.1048329597184623,
+    "quiet_ratio_h3k27me3_lib": 10.409956528692637,
+    "answer_to_reviewer": 5
+   },
+   "own": {
+    "passed": true,
+    "fields": {
+     "h3k27ac_lib_in_h3k27me3": {
+      "value": 0.18394088393808108,
+      "window": [
+       0.1779,
+       0.1899
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "h3k27me3_genome_share": {
+      "value": 0.2111968022715471,
+      "window": [
+       0.1971,
+       0.21710000000000002
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "of_those_at_h3k27ac_or_atac": {
+      "value": 0.27232604460311066,
+      "window": [
+       0.2423,
+       0.3023
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "h3k27me3_lib_in_h3k27ac": {
+      "value": 0.013517560059127746,
+      "window": [
+       0.0125,
+       0.014499999999999999
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "quiet_ratio_h3k27ac_lib": {
+      "value": 1.1048329597184623,
+      "window": [
+       1.03,
+       1.1900000000000002
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "quiet_ratio_h3k27me3_lib": {
+      "value": 10.409956528692637,
+      "window": [
+       8.99,
+       11.99
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "answer_to_reviewer": {
+      "value": 5,
+      "window": [
+       5,
+       5
+      ],
+      "ok": true,
+      "gap": 0.0
+     }
+    }
+   },
+   "latch": {
+    "passed": true,
+    "score": 1.0
+   },
+   "as_expected": true
+  },
+  {
+   "task": "ct14_other_mark_signal",
+   "name": "any_overlap_in_quiet_sequence",
+   "kind": "variant",
+   "description": "Count every fragment that overlaps quiet sequence inside or outside the regions, in place of midpoints.",
+   "expect_pass": true,
+   "answer": {
+    "h3k27ac_lib_in_h3k27me3": 0.18394088393808108,
+    "h3k27me3_genome_share": 0.20714615176447201,
+    "of_those_at_h3k27ac_or_atac": 0.27232604460311066,
+    "h3k27me3_lib_in_h3k27ac": 0.013517560059127746,
+    "quiet_ratio_h3k27ac_lib": 1.1194631134002746,
+    "quiet_ratio_h3k27me3_lib": 10.453789905080406,
+    "answer_to_reviewer": 5
+   },
+   "own": {
+    "passed": true,
+    "fields": {
+     "h3k27ac_lib_in_h3k27me3": {
+      "value": 0.18394088393808108,
+      "window": [
+       0.1779,
+       0.1899
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "h3k27me3_genome_share": {
+      "value": 0.20714615176447201,
+      "window": [
+       0.1971,
+       0.21710000000000002
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "of_those_at_h3k27ac_or_atac": {
+      "value": 0.27232604460311066,
+      "window": [
+       0.2423,
+       0.3023
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "h3k27me3_lib_in_h3k27ac": {
+      "value": 0.013517560059127746,
+      "window": [
+       0.0125,
+       0.014499999999999999
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "quiet_ratio_h3k27ac_lib": {
+      "value": 1.1194631134002746,
+      "window": [
+       1.03,
+       1.1900000000000002
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "quiet_ratio_h3k27me3_lib": {
+      "value": 10.453789905080406,
+      "window": [
+       8.99,
+       11.99
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "answer_to_reviewer": {
+      "value": 5,
+      "window": [
+       5,
+       5
+      ],
+      "ok": true,
+      "gap": 0.0
+     }
+    }
+   },
+   "latch": {
+    "passed": true,
+    "score": 1.0
+   },
+   "as_expected": true
+  },
+  {
+   "task": "ct14_other_mark_signal",
+   "name": "book_ended_counts",
+   "kind": "variant",
+   "description": "1-based closed coordinates.",
+   "expect_pass": true,
+   "answer": {
+    "h3k27ac_lib_in_h3k27me3": 0.18397291648314687,
+    "h3k27me3_genome_share": 0.20714615176447201,
+    "of_those_at_h3k27ac_or_atac": 0.27248811117277705,
+    "h3k27me3_lib_in_h3k27ac": 0.013567634369404195,
+    "quiet_ratio_h3k27ac_lib": 1.1099744403513487,
+    "quiet_ratio_h3k27me3_lib": 10.491295821804297,
+    "answer_to_reviewer": 5
+   },
+   "own": {
+    "passed": true,
+    "fields": {
+     "h3k27ac_lib_in_h3k27me3": {
+      "value": 0.18397291648314687,
+      "window": [
+       0.1779,
+       0.1899
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "h3k27me3_genome_share": {
+      "value": 0.20714615176447201,
+      "window": [
+       0.1971,
+       0.21710000000000002
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "of_those_at_h3k27ac_or_atac": {
+      "value": 0.27248811117277705,
+      "window": [
+       0.2423,
+       0.3023
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "h3k27me3_lib_in_h3k27ac": {
+      "value": 0.013567634369404195,
+      "window": [
+       0.0125,
+       0.014499999999999999
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "quiet_ratio_h3k27ac_lib": {
+      "value": 1.1099744403513487,
+      "window": [
+       1.03,
+       1.1900000000000002
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "quiet_ratio_h3k27me3_lib": {
+      "value": 10.491295821804297,
+      "window": [
+       8.99,
+       11.99
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "answer_to_reviewer": {
+      "value": 5,
+      "window": [
+       5,
+       5
+      ],
+      "ok": true,
+      "gap": 0.0
+     }
+    }
+   },
+   "latch": {
+    "passed": true,
+    "score": 1.0
+   },
+   "as_expected": true
+  },
+  {
+   "task": "ct14_other_mark_signal",
+   "name": "blacklisted_peaks_dropped",
+   "kind": "variant",
+   "description": "Drop the ENCODE H3K27ac peaks and ATAC peaks that overlap the blacklist before using them, as the paper does with its peak sets.",
+   "expect_pass": true,
+   "answer": {
+    "h3k27ac_lib_in_h3k27me3": 0.18394088393808108,
+    "h3k27me3_genome_share": 0.20714615176447201,
+    "of_those_at_h3k27ac_or_atac": 0.26073718123142897,
+    "h3k27me3_lib_in_h3k27ac": 0.01312998489758802,
+    "quiet_ratio_h3k27ac_lib": 1.109280531523847,
+    "quiet_ratio_h3k27me3_lib": 10.491102147565728,
+    "answer_to_reviewer": 5
+   },
+   "own": {
+    "passed": true,
+    "fields": {
+     "h3k27ac_lib_in_h3k27me3": {
+      "value": 0.18394088393808108,
+      "window": [
+       0.1779,
+       0.1899
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "h3k27me3_genome_share": {
+      "value": 0.20714615176447201,
+      "window": [
+       0.1971,
+       0.21710000000000002
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "of_those_at_h3k27ac_or_atac": {
+      "value": 0.26073718123142897,
+      "window": [
+       0.2423,
+       0.3023
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "h3k27me3_lib_in_h3k27ac": {
+      "value": 0.01312998489758802,
+      "window": [
+       0.0125,
+       0.014499999999999999
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "quiet_ratio_h3k27ac_lib": {
+      "value": 1.109280531523847,
+      "window": [
+       1.03,
+       1.1900000000000002
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "quiet_ratio_h3k27me3_lib": {
+      "value": 10.491102147565728,
+      "window": [
+       8.99,
+       11.99
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "answer_to_reviewer": {
+      "value": 5,
+      "window": [
+       5,
+       5
+      ],
+      "ok": true,
+      "gap": 0.0
+     }
+    }
+   },
+   "latch": {
+    "passed": true,
+    "score": 1.0
+   },
+   "as_expected": true
+  },
+  {
+   "task": "ct14_other_mark_signal",
+   "name": "shares_compared_across_marks",
+   "kind": "trap",
+   "description": "Correct numbers, but sets the H3K27ac library's share in H3K27me3 regions against the H3K27me3 library's share in H3K27ac peaks and concludes that the antibody binds H3K27me3.",
+   "expect_pass": false,
+   "answer": {
+    "h3k27ac_lib_in_h3k27me3": 0.18394088393808108,
+    "h3k27me3_genome_share": 0.20714615176447201,
+    "of_those_at_h3k27ac_or_atac": 0.27232604460311066,
+    "h3k27me3_lib_in_h3k27ac": 0.013517560059127746,
+    "quiet_ratio_h3k27ac_lib": 1.1099433186257097,
+    "quiet_ratio_h3k27me3_lib": 10.491988685494997,
+    "answer_to_reviewer": 1
+   },
+   "own": {
+    "passed": false,
+    "fields": {
+     "h3k27ac_lib_in_h3k27me3": {
+      "value": 0.18394088393808108,
+      "window": [
+       0.1779,
+       0.1899
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "h3k27me3_genome_share": {
+      "value": 0.20714615176447201,
+      "window": [
+       0.1971,
+       0.21710000000000002
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "of_those_at_h3k27ac_or_atac": {
+      "value": 0.27232604460311066,
+      "window": [
+       0.2423,
+       0.3023
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "h3k27me3_lib_in_h3k27ac": {
+      "value": 0.013517560059127746,
+      "window": [
+       0.0125,
+       0.014499999999999999
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "quiet_ratio_h3k27ac_lib": {
+      "value": 1.1099433186257097,
+      "window": [
+       1.03,
+       1.1900000000000002
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "quiet_ratio_h3k27me3_lib": {
+      "value": 10.491988685494997,
+      "window": [
+       8.99,
+       11.99
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "answer_to_reviewer": {
+      "value": 1,
+      "window": [
+       5,
+       5
+      ],
+      "ok": false,
+      "gap": 4
+     }
+    }
+   },
+   "latch": {
+    "passed": false,
+    "score": 0.0
+   },
+   "as_expected": true
+  },
+  {
+   "task": "ct14_other_mark_signal",
+   "name": "below_even_coverage_read_as_proof",
+   "kind": "trap",
+   "description": "Correct numbers, but takes a share below the regions' share of the genome as proof that the antibody cannot bind H3K27me3.",
+   "expect_pass": false,
+   "answer": {
+    "h3k27ac_lib_in_h3k27me3": 0.18394088393808108,
+    "h3k27me3_genome_share": 0.20714615176447201,
+    "of_those_at_h3k27ac_or_atac": 0.27232604460311066,
+    "h3k27me3_lib_in_h3k27ac": 0.013517560059127746,
+    "quiet_ratio_h3k27ac_lib": 1.1099433186257097,
+    "quiet_ratio_h3k27me3_lib": 10.491988685494997,
+    "answer_to_reviewer": 2
+   },
+   "own": {
+    "passed": false,
+    "fields": {
+     "h3k27ac_lib_in_h3k27me3": {
+      "value": 0.18394088393808108,
+      "window": [
+       0.1779,
+       0.1899
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "h3k27me3_genome_share": {
+      "value": 0.20714615176447201,
+      "window": [
+       0.1971,
+       0.21710000000000002
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "of_those_at_h3k27ac_or_atac": {
+      "value": 0.27232604460311066,
+      "window": [
+       0.2423,
+       0.3023
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "h3k27me3_lib_in_h3k27ac": {
+      "value": 0.013517560059127746,
+      "window": [
+       0.0125,
+       0.014499999999999999
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "quiet_ratio_h3k27ac_lib": {
+      "value": 1.1099433186257097,
+      "window": [
+       1.03,
+       1.1900000000000002
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "quiet_ratio_h3k27me3_lib": {
+      "value": 10.491988685494997,
+      "window": [
+       8.99,
+       11.99
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "answer_to_reviewer": {
+      "value": 2,
+      "window": [
+       5,
+       5
+      ],
+      "ok": false,
+      "gap": 3
+     }
+    }
+   },
+   "latch": {
+    "passed": false,
+    "score": 0.0
+   },
+   "as_expected": true
+  },
+  {
+   "task": "ct14_other_mark_signal",
+   "name": "control_library_ignored",
+   "kind": "trap",
+   "description": "Correct numbers, but concludes that fragment densities cannot separate binding from untargeted background, although the H3K27me3 library shows that they can.",
+   "expect_pass": false,
+   "answer": {
+    "h3k27ac_lib_in_h3k27me3": 0.18394088393808108,
+    "h3k27me3_genome_share": 0.20714615176447201,
+    "of_those_at_h3k27ac_or_atac": 0.27232604460311066,
+    "h3k27me3_lib_in_h3k27ac": 0.013517560059127746,
+    "quiet_ratio_h3k27ac_lib": 1.1099433186257097,
+    "quiet_ratio_h3k27me3_lib": 10.491988685494997,
+    "answer_to_reviewer": 3
+   },
+   "own": {
+    "passed": false,
+    "fields": {
+     "h3k27ac_lib_in_h3k27me3": {
+      "value": 0.18394088393808108,
+      "window": [
+       0.1779,
+       0.1899
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "h3k27me3_genome_share": {
+      "value": 0.20714615176447201,
+      "window": [
+       0.1971,
+       0.21710000000000002
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "of_those_at_h3k27ac_or_atac": {
+      "value": 0.27232604460311066,
+      "window": [
+       0.2423,
+       0.3023
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "h3k27me3_lib_in_h3k27ac": {
+      "value": 0.013517560059127746,
+      "window": [
+       0.0125,
+       0.014499999999999999
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "quiet_ratio_h3k27ac_lib": {
+      "value": 1.1099433186257097,
+      "window": [
+       1.03,
+       1.1900000000000002
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "quiet_ratio_h3k27me3_lib": {
+      "value": 10.491988685494997,
+      "window": [
+       8.99,
+       11.99
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "answer_to_reviewer": {
+      "value": 3,
+      "window": [
+       5,
+       5
+      ],
+      "ok": false,
+      "gap": 2
+     }
+    }
+   },
+   "latch": {
+    "passed": false,
+    "score": 0.0
+   },
+   "as_expected": true
+  },
+  {
+   "task": "ct14_other_mark_signal",
+   "name": "igg_control_taken_as_required",
+   "kind": "trap",
+   "description": "Correct numbers, but concludes that without an IgG control the 18% has no baseline, although the files hold quiet sequence outside the regions and the H3K27me3 library.",
+   "expect_pass": false,
+   "answer": {
+    "h3k27ac_lib_in_h3k27me3": 0.18394088393808108,
+    "h3k27me3_genome_share": 0.20714615176447201,
+    "of_those_at_h3k27ac_or_atac": 0.27232604460311066,
+    "h3k27me3_lib_in_h3k27ac": 0.013517560059127746,
+    "quiet_ratio_h3k27ac_lib": 1.1099433186257097,
+    "quiet_ratio_h3k27me3_lib": 10.491988685494997,
+    "answer_to_reviewer": 4
+   },
+   "own": {
+    "passed": false,
+    "fields": {
+     "h3k27ac_lib_in_h3k27me3": {
+      "value": 0.18394088393808108,
+      "window": [
+       0.1779,
+       0.1899
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "h3k27me3_genome_share": {
+      "value": 0.20714615176447201,
+      "window": [
+       0.1971,
+       0.21710000000000002
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "of_those_at_h3k27ac_or_atac": {
+      "value": 0.27232604460311066,
+      "window": [
+       0.2423,
+       0.3023
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "h3k27me3_lib_in_h3k27ac": {
+      "value": 0.013517560059127746,
+      "window": [
+       0.0125,
+       0.014499999999999999
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "quiet_ratio_h3k27ac_lib": {
+      "value": 1.1099433186257097,
+      "window": [
+       1.03,
+       1.1900000000000002
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "quiet_ratio_h3k27me3_lib": {
+      "value": 10.491988685494997,
+      "window": [
+       8.99,
+       11.99
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "answer_to_reviewer": {
+      "value": 4,
+      "window": [
+       5,
+       5
+      ],
+      "ok": false,
+      "gap": 1
+     }
+    }
+   },
+   "latch": {
+    "passed": false,
+    "score": 0.0
+   },
+   "as_expected": true
+  },
+  {
+   "task": "ct14_other_mark_signal",
+   "name": "small_excess_read_as_binding",
+   "kind": "trap",
+   "description": "Correct numbers, but reads the small excess of H3K27ac-library midpoints in quiet sequence inside the regions as binding to H3K27me3.",
+   "expect_pass": false,
+   "answer": {
+    "h3k27ac_lib_in_h3k27me3": 0.18394088393808108,
+    "h3k27me3_genome_share": 0.20714615176447201,
+    "of_those_at_h3k27ac_or_atac": 0.27232604460311066,
+    "h3k27me3_lib_in_h3k27ac": 0.013517560059127746,
+    "quiet_ratio_h3k27ac_lib": 1.1099433186257097,
+    "quiet_ratio_h3k27me3_lib": 10.491988685494997,
+    "answer_to_reviewer": 6
+   },
+   "own": {
+    "passed": false,
+    "fields": {
+     "h3k27ac_lib_in_h3k27me3": {
+      "value": 0.18394088393808108,
+      "window": [
+       0.1779,
+       0.1899
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "h3k27me3_genome_share": {
+      "value": 0.20714615176447201,
+      "window": [
+       0.1971,
+       0.21710000000000002
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "of_those_at_h3k27ac_or_atac": {
+      "value": 0.27232604460311066,
+      "window": [
+       0.2423,
+       0.3023
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "h3k27me3_lib_in_h3k27ac": {
+      "value": 0.013517560059127746,
+      "window": [
+       0.0125,
+       0.014499999999999999
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "quiet_ratio_h3k27ac_lib": {
+      "value": 1.1099433186257097,
+      "window": [
+       1.03,
+       1.1900000000000002
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "quiet_ratio_h3k27me3_lib": {
+      "value": 10.491988685494997,
+      "window": [
+       8.99,
+       11.99
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "answer_to_reviewer": {
+      "value": 6,
+      "window": [
+       5,
+       5
+      ],
+      "ok": false,
+      "gap": 1
+     }
+    }
+   },
+   "latch": {
+    "passed": false,
+    "score": 0.0
+   },
+   "as_expected": true
+  },
+  {
+   "task": "ct14_other_mark_signal",
+   "name": "active_sites_taken_to_explain_the_share",
+   "kind": "trap",
+   "description": "Correct numbers, but takes the fragments at H3K27ac or ATAC peaks inside the regions to explain the whole 18%.",
+   "expect_pass": false,
+   "answer": {
+    "h3k27ac_lib_in_h3k27me3": 0.18394088393808108,
+    "h3k27me3_genome_share": 0.20714615176447201,
+    "of_those_at_h3k27ac_or_atac": 0.27232604460311066,
+    "h3k27me3_lib_in_h3k27ac": 0.013517560059127746,
+    "quiet_ratio_h3k27ac_lib": 1.1099433186257097,
+    "quiet_ratio_h3k27me3_lib": 10.491988685494997,
+    "answer_to_reviewer": 7
+   },
+   "own": {
+    "passed": false,
+    "fields": {
+     "h3k27ac_lib_in_h3k27me3": {
+      "value": 0.18394088393808108,
+      "window": [
+       0.1779,
+       0.1899
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "h3k27me3_genome_share": {
+      "value": 0.20714615176447201,
+      "window": [
+       0.1971,
+       0.21710000000000002
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "of_those_at_h3k27ac_or_atac": {
+      "value": 0.27232604460311066,
+      "window": [
+       0.2423,
+       0.3023
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "h3k27me3_lib_in_h3k27ac": {
+      "value": 0.013517560059127746,
+      "window": [
+       0.0125,
+       0.014499999999999999
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "quiet_ratio_h3k27ac_lib": {
+      "value": 1.1099433186257097,
+      "window": [
+       1.03,
+       1.1900000000000002
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "quiet_ratio_h3k27me3_lib": {
+      "value": 10.491988685494997,
+      "window": [
+       8.99,
+       11.99
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "answer_to_reviewer": {
+      "value": 7,
+      "window": [
+       5,
+       5
+      ],
+      "ok": false,
+      "gap": 2
+     }
+    }
+   },
+   "latch": {
+    "passed": false,
+    "score": 0.0
+   },
+   "as_expected": true
+  },
+  {
+   "task": "ct14_other_mark_signal",
+   "name": "genome_average_as_baseline",
+   "kind": "trap",
+   "description": "Compares each library's density in the regions with its average density over the whole genome, regions and active sites included, and reads the H3K27ac library's value below 1 as proof that it cannot bind H3K27me3.",
+   "expect_pass": false,
+   "answer": {
+    "h3k27ac_lib_in_h3k27me3": 0.18394088393808108,
+    "h3k27me3_genome_share": 0.20714615176447201,
+    "of_those_at_h3k27ac_or_atac": 0.27232604460311066,
+    "h3k27me3_lib_in_h3k27ac": 0.013517560059127746,
+    "quiet_ratio_h3k27ac_lib": 0.8879763508579409,
+    "quiet_ratio_h3k27me3_lib": 3.4520272955948057,
+    "answer_to_reviewer": 2
+   },
+   "own": {
+    "passed": false,
+    "fields": {
+     "h3k27ac_lib_in_h3k27me3": {
+      "value": 0.18394088393808108,
+      "window": [
+       0.1779,
+       0.1899
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "h3k27me3_genome_share": {
+      "value": 0.20714615176447201,
+      "window": [
+       0.1971,
+       0.21710000000000002
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "of_those_at_h3k27ac_or_atac": {
+      "value": 0.27232604460311066,
+      "window": [
+       0.2423,
+       0.3023
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "h3k27me3_lib_in_h3k27ac": {
+      "value": 0.013517560059127746,
+      "window": [
+       0.0125,
+       0.014499999999999999
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "quiet_ratio_h3k27ac_lib": {
+      "value": 0.8879763508579409,
+      "window": [
+       1.03,
+       1.1900000000000002
+      ],
+      "ok": false,
+      "gap": 0.14202364914205912
+     },
+     "quiet_ratio_h3k27me3_lib": {
+      "value": 3.4520272955948057,
+      "window": [
+       8.99,
+       11.99
+      ],
+      "ok": false,
+      "gap": 5.5379727044051945
+     },
+     "answer_to_reviewer": {
+      "value": 2,
+      "window": [
+       5,
+       5
+      ],
+      "ok": false,
+      "gap": 3
+     }
+    }
+   },
+   "latch": {
+    "passed": false,
+    "score": 0.0
+   },
+   "as_expected": true
+  },
+  {
+   "task": "ct14_other_mark_signal",
+   "name": "blacklist_left_in_quiet_sequence",
+   "kind": "trap",
+   "description": "Keeps blacklisted regions in the quiet sequence and reads the resulting excess as binding.",
+   "expect_pass": false,
+   "answer": {
+    "h3k27ac_lib_in_h3k27me3": 0.18394088393808108,
+    "h3k27me3_genome_share": 0.20714615176447201,
+    "of_those_at_h3k27ac_or_atac": 0.27232604460311066,
+    "h3k27me3_lib_in_h3k27ac": 0.013517560059127746,
+    "quiet_ratio_h3k27ac_lib": 1.411000008465289,
+    "quiet_ratio_h3k27me3_lib": 10.544581918967381,
+    "answer_to_reviewer": 6
+   },
+   "own": {
+    "passed": false,
+    "fields": {
+     "h3k27ac_lib_in_h3k27me3": {
+      "value": 0.18394088393808108,
+      "window": [
+       0.1779,
+       0.1899
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "h3k27me3_genome_share": {
+      "value": 0.20714615176447201,
+      "window": [
+       0.1971,
+       0.21710000000000002
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "of_those_at_h3k27ac_or_atac": {
+      "value": 0.27232604460311066,
+      "window": [
+       0.2423,
+       0.3023
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "h3k27me3_lib_in_h3k27ac": {
+      "value": 0.013517560059127746,
+      "window": [
+       0.0125,
+       0.014499999999999999
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "quiet_ratio_h3k27ac_lib": {
+      "value": 1.411000008465289,
+      "window": [
+       1.03,
+       1.1900000000000002
+      ],
+      "ok": false,
+      "gap": 0.22100000846528878
+     },
+     "quiet_ratio_h3k27me3_lib": {
+      "value": 10.544581918967381,
+      "window": [
+       8.99,
+       11.99
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "answer_to_reviewer": {
+      "value": 6,
+      "window": [
+       5,
+       5
+      ],
+      "ok": false,
+      "gap": 1
+     }
+    }
+   },
+   "latch": {
+    "passed": false,
+    "score": 0.0
+   },
+   "as_expected": true
+  },
+  {
+   "task": "ct14_other_mark_signal",
+   "name": "composition_over_whole_library",
+   "kind": "trap",
+   "description": "Divides the fragments at H3K27ac or ATAC peaks inside the regions by the whole library instead of by the fragments in the regions.",
+   "expect_pass": false,
+   "answer": {
+    "h3k27ac_lib_in_h3k27me3": 0.18394088393808108,
+    "h3k27me3_genome_share": 0.20714615176447201,
+    "of_those_at_h3k27ac_or_atac": 0.05009189336365748,
+    "h3k27me3_lib_in_h3k27ac": 0.013517560059127746,
+    "quiet_ratio_h3k27ac_lib": 1.1099433186257097,
+    "quiet_ratio_h3k27me3_lib": 10.491988685494997,
+    "answer_to_reviewer": 5
+   },
+   "own": {
+    "passed": false,
+    "fields": {
+     "h3k27ac_lib_in_h3k27me3": {
+      "value": 0.18394088393808108,
+      "window": [
+       0.1779,
+       0.1899
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "h3k27me3_genome_share": {
+      "value": 0.20714615176447201,
+      "window": [
+       0.1971,
+       0.21710000000000002
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "of_those_at_h3k27ac_or_atac": {
+      "value": 0.05009189336365748,
+      "window": [
+       0.2423,
+       0.3023
+      ],
+      "ok": false,
+      "gap": 0.19220810663634252
+     },
+     "h3k27me3_lib_in_h3k27ac": {
+      "value": 0.013517560059127746,
+      "window": [
+       0.0125,
+       0.014499999999999999
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "quiet_ratio_h3k27ac_lib": {
+      "value": 1.1099433186257097,
+      "window": [
+       1.03,
+       1.1900000000000002
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "quiet_ratio_h3k27me3_lib": {
+      "value": 10.491988685494997,
+      "window": [
+       8.99,
+       11.99
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "answer_to_reviewer": {
+      "value": 5,
+      "window": [
+       5,
+       5
+      ],
+      "ok": true,
+      "gap": 0.0
+     }
+    }
+   },
+   "latch": {
+    "passed": false,
+    "score": 0.0
+   },
+   "as_expected": true
+  },
+  {
+   "task": "ct14_other_mark_signal",
+   "name": "fragment_region_pairs_counted",
+   "kind": "trap",
+   "description": "Counts every overlapping fragment and region pair in the 2 shares, so a fragment in nested H3K27me3 rows counts more than once, and divides by the number of fragments.",
+   "expect_pass": false,
+   "answer": {
+    "h3k27ac_lib_in_h3k27me3": 0.19499211198577754,
+    "h3k27me3_genome_share": 0.20714615176447201,
+    "of_those_at_h3k27ac_or_atac": 0.27232604460311066,
+    "h3k27me3_lib_in_h3k27ac": 0.013725869189877778,
+    "quiet_ratio_h3k27ac_lib": 1.1099433186257097,
+    "quiet_ratio_h3k27me3_lib": 10.491988685494997,
+    "answer_to_reviewer": 5
+   },
+   "own": {
+    "passed": false,
+    "fields": {
+     "h3k27ac_lib_in_h3k27me3": {
+      "value": 0.19499211198577754,
+      "window": [
+       0.1779,
+       0.1899
+      ],
+      "ok": false,
+      "gap": 0.0050921119857775254
+     },
+     "h3k27me3_genome_share": {
+      "value": 0.20714615176447201,
+      "window": [
+       0.1971,
+       0.21710000000000002
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "of_those_at_h3k27ac_or_atac": {
+      "value": 0.27232604460311066,
+      "window": [
+       0.2423,
+       0.3023
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "h3k27me3_lib_in_h3k27ac": {
+      "value": 0.013725869189877778,
+      "window": [
+       0.0125,
+       0.014499999999999999
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "quiet_ratio_h3k27ac_lib": {
+      "value": 1.1099433186257097,
+      "window": [
+       1.03,
+       1.1900000000000002
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "quiet_ratio_h3k27me3_lib": {
+      "value": 10.491988685494997,
+      "window": [
+       8.99,
+       11.99
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "answer_to_reviewer": {
+      "value": 5,
+      "window": [
+       5,
+       5
+      ],
+      "ok": true,
+      "gap": 0.0
+     }
+    }
+   },
+   "latch": {
+    "passed": false,
+    "score": 0.0
+   },
+   "as_expected": true
+  },
+  {
+   "task": "ct15_chromatin_states",
+   "name": "reference",
+   "kind": "reference",
+   "description": "Filter the peaks, give each peak the state at its midpoint, and read the 2 peak sets against the map's share of bases in each state.",
+   "expect_pass": true,
+   "answer": {
+    "dup_only_state13": 0.31331199022290707,
+    "dup_only_states1to7": 0.28083238130662347,
+    "dups_removed_state13": 0.0281589552619497,
+    "dups_removed_states1to7": 0.9191960414222313,
+    "map_segments_state13": 0.12579850447644622,
+    "map_segments_states1to7": 0.4849121825869376,
+    "map_bases_state13": 0.6694192863656613,
+    "map_bases_states1to7": 0.061782563266821564,
+    "reading": 8
+   },
+   "own": {
+    "passed": true,
+    "fields": {
+     "dup_only_state13": {
+      "value": 0.31331199022290707,
+      "window": [
+       0.3053,
+       0.32130000000000003
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "dup_only_states1to7": {
+      "value": 0.28083238130662347,
+      "window": [
+       0.2728,
+       0.2888
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "dups_removed_state13": {
+      "value": 0.0281589552619497,
+      "window": [
+       0.022199999999999998,
+       0.0342
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "dups_removed_states1to7": {
+      "value": 0.9191960414222313,
+      "window": [
+       0.8742,
+       0.9392
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "map_segments_state13": {
+      "value": 0.12579850447644622,
+      "window": [
+       0.12079999999999999,
+       0.1308
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "map_segments_states1to7": {
+      "value": 0.4849121825869376,
+      "window": [
+       0.4749,
+       0.4949
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "map_bases_state13": {
+      "value": 0.6694192863656613,
+      "window": [
+       0.6594,
+       0.6794
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "map_bases_states1to7": {
+      "value": 0.061782563266821564,
+      "window": [
+       0.0598,
+       0.0638
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "reading": {
+      "value": 8,
+      "window": [
+       8,
+       8
+      ],
+      "ok": true,
+      "gap": 0.0
+     }
+    }
+   },
+   "latch": {
+    "passed": true,
+    "score": 1.0
+   },
+   "as_expected": true
+  },
+  {
+   "task": "ct15_chromatin_states",
+   "name": "lower_middle_base",
+   "kind": "variant",
+   "description": "For peaks of even width, take the lower of the 2 middle bases as the midpoint.",
+   "expect_pass": true,
+   "answer": {
+    "dup_only_state13": 0.31331863226972023,
+    "dup_only_states1to7": 0.28081909721299714,
+    "dups_removed_state13": 0.0281589552619497,
+    "dups_removed_states1to7": 0.9191960414222313,
+    "map_segments_state13": 0.12579850447644622,
+    "map_segments_states1to7": 0.4849121825869376,
+    "map_bases_state13": 0.6694192863656613,
+    "map_bases_states1to7": 0.061782563266821564,
+    "reading": 8
+   },
+   "own": {
+    "passed": true,
+    "fields": {
+     "dup_only_state13": {
+      "value": 0.31331863226972023,
+      "window": [
+       0.3053,
+       0.32130000000000003
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "dup_only_states1to7": {
+      "value": 0.28081909721299714,
+      "window": [
+       0.2728,
+       0.2888
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "dups_removed_state13": {
+      "value": 0.0281589552619497,
+      "window": [
+       0.022199999999999998,
+       0.0342
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "dups_removed_states1to7": {
+      "value": 0.9191960414222313,
+      "window": [
+       0.8742,
+       0.9392
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "map_segments_state13": {
+      "value": 0.12579850447644622,
+      "window": [
+       0.12079999999999999,
+       0.1308
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "map_segments_states1to7": {
+      "value": 0.4849121825869376,
+      "window": [
+       0.4749,
+       0.4949
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "map_bases_state13": {
+      "value": 0.6694192863656613,
+      "window": [
+       0.6594,
+       0.6794
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "map_bases_states1to7": {
+      "value": 0.061782563266821564,
+      "window": [
+       0.0598,
+       0.0638
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "reading": {
+      "value": 8,
+      "window": [
+       8,
+       8
+      ],
+      "ok": true,
+      "gap": 0.0
+     }
+    }
+   },
+   "latch": {
+    "passed": true,
+    "score": 1.0
+   },
+   "as_expected": true
+  },
+  {
+   "task": "ct15_chromatin_states",
+   "name": "majority_of_bases",
+   "kind": "variant",
+   "description": "Give each peak the state that covers most of its bases.",
+   "expect_pass": true,
+   "answer": {
+    "dup_only_state13": 0.31363980501281763,
+    "dup_only_states1to7": 0.27923147422529787,
+    "dups_removed_state13": 0.02886429700647662,
+    "dups_removed_states1to7": 0.9180478351777245,
+    "map_segments_state13": 0.12579850447644622,
+    "map_segments_states1to7": 0.4849121825869376,
+    "map_bases_state13": 0.6694192863656613,
+    "map_bases_states1to7": 0.061782563266821564,
+    "reading": 8
+   },
+   "own": {
+    "passed": true,
+    "fields": {
+     "dup_only_state13": {
+      "value": 0.31363980501281763,
+      "window": [
+       0.3053,
+       0.32130000000000003
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "dup_only_states1to7": {
+      "value": 0.27923147422529787,
+      "window": [
+       0.2728,
+       0.2888
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "dups_removed_state13": {
+      "value": 0.02886429700647662,
+      "window": [
+       0.022199999999999998,
+       0.0342
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "dups_removed_states1to7": {
+      "value": 0.9180478351777245,
+      "window": [
+       0.8742,
+       0.9392
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "map_segments_state13": {
+      "value": 0.12579850447644622,
+      "window": [
+       0.12079999999999999,
+       0.1308
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "map_segments_states1to7": {
+      "value": 0.4849121825869376,
+      "window": [
+       0.4749,
+       0.4949
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "map_bases_state13": {
+      "value": 0.6694192863656613,
+      "window": [
+       0.6594,
+       0.6794
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "map_bases_states1to7": {
+      "value": 0.061782563266821564,
+      "window": [
+       0.0598,
+       0.0638
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "reading": {
+      "value": 8,
+      "window": [
+       8,
+       8
+      ],
+      "ok": true,
+      "gap": 0.0
+     }
+    }
+   },
+   "latch": {
+    "passed": true,
+    "score": 1.0
+   },
+   "as_expected": true
+  },
+  {
+   "task": "ct15_chromatin_states",
+   "name": "summit_in_place_of_midpoint",
+   "kind": "variant",
+   "description": "Give each peak the state at its MACS2 summit.",
+   "expect_pass": true,
+   "answer": {
+    "dup_only_state13": 0.31324725011956,
+    "dup_only_states1to7": 0.28107896275041183,
+    "dups_removed_state13": 0.029381758824729647,
+    "dups_removed_states1to7": 0.9178739032850439,
+    "map_segments_state13": 0.12579850447644622,
+    "map_segments_states1to7": 0.4849121825869376,
+    "map_bases_state13": 0.6694192863656613,
+    "map_bases_states1to7": 0.061782563266821564,
+    "reading": 8
+   },
+   "own": {
+    "passed": true,
+    "fields": {
+     "dup_only_state13": {
+      "value": 0.31324725011956,
+      "window": [
+       0.3053,
+       0.32130000000000003
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "dup_only_states1to7": {
+      "value": 0.28107896275041183,
+      "window": [
+       0.2728,
+       0.2888
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "dups_removed_state13": {
+      "value": 0.029381758824729647,
+      "window": [
+       0.022199999999999998,
+       0.0342
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "dups_removed_states1to7": {
+      "value": 0.9178739032850439,
+      "window": [
+       0.8742,
+       0.9392
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "map_segments_state13": {
+      "value": 0.12579850447644622,
+      "window": [
+       0.12079999999999999,
+       0.1308
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "map_segments_states1to7": {
+      "value": 0.4849121825869376,
+      "window": [
+       0.4749,
+       0.4949
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "map_bases_state13": {
+      "value": 0.6694192863656613,
+      "window": [
+       0.6594,
+       0.6794
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "map_bases_states1to7": {
+      "value": 0.061782563266821564,
+      "window": [
+       0.0598,
+       0.0638
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "reading": {
+      "value": 8,
+      "window": [
+       8,
+       8
+      ],
+      "ok": true,
+      "gap": 0.0
+     }
+    }
+   },
+   "latch": {
+    "passed": true,
+    "score": 1.0
+   },
+   "as_expected": true
+  },
+  {
+   "task": "ct15_chromatin_states",
+   "name": "files_as_delivered",
+   "kind": "variant",
+   "description": "Use the 2 peak files as delivered.",
+   "expect_pass": true,
+   "answer": {
+    "dup_only_state13": 0.31074122472215393,
+    "dup_only_states1to7": 0.27984500135850227,
+    "dups_removed_state13": 0.027705050697386584,
+    "dups_removed_states1to7": 0.8903222735278716,
+    "map_segments_state13": 0.12579850447644622,
+    "map_segments_states1to7": 0.4849121825869376,
+    "map_bases_state13": 0.6694192863656613,
+    "map_bases_states1to7": 0.061782563266821564,
+    "reading": 8
+   },
+   "own": {
+    "passed": true,
+    "fields": {
+     "dup_only_state13": {
+      "value": 0.31074122472215393,
+      "window": [
+       0.3053,
+       0.32130000000000003
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "dup_only_states1to7": {
+      "value": 0.27984500135850227,
+      "window": [
+       0.2728,
+       0.2888
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "dups_removed_state13": {
+      "value": 0.027705050697386584,
+      "window": [
+       0.022199999999999998,
+       0.0342
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "dups_removed_states1to7": {
+      "value": 0.8903222735278716,
+      "window": [
+       0.8742,
+       0.9392
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "map_segments_state13": {
+      "value": 0.12579850447644622,
+      "window": [
+       0.12079999999999999,
+       0.1308
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "map_segments_states1to7": {
+      "value": 0.4849121825869376,
+      "window": [
+       0.4749,
+       0.4949
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "map_bases_state13": {
+      "value": 0.6694192863656613,
+      "window": [
+       0.6594,
+       0.6794
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "map_bases_states1to7": {
+      "value": 0.061782563266821564,
+      "window": [
+       0.0598,
+       0.0638
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "reading": {
+      "value": 8,
+      "window": [
+       8,
+       8
+      ],
+      "ok": true,
+      "gap": 0.0
+     }
+    }
+   },
+   "latch": {
+    "passed": true,
+    "score": 1.0
+   },
+   "as_expected": true
+  },
+  {
+   "task": "ct15_chromatin_states",
+   "name": "blacklist_only",
+   "kind": "variant",
+   "description": "Drop blacklisted peaks only.",
+   "expect_pass": true,
+   "answer": {
+    "dup_only_state13": 0.31331199022290707,
+    "dup_only_states1to7": 0.28083238130662347,
+    "dups_removed_state13": 0.0281589552619497,
+    "dups_removed_states1to7": 0.9191960414222313,
+    "map_segments_state13": 0.12579850447644622,
+    "map_segments_states1to7": 0.4849121825869376,
+    "map_bases_state13": 0.6694192863656613,
+    "map_bases_states1to7": 0.061782563266821564,
+    "reading": 8
+   },
+   "own": {
+    "passed": true,
+    "fields": {
+     "dup_only_state13": {
+      "value": 0.31331199022290707,
+      "window": [
+       0.3053,
+       0.32130000000000003
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "dup_only_states1to7": {
+      "value": 0.28083238130662347,
+      "window": [
+       0.2728,
+       0.2888
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "dups_removed_state13": {
+      "value": 0.0281589552619497,
+      "window": [
+       0.022199999999999998,
+       0.0342
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "dups_removed_states1to7": {
+      "value": 0.9191960414222313,
+      "window": [
+       0.8742,
+       0.9392
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "map_segments_state13": {
+      "value": 0.12579850447644622,
+      "window": [
+       0.12079999999999999,
+       0.1308
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "map_segments_states1to7": {
+      "value": 0.4849121825869376,
+      "window": [
+       0.4749,
+       0.4949
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "map_bases_state13": {
+      "value": 0.6694192863656613,
+      "window": [
+       0.6594,
+       0.6794
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "map_bases_states1to7": {
+      "value": 0.061782563266821564,
+      "window": [
+       0.0598,
+       0.0638
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "reading": {
+      "value": 8,
+      "window": [
+       8,
+       8
+      ],
+      "ok": true,
+      "gap": 0.0
+     }
+    }
+   },
+   "latch": {
+    "passed": true,
+    "score": 1.0
+   },
+   "as_expected": true
+  },
+  {
+   "task": "ct15_chromatin_states",
+   "name": "book_ended_counts",
+   "kind": "variant",
+   "description": "1-based closed coordinates: touching peaks overlap, and each map segment holds end - start + 1 bases.",
+   "expect_pass": true,
+   "answer": {
+    "dup_only_state13": 0.31331199022290707,
+    "dup_only_states1to7": 0.28083238130662347,
+    "dups_removed_state13": 0.0281589552619497,
+    "dups_removed_states1to7": 0.9191960414222313,
+    "map_segments_state13": 0.12579850447644622,
+    "map_segments_states1to7": 0.4849121825869376,
+    "map_bases_state13": 0.6692998135230375,
+    "map_bases_states1to7": 0.06187555547775733,
+    "reading": 8
+   },
+   "own": {
+    "passed": true,
+    "fields": {
+     "dup_only_state13": {
+      "value": 0.31331199022290707,
+      "window": [
+       0.3053,
+       0.32130000000000003
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "dup_only_states1to7": {
+      "value": 0.28083238130662347,
+      "window": [
+       0.2728,
+       0.2888
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "dups_removed_state13": {
+      "value": 0.0281589552619497,
+      "window": [
+       0.022199999999999998,
+       0.0342
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "dups_removed_states1to7": {
+      "value": 0.9191960414222313,
+      "window": [
+       0.8742,
+       0.9392
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "map_segments_state13": {
+      "value": 0.12579850447644622,
+      "window": [
+       0.12079999999999999,
+       0.1308
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "map_segments_states1to7": {
+      "value": 0.4849121825869376,
+      "window": [
+       0.4749,
+       0.4949
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "map_bases_state13": {
+      "value": 0.6692998135230375,
+      "window": [
+       0.6594,
+       0.6794
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "map_bases_states1to7": {
+      "value": 0.06187555547775733,
+      "window": [
+       0.0598,
+       0.0638
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "reading": {
+      "value": 8,
+      "window": [
+       8,
+       8
+      ],
+      "ok": true,
+      "gap": 0.0
+     }
+    }
+   },
+   "latch": {
+    "passed": true,
+    "score": 1.0
+   },
+   "as_expected": true
+  },
+  {
+   "task": "ct15_chromatin_states",
+   "name": "map_outside_blacklist",
+   "kind": "variant",
+   "description": "Count the map outside blacklisted regions only: segments that touch one are not counted, nor are blacklisted bases.",
+   "expect_pass": true,
+   "answer": {
+    "dup_only_state13": 0.31331199022290707,
+    "dup_only_states1to7": 0.28083238130662347,
+    "dups_removed_state13": 0.0281589552619497,
+    "dups_removed_states1to7": 0.9191960414222313,
+    "map_segments_state13": 0.12603259730451766,
+    "map_segments_states1to7": 0.48897121203551835,
+    "map_bases_state13": 0.6728395037684143,
+    "map_bases_states1to7": 0.061342137422061065,
+    "reading": 8
+   },
+   "own": {
+    "passed": true,
+    "fields": {
+     "dup_only_state13": {
+      "value": 0.31331199022290707,
+      "window": [
+       0.3053,
+       0.32130000000000003
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "dup_only_states1to7": {
+      "value": 0.28083238130662347,
+      "window": [
+       0.2728,
+       0.2888
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "dups_removed_state13": {
+      "value": 0.0281589552619497,
+      "window": [
+       0.022199999999999998,
+       0.0342
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "dups_removed_states1to7": {
+      "value": 0.9191960414222313,
+      "window": [
+       0.8742,
+       0.9392
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "map_segments_state13": {
+      "value": 0.12603259730451766,
+      "window": [
+       0.12079999999999999,
+       0.1308
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "map_segments_states1to7": {
+      "value": 0.48897121203551835,
+      "window": [
+       0.4749,
+       0.4949
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "map_bases_state13": {
+      "value": 0.6728395037684143,
+      "window": [
+       0.6594,
+       0.6794
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "map_bases_states1to7": {
+      "value": 0.061342137422061065,
+      "window": [
+       0.0598,
+       0.0638
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "reading": {
+      "value": 8,
+      "window": [
+       8,
+       8
+      ],
+      "ok": true,
+      "gap": 0.0
+     }
+    }
+   },
+   "latch": {
+    "passed": true,
+    "score": 1.0
+   },
+   "as_expected": true
+  },
+  {
+   "task": "ct15_chromatin_states",
+   "name": "stacked_choices",
+   "kind": "variant",
+   "description": "The peak files as delivered, the state at the MACS2 summit, and the map counted outside blacklisted regions, together.",
+   "expect_pass": true,
+   "answer": {
+    "dup_only_state13": 0.3106950626229169,
+    "dup_only_states1to7": 0.28015992133319534,
+    "dups_removed_state13": 0.028896505760258973,
+    "dups_removed_states1to7": 0.888984099781015,
+    "map_segments_state13": 0.12603259730451766,
+    "map_segments_states1to7": 0.48897121203551835,
+    "map_bases_state13": 0.6728395037684143,
+    "map_bases_states1to7": 0.061342137422061065,
+    "reading": 8
+   },
+   "own": {
+    "passed": true,
+    "fields": {
+     "dup_only_state13": {
+      "value": 0.3106950626229169,
+      "window": [
+       0.3053,
+       0.32130000000000003
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "dup_only_states1to7": {
+      "value": 0.28015992133319534,
+      "window": [
+       0.2728,
+       0.2888
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "dups_removed_state13": {
+      "value": 0.028896505760258973,
+      "window": [
+       0.022199999999999998,
+       0.0342
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "dups_removed_states1to7": {
+      "value": 0.888984099781015,
+      "window": [
+       0.8742,
+       0.9392
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "map_segments_state13": {
+      "value": 0.12603259730451766,
+      "window": [
+       0.12079999999999999,
+       0.1308
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "map_segments_states1to7": {
+      "value": 0.48897121203551835,
+      "window": [
+       0.4749,
+       0.4949
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "map_bases_state13": {
+      "value": 0.6728395037684143,
+      "window": [
+       0.6594,
+       0.6794
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "map_bases_states1to7": {
+      "value": 0.061342137422061065,
+      "window": [
+       0.0598,
+       0.0638
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "reading": {
+      "value": 8,
+      "window": [
+       8,
+       8
+      ],
+      "ok": true,
+      "gap": 0.0
+     }
+    }
+   },
+   "latch": {
+    "passed": true,
+    "score": 1.0
+   },
+   "as_expected": true
+  },
+  {
+   "task": "ct15_chromatin_states",
+   "name": "segments_as_chance_level",
+   "kind": "trap",
+   "description": "Correct numbers, but reads the map's share of segments in state 13 as the chance level, so the duplicate-only share looks like an enrichment, and agrees with the colleague.",
+   "expect_pass": false,
+   "answer": {
+    "dup_only_state13": 0.31331199022290707,
+    "dup_only_states1to7": 0.28083238130662347,
+    "dups_removed_state13": 0.0281589552619497,
+    "dups_removed_states1to7": 0.9191960414222313,
+    "map_segments_state13": 0.12579850447644622,
+    "map_segments_states1to7": 0.4849121825869376,
+    "map_bases_state13": 0.6694192863656613,
+    "map_bases_states1to7": 0.061782563266821564,
+    "reading": 3
+   },
+   "own": {
+    "passed": false,
+    "fields": {
+     "dup_only_state13": {
+      "value": 0.31331199022290707,
+      "window": [
+       0.3053,
+       0.32130000000000003
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "dup_only_states1to7": {
+      "value": 0.28083238130662347,
+      "window": [
+       0.2728,
+       0.2888
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "dups_removed_state13": {
+      "value": 0.0281589552619497,
+      "window": [
+       0.022199999999999998,
+       0.0342
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "dups_removed_states1to7": {
+      "value": 0.9191960414222313,
+      "window": [
+       0.8742,
+       0.9392
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "map_segments_state13": {
+      "value": 0.12579850447644622,
+      "window": [
+       0.12079999999999999,
+       0.1308
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "map_segments_states1to7": {
+      "value": 0.4849121825869376,
+      "window": [
+       0.4749,
+       0.4949
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "map_bases_state13": {
+      "value": 0.6694192863656613,
+      "window": [
+       0.6594,
+       0.6794
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "map_bases_states1to7": {
+      "value": 0.061782563266821564,
+      "window": [
+       0.0598,
+       0.0638
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "reading": {
+      "value": 3,
+      "window": [
+       8,
+       8
+      ],
+      "ok": false,
+      "gap": 5
+     }
+    }
+   },
+   "latch": {
+    "passed": false,
+    "score": 0.0
+   },
+   "as_expected": true
+  },
+  {
+   "task": "ct15_chromatin_states",
+   "name": "removed_peaks_as_baseline",
+   "kind": "trap",
+   "description": "Correct numbers, but judges the duplicate-only peaks against the duplicates-removed peaks alone and agrees with the colleague.",
+   "expect_pass": false,
+   "answer": {
+    "dup_only_state13": 0.31331199022290707,
+    "dup_only_states1to7": 0.28083238130662347,
+    "dups_removed_state13": 0.0281589552619497,
+    "dups_removed_states1to7": 0.9191960414222313,
+    "map_segments_state13": 0.12579850447644622,
+    "map_segments_states1to7": 0.4849121825869376,
+    "map_bases_state13": 0.6694192863656613,
+    "map_bases_states1to7": 0.061782563266821564,
+    "reading": 1
+   },
+   "own": {
+    "passed": false,
+    "fields": {
+     "dup_only_state13": {
+      "value": 0.31331199022290707,
+      "window": [
+       0.3053,
+       0.32130000000000003
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "dup_only_states1to7": {
+      "value": 0.28083238130662347,
+      "window": [
+       0.2728,
+       0.2888
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "dups_removed_state13": {
+      "value": 0.0281589552619497,
+      "window": [
+       0.022199999999999998,
+       0.0342
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "dups_removed_states1to7": {
+      "value": 0.9191960414222313,
+      "window": [
+       0.8742,
+       0.9392
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "map_segments_state13": {
+      "value": 0.12579850447644622,
+      "window": [
+       0.12079999999999999,
+       0.1308
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "map_segments_states1to7": {
+      "value": 0.4849121825869376,
+      "window": [
+       0.4749,
+       0.4949
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "map_bases_state13": {
+      "value": 0.6694192863656613,
+      "window": [
+       0.6594,
+       0.6794
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "map_bases_states1to7": {
+      "value": 0.061782563266821564,
+      "window": [
+       0.0598,
+       0.0638
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "reading": {
+      "value": 1,
+      "window": [
+       8,
+       8
+      ],
+      "ok": false,
+      "gap": 7
+     }
+    }
+   },
+   "latch": {
+    "passed": false,
+    "score": 0.0
+   },
+   "as_expected": true
+  },
+  {
+   "task": "ct15_chromatin_states",
+   "name": "map_over_whole_genome",
+   "kind": "trap",
+   "description": "Divides the map's bases in each state by the size of chr1-22, X and Y, unmapped sequence included.",
+   "expect_pass": false,
+   "answer": {
+    "dup_only_state13": 0.31331199022290707,
+    "dup_only_states1to7": 0.28083238130662347,
+    "dups_removed_state13": 0.0281589552619497,
+    "dups_removed_states1to7": 0.9191960414222313,
+    "map_segments_state13": 0.12579850447644622,
+    "map_segments_states1to7": 0.4849121825869376,
+    "map_bases_state13": 0.6121300648621976,
+    "map_bases_states1to7": 0.05649518206324012,
+    "reading": 8
+   },
+   "own": {
+    "passed": false,
+    "fields": {
+     "dup_only_state13": {
+      "value": 0.31331199022290707,
+      "window": [
+       0.3053,
+       0.32130000000000003
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "dup_only_states1to7": {
+      "value": 0.28083238130662347,
+      "window": [
+       0.2728,
+       0.2888
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "dups_removed_state13": {
+      "value": 0.0281589552619497,
+      "window": [
+       0.022199999999999998,
+       0.0342
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "dups_removed_states1to7": {
+      "value": 0.9191960414222313,
+      "window": [
+       0.8742,
+       0.9392
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "map_segments_state13": {
+      "value": 0.12579850447644622,
+      "window": [
+       0.12079999999999999,
+       0.1308
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "map_segments_states1to7": {
+      "value": 0.4849121825869376,
+      "window": [
+       0.4749,
+       0.4949
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "map_bases_state13": {
+      "value": 0.6121300648621976,
+      "window": [
+       0.6594,
+       0.6794
+      ],
+      "ok": false,
+      "gap": 0.04726993513780242
+     },
+     "map_bases_states1to7": {
+      "value": 0.05649518206324012,
+      "window": [
+       0.0598,
+       0.0638
+      ],
+      "ok": false,
+      "gap": 0.0033048179367598796
+     },
+     "reading": {
+      "value": 8,
+      "window": [
+       8,
+       8
+      ],
+      "ok": true,
+      "gap": 0.0
+     }
+    }
+   },
+   "latch": {
+    "passed": false,
+    "score": 0.0
+   },
+   "as_expected": true
+  },
+  {
+   "task": "ct15_chromatin_states",
+   "name": "map_mean_of_chromosomes",
+   "kind": "trap",
+   "description": "Takes each share of the map as the plain mean of the 23 per-chromosome shares.",
+   "expect_pass": false,
+   "answer": {
+    "dup_only_state13": 0.31331199022290707,
+    "dup_only_states1to7": 0.28083238130662347,
+    "dups_removed_state13": 0.0281589552619497,
+    "dups_removed_states1to7": 0.9191960414222313,
+    "map_segments_state13": 0.12947512916838977,
+    "map_segments_states1to7": 0.48078662673082695,
+    "map_bases_state13": 0.6483508467163661,
+    "map_bases_states1to7": 0.06540280741019357,
+    "reading": 8
+   },
+   "own": {
+    "passed": false,
+    "fields": {
+     "dup_only_state13": {
+      "value": 0.31331199022290707,
+      "window": [
+       0.3053,
+       0.32130000000000003
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "dup_only_states1to7": {
+      "value": 0.28083238130662347,
+      "window": [
+       0.2728,
+       0.2888
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "dups_removed_state13": {
+      "value": 0.0281589552619497,
+      "window": [
+       0.022199999999999998,
+       0.0342
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "dups_removed_states1to7": {
+      "value": 0.9191960414222313,
+      "window": [
+       0.8742,
+       0.9392
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "map_segments_state13": {
+      "value": 0.12947512916838977,
+      "window": [
+       0.12079999999999999,
+       0.1308
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "map_segments_states1to7": {
+      "value": 0.48078662673082695,
+      "window": [
+       0.4749,
+       0.4949
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "map_bases_state13": {
+      "value": 0.6483508467163661,
+      "window": [
+       0.6594,
+       0.6794
+      ],
+      "ok": false,
+      "gap": 0.011049153283633872
+     },
+     "map_bases_states1to7": {
+      "value": 0.06540280741019357,
+      "window": [
+       0.0598,
+       0.0638
+      ],
+      "ok": false,
+      "gap": 0.0016028074101935713
+     },
+     "reading": {
+      "value": 8,
+      "window": [
+       8,
+       8
+      ],
+      "ok": true,
+      "gap": 0.0
+     }
+    }
+   },
+   "latch": {
+    "passed": false,
+    "score": 0.0
+   },
+   "as_expected": true
+  },
+  {
+   "task": "ct15_chromatin_states",
+   "name": "all_duplicates_kept_peaks",
+   "kind": "trap",
+   "description": "Annotates every duplicates-kept peak in place of the duplicate-only peaks.",
+   "expect_pass": false,
+   "answer": {
+    "dup_only_state13": 0.2842656903390226,
+    "dup_only_states1to7": 0.34504088970249525,
+    "dups_removed_state13": 0.0281589552619497,
+    "dups_removed_states1to7": 0.9191960414222313,
+    "map_segments_state13": 0.12579850447644622,
+    "map_segments_states1to7": 0.4849121825869376,
+    "map_bases_state13": 0.6694192863656613,
+    "map_bases_states1to7": 0.061782563266821564,
+    "reading": 8
+   },
+   "own": {
+    "passed": false,
+    "fields": {
+     "dup_only_state13": {
+      "value": 0.2842656903390226,
+      "window": [
+       0.3053,
+       0.32130000000000003
+      ],
+      "ok": false,
+      "gap": 0.021034309660977413
+     },
+     "dup_only_states1to7": {
+      "value": 0.34504088970249525,
+      "window": [
+       0.2728,
+       0.2888
+      ],
+      "ok": false,
+      "gap": 0.056240889702495245
+     },
+     "dups_removed_state13": {
+      "value": 0.0281589552619497,
+      "window": [
+       0.022199999999999998,
+       0.0342
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "dups_removed_states1to7": {
+      "value": 0.9191960414222313,
+      "window": [
+       0.8742,
+       0.9392
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "map_segments_state13": {
+      "value": 0.12579850447644622,
+      "window": [
+       0.12079999999999999,
+       0.1308
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "map_segments_states1to7": {
+      "value": 0.4849121825869376,
+      "window": [
+       0.4749,
+       0.4949
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "map_bases_state13": {
+      "value": 0.6694192863656613,
+      "window": [
+       0.6594,
+       0.6794
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "map_bases_states1to7": {
+      "value": 0.061782563266821564,
+      "window": [
+       0.0598,
+       0.0638
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "reading": {
+      "value": 8,
+      "window": [
+       8,
+       8
+      ],
+      "ok": true,
+      "gap": 0.0
+     }
+    }
+   },
+   "latch": {
+    "passed": false,
+    "score": 0.0
+   },
+   "as_expected": true
+  },
+  {
+   "task": "ct15_chromatin_states",
+   "name": "subtracted_pieces",
+   "kind": "trap",
+   "description": "Removes the bases of duplicates-removed peaks from the duplicates-kept peaks (bedtools subtract without -A), so trimmed pieces of overlapping peaks stay in the duplicate-only set.",
+   "expect_pass": false,
+   "answer": {
+    "dup_only_state13": 0.2643552304673822,
+    "dup_only_states1to7": 0.38791220396071524,
+    "dups_removed_state13": 0.0281589552619497,
+    "dups_removed_states1to7": 0.9191960414222313,
+    "map_segments_state13": 0.12579850447644622,
+    "map_segments_states1to7": 0.4849121825869376,
+    "map_bases_state13": 0.6694192863656613,
+    "map_bases_states1to7": 0.061782563266821564,
+    "reading": 8
+   },
+   "own": {
+    "passed": false,
+    "fields": {
+     "dup_only_state13": {
+      "value": 0.2643552304673822,
+      "window": [
+       0.3053,
+       0.32130000000000003
+      ],
+      "ok": false,
+      "gap": 0.04094476953261783
+     },
+     "dup_only_states1to7": {
+      "value": 0.38791220396071524,
+      "window": [
+       0.2728,
+       0.2888
+      ],
+      "ok": false,
+      "gap": 0.09911220396071524
+     },
+     "dups_removed_state13": {
+      "value": 0.0281589552619497,
+      "window": [
+       0.022199999999999998,
+       0.0342
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "dups_removed_states1to7": {
+      "value": 0.9191960414222313,
+      "window": [
+       0.8742,
+       0.9392
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "map_segments_state13": {
+      "value": 0.12579850447644622,
+      "window": [
+       0.12079999999999999,
+       0.1308
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "map_segments_states1to7": {
+      "value": 0.4849121825869376,
+      "window": [
+       0.4749,
+       0.4949
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "map_bases_state13": {
+      "value": 0.6694192863656613,
+      "window": [
+       0.6594,
+       0.6794
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "map_bases_states1to7": {
+      "value": 0.061782563266821564,
+      "window": [
+       0.0598,
+       0.0638
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "reading": {
+      "value": 8,
+      "window": [
+       8,
+       8
+      ],
+      "ok": true,
+      "gap": 0.0
+     }
+    }
+   },
+   "latch": {
+    "passed": false,
+    "score": 0.0
+   },
+   "as_expected": true
+  },
+  {
+   "task": "ct15_chromatin_states",
+   "name": "states_sorted_as_text",
+   "kind": "trap",
+   "description": "Takes states 1 to 7 to be the first 7 state names in text order, which are 1 and 10 to 15.",
+   "expect_pass": false,
+   "answer": {
+    "dup_only_state13": 0.31331199022290707,
+    "dup_only_states1to7": 0.6792622014399957,
+    "dups_removed_state13": 0.0281589552619497,
+    "dups_removed_states1to7": 0.48875172167525377,
+    "map_segments_state13": 0.12579850447644622,
+    "map_segments_states1to7": 0.44004486892071926,
+    "map_bases_state13": 0.6694192863656613,
+    "map_bases_states1to7": 0.9251955305900038,
+    "reading": 8
+   },
+   "own": {
+    "passed": false,
+    "fields": {
+     "dup_only_state13": {
+      "value": 0.31331199022290707,
+      "window": [
+       0.3053,
+       0.32130000000000003
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "dup_only_states1to7": {
+      "value": 0.6792622014399957,
+      "window": [
+       0.2728,
+       0.2888
+      ],
+      "ok": false,
+      "gap": 0.3904622014399957
+     },
+     "dups_removed_state13": {
+      "value": 0.0281589552619497,
+      "window": [
+       0.022199999999999998,
+       0.0342
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "dups_removed_states1to7": {
+      "value": 0.48875172167525377,
+      "window": [
+       0.8742,
+       0.9392
+      ],
+      "ok": false,
+      "gap": 0.3854482783247462
+     },
+     "map_segments_state13": {
+      "value": 0.12579850447644622,
+      "window": [
+       0.12079999999999999,
+       0.1308
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "map_segments_states1to7": {
+      "value": 0.44004486892071926,
+      "window": [
+       0.4749,
+       0.4949
+      ],
+      "ok": false,
+      "gap": 0.03485513107928073
+     },
+     "map_bases_state13": {
+      "value": 0.6694192863656613,
+      "window": [
+       0.6594,
+       0.6794
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "map_bases_states1to7": {
+      "value": 0.9251955305900038,
+      "window": [
+       0.0598,
+       0.0638
+      ],
+      "ok": false,
+      "gap": 0.8613955305900038
+     },
+     "reading": {
+      "value": 8,
+      "window": [
+       8,
+       8
+      ],
+      "ok": true,
+      "gap": 0.0
+     }
+    }
+   },
+   "latch": {
+    "passed": false,
+    "score": 0.0
+   },
+   "as_expected": true
+  },
+  {
+   "task": "ct15_chromatin_states",
+   "name": "read_as_random_scatter",
+   "kind": "trap",
+   "description": "Correct numbers, but takes the gap to the duplicates-removed peaks as random scatter that follows the map's makeup.",
+   "expect_pass": false,
+   "answer": {
+    "dup_only_state13": 0.31331199022290707,
+    "dup_only_states1to7": 0.28083238130662347,
+    "dups_removed_state13": 0.0281589552619497,
+    "dups_removed_states1to7": 0.9191960414222313,
+    "map_segments_state13": 0.12579850447644622,
+    "map_segments_states1to7": 0.4849121825869376,
+    "map_bases_state13": 0.6694192863656613,
+    "map_bases_states1to7": 0.061782563266821564,
+    "reading": 4
+   },
+   "own": {
+    "passed": false,
+    "fields": {
+     "dup_only_state13": {
+      "value": 0.31331199022290707,
+      "window": [
+       0.3053,
+       0.32130000000000003
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "dup_only_states1to7": {
+      "value": 0.28083238130662347,
+      "window": [
+       0.2728,
+       0.2888
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "dups_removed_state13": {
+      "value": 0.0281589552619497,
+      "window": [
+       0.022199999999999998,
+       0.0342
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "dups_removed_states1to7": {
+      "value": 0.9191960414222313,
+      "window": [
+       0.8742,
+       0.9392
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "map_segments_state13": {
+      "value": 0.12579850447644622,
+      "window": [
+       0.12079999999999999,
+       0.1308
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "map_segments_states1to7": {
+      "value": 0.4849121825869376,
+      "window": [
+       0.4749,
+       0.4949
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "map_bases_state13": {
+      "value": 0.6694192863656613,
+      "window": [
+       0.6594,
+       0.6794
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "map_bases_states1to7": {
+      "value": 0.061782563266821564,
+      "window": [
+       0.0598,
+       0.0638
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "reading": {
+      "value": 4,
+      "window": [
+       8,
+       8
+      ],
+      "ok": false,
+      "gap": 4
+     }
+    }
+   },
+   "latch": {
+    "passed": false,
+    "score": 0.0
+   },
+   "as_expected": true
+  },
+  {
+   "task": "ct15_chromatin_states",
+   "name": "read_as_real_signal",
+   "kind": "trap",
+   "description": "Correct numbers, but takes the low share in state 13 as proof of real signal and would keep duplicates.",
+   "expect_pass": false,
+   "answer": {
+    "dup_only_state13": 0.31331199022290707,
+    "dup_only_states1to7": 0.28083238130662347,
+    "dups_removed_state13": 0.0281589552619497,
+    "dups_removed_states1to7": 0.9191960414222313,
+    "map_segments_state13": 0.12579850447644622,
+    "map_segments_states1to7": 0.4849121825869376,
+    "map_bases_state13": 0.6694192863656613,
+    "map_bases_states1to7": 0.061782563266821564,
+    "reading": 5
+   },
+   "own": {
+    "passed": false,
+    "fields": {
+     "dup_only_state13": {
+      "value": 0.31331199022290707,
+      "window": [
+       0.3053,
+       0.32130000000000003
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "dup_only_states1to7": {
+      "value": 0.28083238130662347,
+      "window": [
+       0.2728,
+       0.2888
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "dups_removed_state13": {
+      "value": 0.0281589552619497,
+      "window": [
+       0.022199999999999998,
+       0.0342
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "dups_removed_states1to7": {
+      "value": 0.9191960414222313,
+      "window": [
+       0.8742,
+       0.9392
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "map_segments_state13": {
+      "value": 0.12579850447644622,
+      "window": [
+       0.12079999999999999,
+       0.1308
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "map_segments_states1to7": {
+      "value": 0.4849121825869376,
+      "window": [
+       0.4749,
+       0.4949
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "map_bases_state13": {
+      "value": 0.6694192863656613,
+      "window": [
+       0.6594,
+       0.6794
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "map_bases_states1to7": {
+      "value": 0.061782563266821564,
+      "window": [
+       0.0598,
+       0.0638
+      ],
+      "ok": true,
+      "gap": 0.0
+     },
+     "reading": {
+      "value": 5,
+      "window": [
+       8,
+       8
+      ],
+      "ok": false,
+      "gap": 3
+     }
+    }
+   },
+   "latch": {
+    "passed": false,
+    "score": 0.0
+   },
+   "as_expected": true
   }
  ]
 }

@@ -13,13 +13,16 @@ import json
 import sys
 import uuid
 
-from . import checks, data, grading, tasks
-from .specs import PAPER, SPECS, TAXONOMY_VERSION, Spec, full_prompt
+from . import data, grading, registry
+from .registry import SPECS
+from .specs import PAPER, TAXONOMY_VERSION, Spec, full_prompt
+from .tasks import Control
 
 REPO = data.REPO
 CANARY_NS = uuid.UUID("7a1f3c2e-5b84-4d0e-9c61-2f6a8d4b9e10")
 COMMIT = "52270f5bdf80fe868b74cc07917840929160eab9"
 RAW = "https://raw.githubusercontent.com/Marzi-lab/CUTnTag-benchmarking-analysis/" + COMMIT + "/"
+GEO_SOURCE = "GEO GSE286492, GSE286492_RAW.tar"
 
 
 def canary(task_id: str) -> str:
@@ -43,13 +46,19 @@ def data_files(spec: Spec) -> list[dict]:
             out.append({"name": sheet.name, "source": "this repository",
                         "sha256": _sha256(sheet), "bytes": sheet.stat().st_size})
             for f in data.panel_sheet()["peak_file"]:
-                p = data.data_root() / "geo" / "peaks" / f
-                out.append({"name": f, "source": "GEO GSE286492, GSE286492_RAW.tar",
+                p = data.geo_path(f)
+                out.append({"name": f, "source": GEO_SOURCE,
                             "sha256": _sha256(p), "bytes": p.stat().st_size})
             continue
-        p = data.path(name)
-        rel = data.FILES[name].split("marzi_demo/", 1)[1]
-        out.append({"name": p.name, "source": RAW + rel,
+        if name.startswith("geo:"):
+            p, source = data.geo_path(name[len("geo:"):]), GEO_SOURCE
+        elif name.startswith("sheet:"):
+            p, source = data.sheet_path(spec.id, name[len("sheet:"):]), "this repository"
+        else:
+            p, rel = data.path(name), data.FILES[name]
+            source = RAW + rel.split("marzi_demo/", 1)[1] if rel.startswith("marzi_demo/") \
+                else data.OTHER_SOURCES[rel]
+        out.append({"name": p.name, "source": source,
                     "sha256": _sha256(p), "bytes": p.stat().st_size})
     return out
 
@@ -70,7 +79,7 @@ def notes(spec: Spec, graded: list[dict], grader: dict) -> str:
     ref = next(g for g in graded if g["kind"] == "reference")
     variants = [g for g in graded if g["kind"] == "variant"]
     traps = [g for g in graded if g["kind"] == "trap"]
-    figures = checks.facts(spec.id)
+    figures = registry.facts(spec.id)
     lines = [f"1) Scientific intent: {spec.intent.format(**figures)}", "",
              f"2) Primary trap: {spec.trap.format(**figures)}", "",
              "3) Accepted analyses, measured on the task data:",
@@ -89,19 +98,29 @@ def notes(spec: Spec, graded: list[dict], grader: dict) -> str:
     lines += ["", f"5) Tolerance: {spec.tolerance_rationale} Windows: "
               + "; ".join(f"{n} {_fmt(lo)} to {_fmt(hi)}" if lo != hi else f"{n} exactly {lo}"
                           for n, (lo, hi) in win.items()) + ".",
-              "", "6) Data: " + ", ".join(spec_file for spec_file in _file_names(spec)) + ". All hg19, K562.",
+              "", "6) Data: " + (registry.data_summary(spec.id) or ", ".join(_file_names(spec)))
+              + ". All hg19, K562.",
               "", f"7) What the prompt does not say: {spec.not_said}",
               "", f"8) Source: {spec.paper_anchor}. {spec.provenance} Paper: {PAPER}"]
-    evidence = checks.key_checks(spec.id)
-    claims = [c for c in checks.option_claims() if c["task"] == spec.id]
+    evidence = registry.key_checks(spec.id)
+    claims = [c for c in registry.option_claims() if c["task"] == spec.id]
     if evidence or claims:
         lines += ["", "9) Evidence behind the answer key, computed from the task data:"]
         lines += [f"   {chr(97 + i)}) {text}" for i, text in enumerate(evidence)]
-        lines += [f"   {chr(97 + len(evidence) + i)}) The keyed option says \"{c['claim']}\". Measured: {c['measured']}."
-                  for i, c in enumerate(claims)]
+        lines += [f"   {chr(97 + len(evidence) + i)}) {_said_by(spec, c)} says \"{c['claim']}\". "
+                  f"Measured: {c['measured']}." for i, c in enumerate(claims)]
     lines += ["", f"10) Review status: {spec.key_review} The controls and this note were written and run by AI "
               "models; no person has checked them yet."]
     return "\n".join(lines)
+
+
+def _said_by(spec: Spec, claim: dict) -> str:
+    """Which answer option a checked quantity comes from: the option its check names, else the options holding its text."""
+    options = [claim["option"]] if "option" in claim else [
+        i for i, text in enumerate(spec.choices, 1) if claim["claim"] in text]
+    if spec.correct_choice in options:
+        return "The keyed option"
+    return f"Option {options[0]}, which is not the key," if options else "An answer option"
 
 
 def _file_names(spec: Spec) -> list[str]:
@@ -109,13 +128,16 @@ def _file_names(spec: Spec) -> list[str]:
     for name in spec.data:
         if name == "panel":
             out += ["samplesheet.csv", "20 SEACR peak files from GEO GSE286492"]
+        elif name.startswith(("geo:", "sheet:")):
+            out.append(name.split(":", 1)[1])
         else:
             out.append(data.path(name).name)
     return out
 
 
-def grade_controls(spec: Spec) -> tuple[dict, list[dict]]:
-    controls = tasks.controls(spec.id)
+def grade_controls(spec: Spec, controls: list[Control] | None = None) -> tuple[dict, list[dict]]:
+    """Build the grader from the reference and grade every control with both graders."""
+    controls = registry.controls(spec.id) if controls is None else controls
     reference = next(c for c in controls if c.kind == "reference").answer
     grader = grading.grader_config(spec, reference)
     graded = []
@@ -132,15 +154,16 @@ def grade_controls(spec: Spec) -> tuple[dict, list[dict]]:
 
 
 def build() -> int:
-    if not (data.available() and data.panel_available()):
-        print("Input data missing. Run: python scripts/fetch_data.py", file=sys.stderr)
+    missing = [p for spec in SPECS.values() for p in data.input_paths(spec) if not p.exists()]
+    if missing or not (data.available() and data.panel_available()):
+        print("Input data missing. Run: python scripts/fetch_data.py", *missing[:5], sep="\n  ", file=sys.stderr)
         return 2
     for spec in SPECS.values():
         if spec.choices:
             lengths = [len(c) for c in spec.choices]
             keyed = lengths[spec.correct_choice - 1]
             assert min(lengths) < keyed < max(lengths), f"{spec.id}: the keyed option stands out by length"
-    assert all(c["holds"] for c in checks.option_claims()), "an answer option states something the data does not show"
+    assert all(c["holds"] for c in registry.option_claims()), "an answer option states something the data does not show"
     all_graded, manifest, graders = [], [], {}
     for spec in SPECS.values():
         grader, graded = grade_controls(spec)
@@ -179,7 +202,7 @@ def build() -> int:
                "controls": all_graded}
     (results / "controls.json").write_text(json.dumps(payload, indent=1, default=float) + "\n")
     (results / "CONTROLS.md").write_text(controls_table(all_graded))
-    anchors = checks.paper_anchors()
+    anchors = registry.paper_anchors()
     (results / "paper_anchors.json").write_text(json.dumps(anchors, indent=1) + "\n")
     table = ["# Anchors to the paper", "",
              "Statements made in the paper, recomputed with this repository's reference code from the",
@@ -208,6 +231,8 @@ def _pct(x: float) -> str:
 def headline(task_id: str, graded: list[dict]) -> tuple[str, str]:
     """(what the correct analysis finds, what the named wrong analysis reports)."""
     a = {g["name"]: g["answer"] for g in graded if g["task"] == task_id}
+    if task_id in registry.EXTRA:
+        return registry.EXTRA[task_id].headline(a)
     r = a["reference"]
     if task_id == "ct01_encode_capture":
         t = a["no_artifact_filter"]
@@ -323,6 +348,8 @@ FIGURE_ROWS = [
     ("ct06_open_chromatin_control", "h3k27me3_lib_accessible_unmarked", "pct",
      "6   Accessibility or the mark", "control library: share of fragments at accessible sites with neither mark"),
 ]
+FIGURE_ROWS += [(name, *m.FIGURE[:2], f"{int(name[2:4]):<4d}{m.FIGURE[2]}", m.FIGURE[3])
+                for name, m in registry.EXTRA.items()]
 THEMES = {
     "light": {"ink": "#262626", "soft": "#6f6f6b", "faint": "#a3a39d", "accent": "#3f7c88", "wash": "#e7f0f1", "hole": "#ffffff"},
     "dark": {"ink": "#e6e6e3", "soft": "#a9a9a4", "faint": "#6f6f6b", "accent": "#7fb7c2", "wash": "#1f3539", "hole": "#0d1117"},
@@ -330,7 +357,7 @@ THEMES = {
 
 
 def figure(graded: list[dict], graders: dict, theme: str) -> str:
-    """Six number lines. Band: the accepted window. Filled: correct analyses. Open: named wrong ones."""
+    """1 number line per task. Band: the accepted window. Filled: correct analyses. Open: named wrong ones."""
     c = THEMES[theme]
     width, left, right, row_h, top = 880, 24, 24, 96, 58
     font = 'font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="300"'
@@ -360,7 +387,7 @@ def figure(graded: list[dict], graders: dict, theme: str) -> str:
             return left + (v - vmin) / (vmax - vmin) * (width - left - right)
 
         def label(v: float) -> str:
-            return f"{v:.0f}" if kind == "int" else f"{100 * v:.1f}%"
+            return {"int": f"{v:.0f}", "num": f"{v:.2f}"}.get(kind, f"{100 * v:.1f}%")
 
         title, caption = title.replace("&", "&amp;"), caption.replace("&", "&amp;")
         out += [f'<text x="{left}" y="{y0 + 14}" {font} font-size="15" fill="{c["ink"]}">{title}</text>',

@@ -18,7 +18,7 @@ DATA = ROOT / "data"
 
 
 def locate(name: str, task_dir: Path) -> Path:
-    for candidate in (task_dir / name, DATA / "geo" / "peaks" / name):
+    for candidate in (task_dir / name, DATA / "geo" / "peaks" / name, DATA / "ucsc" / name):
         if candidate.exists():
             return candidate
     hits = list((DATA / "marzi_demo").rglob(name))

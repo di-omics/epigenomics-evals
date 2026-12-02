@@ -7,13 +7,15 @@ from pathlib import Path
 
 import pytest
 
-from epigenomics_evals import data, grading, tasks
+from epigenomics_evals import data, grading, registry
 from epigenomics_evals.build import grade_controls
-from epigenomics_evals.specs import SPECS
+from epigenomics_evals.registry import SPECS
 
 REPO = Path(__file__).resolve().parents[1]
 needs_data = pytest.mark.skipif(
-    not (data.available() and data.panel_available()), reason="input data not fetched"
+    not (data.available() and data.panel_available()
+         and all(p.exists() for s in SPECS.values() for p in data.input_paths(s))),
+    reason="input data not fetched",
 )
 
 
@@ -69,15 +71,13 @@ def test_no_accepted_analysis_sits_on_a_window_edge(task_id, graded):
 def test_every_trap_is_described_in_the_task_notes():
     for task_id in SPECS:
         notes = json.loads((REPO / "evals" / task_id / "eval.json").read_text())["notes"]
-        for control in tasks.controls(task_id):
+        for control in registry.controls(task_id):
             assert control.name in notes, (task_id, control.name)
 
 
 @needs_data
 def test_every_quantity_stated_in_an_answer_option_holds_in_the_data():
-    from epigenomics_evals import checks
-
-    claims = checks.option_claims()
+    claims = registry.option_claims()
     assert claims and all(c["holds"] for c in claims), [c for c in claims if not c["holds"]]
     for task_id in SPECS:
-        assert all(isinstance(v, str) and v for v in checks.facts(task_id).values())
+        assert all(isinstance(v, str) and v for v in registry.facts(task_id).values())

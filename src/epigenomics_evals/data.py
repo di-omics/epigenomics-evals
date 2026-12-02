@@ -31,6 +31,14 @@ FILES = {
 }
 
 
+# Inputs that come from neither the paper's code repository nor its GEO deposit.
+OTHER_SOURCES = {
+    "ucsc/wgEncodeBroadHmmK562HMM.bed.gz":
+        "https://hgdownload.soe.ucsc.edu/goldenPath/hg19/encodeDCC/wgEncodeBroadHmm/"
+        "wgEncodeBroadHmmK562HMM.bed.gz",
+}
+
+
 def data_root() -> Path:
     return Path(os.environ.get("EPIGENOMICS_EVALS_DATA", REPO / "data"))
 
@@ -46,6 +54,36 @@ def available() -> bool:
 @lru_cache(maxsize=None)
 def load(name: str) -> Intervals:
     return read_bed(path(name))
+
+
+def geo_path(filename: str) -> Path:
+    return data_root() / "geo" / "peaks" / filename
+
+
+@lru_cache(maxsize=None)
+def load_geo(filename: str) -> Intervals:
+    """A peak file from the paper's GEO deposit, by its file name."""
+    return read_bed(geo_path(filename))
+
+
+def sheet_path(task_id: str, filename: str) -> Path:
+    """A table this repository wrote for 1 task, kept next to its eval.json."""
+    return REPO / "evals" / task_id / filename
+
+
+def input_paths(spec) -> list[Path]:
+    """Every file a task hands to the agent, in the order its spec lists them."""
+    out = []
+    for name in spec.data:
+        if name == "panel":
+            out += [PANEL_SHEET, *(geo_path(f) for f in panel_sheet()["peak_file"])]
+        elif name.startswith("geo:"):
+            out.append(geo_path(name[len("geo:"):]))
+        elif name.startswith("sheet:"):
+            out.append(sheet_path(spec.id, name[len("sheet:"):]))
+        else:
+            out.append(path(name))
+    return out
 
 
 def picard_duplication_rate(name: str = "ac_picard") -> float:
